@@ -1,0 +1,21 @@
+# Claude Code local permissions (may contain approved commands with secrets)
+.claude/settings.local.json
+
+# KiCad 10 local history and editor history
+.history/
+
+# KiCad local and temporary files
+*.lck
+*.kicad_prl
+*.bak
+fp-info-cache
+*-backups/
+_autosave-*
+~*.lck
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Third-party datasheets and vendor archives (not redistributed)
+datasheets/

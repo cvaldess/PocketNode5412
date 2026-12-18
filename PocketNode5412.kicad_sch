@@ -1,0 +1,314 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "5252cf77-91ce-4eec-94c6-b518ea7d1612")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 101.6 38.1)
+		(size 45.72 101.6)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "54b41e8f-428d-482e-90c3-e71f882fd9f5")
+		(property "Sheetname" "MCU"
+			(at 101.6 37.465 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "02_mcu.kicad_sch"
+			(at 101.6 140.335 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "PocketNode5412"
+				(path "/5252cf77-91ce-4eec-94c6-b518ea7d1612"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 25.4 38.1)
+		(size 45.72 40.64)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "5c77f9f4-7bb7-4d4f-93c2-d6c43995458b")
+		(property "Sheetname" "Alimentación"
+			(at 25.4 37.465 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "01_alimentacion.kicad_sch"
+			(at 25.4 79.375 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "PocketNode5412"
+				(path "/5252cf77-91ce-4eec-94c6-b518ea7d1612"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 185.42 119.38)
+		(size 45.72 35.56)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "9ab3ed82-128b-4094-b7f4-a43e490a4140")
+		(property "Sheetname" "Interfaz y sensores"
+			(at 185.42 118.745 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "05_interfaz.kicad_sch"
+			(at 185.42 155.575 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "PocketNode5412"
+				(path "/5252cf77-91ce-4eec-94c6-b518ea7d1612"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 185.42 81.28)
+		(size 45.72 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "c574edda-7c75-49ae-ae64-e1b627b76093")
+		(property "Sheetname" "GNSS"
+			(at 185.42 80.645 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "04_gnss.kicad_sch"
+			(at 185.42 107.315 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "PocketNode5412"
+				(path "/5252cf77-91ce-4eec-94c6-b518ea7d1612"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 185.42 38.1)
+		(size 45.72 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "f8013de5-98da-4bdf-ac64-db73fe462945")
+		(property "Sheetname" "LoRa"
+			(at 185.42 37.465 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "03_lora.kicad_sch"
+			(at 185.42 69.215 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "LORA_NSS" input
+			(at 185.42 40.64 180)
+			(uuid "008264b8-8614-44fc-b746-906abc41d14e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LORA_SCK" input
+			(at 185.42 43.18 180)
+			(uuid "d287646d-f7ce-4097-bc19-455cc227b342")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LORA_MOSI" input
+			(at 185.42 45.72 180)
+			(uuid "d320e3b2-37e2-462a-855f-bcf9cc964d90")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LORA_MISO" output
+			(at 185.42 48.26 180)
+			(uuid "92289207-fee5-43c8-b35f-c01d9ad4a161")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LORA_BUSY" output
+			(at 185.42 50.8 180)
+			(uuid "2e7c7eec-2f34-4b2d-ab26-9e19eb275d71")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LORA_NRESET" input
+			(at 185.42 53.34 180)
+			(uuid "ab972ee3-41a6-4e7c-aa4c-4d8e3c0e3566")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LORA_IRQ" output
+			(at 185.42 55.88 180)
+			(uuid "31eb3986-b950-4761-8def-8adb410ff71f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "PocketNode5412"
+				(path "/5252cf77-91ce-4eec-94c6-b518ea7d1612"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
