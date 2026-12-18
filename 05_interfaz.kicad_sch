@@ -4002,10 +4002,11 @@
 		(uuid "44e64b0c-3adf-4df9-b904-58855d7166d1")
 	)
 	
-  (text "NOTAS · INTERFAZ Y SENSORES (referencias 5xx)\n1. Bus I²C (P0.03 SDA / P0.04 SCL) compartido con el nPM1300 (0x6B): R501/R502 4k7 a +3V3 son las únicas pull-ups del bus.\n   OLED SSD1306 0x3C, SHT41 0x44, QMA6100P 0x12. Qwiic J501 (JST SH: 1 GND, 2 3V3, 3 SDA, 4 SCL) para sensores externos\n2. U502 QMA6100P en modo I²C (SENB a VDD) con AD0 a GND → 0x12, la dirección que busca Meshtastic (QMA6100P_ADDR).\n   INT1/INT2 → P1.01/P1.02 (pads NFC como GPIO). RESV1, RESV2 y NC al aire, como la figura 4 de la hoja. Desacoplo 100 nF + 2,2 µF\n3. U501 es el clon Nyfea FSHT41-P (C55108905), el mismo de la V2; el Sensirion original SHT41-AD1B-R2 es C7461861\n4. MK501 SPH0641LU4H-1 (PDM, puerto inferior): V_MIC = LDSW1 del nPM1300 (LSIN1 = +3V3), encendido sólo al escuchar.\n   SEL a VDD (canal derecho): en firmware, PDM mono con el flanco del canal derecho (PDM.MODE.EDGE). La huella lleva el taladro de 0,5 mm del puerto\n   Pendiente: comprobar patas, SEL y flanco con la hoja de Knowles (símbolo y huella son los de la librería de KiCad)\n5. SW501–SW503 a GND con el pull-up interno del nRF. El botón de encendido es SW101 (SHPHLD del nPM1300, hoja 1)\n6. Zumbador BZ501 HYG-5020A (magnético, 4 kHz): PWM en BUZZER → R504 → Q501 BSS138; R505 100k lo deja apagado en el arranque,\n   D502 recoge el pico de la bobina y R506 ‖ R507 (5 Ω) limitan la corriente desde VSYS. Igual que la V2. Poco stock en LCSC (453)\n7. OLED DS501 HS91L02W2C01 (SSD1306, 128×32) siempre en +3V3: en reposo el firmware la apaga por I²C (Display OFF)"
+  
+  (text "NOTAS · INTERFAZ Y SENSORES (referencias 5xx)\n1. Bus I²C (P0.03 SDA / P0.04 SCL) compartido con el nPM1300 (0x6B): R501/R502 4k7 a +3V3 son las únicas pull-ups del bus.\n   OLED SSD1306 0x3C, SHT41 0x44, QMA6100P 0x12. Qwiic J501 (JST SH: 1 GND, 2 3V3, 3 SDA, 4 SCL) para sensores externos\n2. U502 QMA6100P en modo I²C (SENB a VDD) con AD0 a GND → 0x12, la dirección que busca Meshtastic (QMA6100P_ADDR).\n   INT1/INT2 → P1.01/P1.02 (pads NFC como GPIO). RESV1, RESV2 y NC al aire, como la figura 4 de la hoja. Desacoplo 100 nF + 2,2 µF\n3. U501 Nyfea FSHT41-P (C55108905), elegido (el mismo de la V2)\n4. MK501 SPH0641LU4H-1 (PDM, puerto inferior, hoja de Knowles comprobada): V_MIC = LDSW1 del nPM1300 (LSIN1 = +3V3), encendido sólo al escuchar.\n   SEL a VDD: el micro saca el dato en el flanco de subida y se captura en el de bajada = PDM.MODE.EDGE LeftFalling (valor por defecto del nRF)\n   Knowles: sin dieléctricos de clase 2 junto al micro ⇒ C506 100 nF C0G (1206) pegado a VDD; C507 1 µF X5R en la salida de LDSW1, junto al nPM1300\n   Placa: taladro del puerto en la huella (Ø0,5 mm; puerto del micro Ø0,325) y anillo de GND alrededor\n5. SW501–SW503 a GND con el pull-up interno del nRF. El botón de encendido es SW101 (SHPHLD del nPM1300, hoja 1)\n6. Zumbador BZ501 HYG-5020A (magnético, 4 kHz): PWM en BUZZER → R504 → Q501 BSS138; R505 100k lo deja apagado en el arranque,\n   D502 recoge el pico de la bobina y R506 ‖ R507 (5 Ω) limitan la corriente desde VSYS. Igual que la V2. Poco stock en LCSC (453): se deja así por ahora\n7. OLED DS501 HS91L02W2C01 (SSD1306, 128×32) siempre en +3V3: en reposo el firmware la apaga por I²C (Display OFF)"
     (at 228.6 101.6 0)
     (effects (font (size 1.27 1.27)) (justify left top))
-    (uuid "c47e85e8-8704-4642-9f72-d29090763e2a")
+    (uuid "779b65b4-db17-49ef-8cee-38a306ac1843")
   )(symbol
 		(lib_id "Device:R")
 		(at 45.72 43.18 0)
@@ -6362,7 +6363,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "100n C0G"
 			(at 122.555 127 0)
 			(effects
 				(font
@@ -6371,7 +6372,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 121.92 124.46 0)
 			(hide yes)
 			(effects
@@ -6389,7 +6390,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "Desacoplo del micrófono junto a VDD, C0G (Knowles: sin dieléctricos de clase 2 cerca del micro)"
 			(at 121.92 124.46 0)
 			(hide yes)
 			(effects
@@ -6407,7 +6408,7 @@
 			)
 		)
 	
-		(property "LCSC Part" "C1525"
+		(property "LCSC Part" "C97946"
 			(at 121.92 124.46 0)
 			(hide yes)
 			(effects
@@ -6416,7 +6417,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL05B104KO5NNNC"
+		(property "MPN" "GRM31C5C1H104JA01L"
 			(at 121.92 124.46 0)
 			(hide yes)
 			(effects
@@ -6425,7 +6426,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung"
+		(property "Manufacturer" "Murata"
 			(at 121.92 124.46 0)
 			(hide yes)
 			(effects
@@ -6478,7 +6479,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "Reserva de V_MIC en la salida de LDSW1, junto al nPM1300 (X5R: lejos del micrófono)"
 			(at 114.3 124.46 0)
 			(hide yes)
 			(effects
