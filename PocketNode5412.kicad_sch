@@ -198,6 +198,123 @@
 		)
 		(uuid "938cec23-2773-459f-91ee-41738fa7df66")
 	)
+	(wire
+		(pts
+			(xy 147.32 116.84)
+			(xy 185.42 116.84)
+		)
+		(uuid "1b445f16-3142-46ac-9a56-b37f8a7f8435")
+	)
+	(wire
+		(pts
+			(xy 147.32 119.38)
+			(xy 185.42 119.38)
+		)
+		(uuid "88d247f9-df9e-49b4-916a-3d0c9c321961")
+	)
+	(wire
+		(pts
+			(xy 147.32 121.92)
+			(xy 185.42 121.92)
+		)
+		(uuid "c90cce96-ebed-4f96-b5b1-3ff19fd2ef75")
+	)
+	(wire
+		(pts
+			(xy 147.32 124.46)
+			(xy 185.42 124.46)
+		)
+		(uuid "0d720a47-1909-49fe-b16e-b9b4a27a8eff")
+	)
+	(wire
+		(pts
+			(xy 147.32 127)
+			(xy 185.42 127)
+		)
+		(uuid "0db1c513-50a6-4aaf-88c0-f862f875a744")
+	)
+	(wire
+		(pts
+			(xy 147.32 129.54)
+			(xy 185.42 129.54)
+		)
+		(uuid "73cbe8a7-7948-43c0-a865-c7929a047eeb")
+	)
+	(wire
+		(pts
+			(xy 147.32 132.08)
+			(xy 185.42 132.08)
+		)
+		(uuid "8277695a-c890-40ba-aa77-16d4237aa9c8")
+	)
+	(wire
+		(pts
+			(xy 147.32 134.62)
+			(xy 185.42 134.62)
+		)
+		(uuid "043341de-0a7f-450a-bd7d-d2acb012fdf1")
+	)
+	(wire
+		(pts
+			(xy 147.32 137.16)
+			(xy 185.42 137.16)
+		)
+		(uuid "36e2ad10-a143-41f6-9281-f296e5d244e7")
+	)
+	(wire
+		(pts
+			(xy 185.42 139.7)
+			(xy 177.8 139.7)
+		)
+		(uuid "264ddea6-9132-4dda-a8c5-0fd22ca8b291")
+	)
+	(wire
+		(pts
+			(xy 185.42 142.24)
+			(xy 177.8 142.24)
+		)
+		(uuid "b5b84a65-eb4d-4e67-bf85-a30ff523fa19")
+	)
+	(label "I2C_SDA"
+		(at 177.8 139.7 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6eea4e1e-2f2f-4a99-aacf-8475a56ebb56")
+	)
+	(label "I2C_SCL"
+		(at 177.8 142.24 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8ac50d81-1f5a-4884-9184-e272ec497066")
+	)
+	(label "I2C_SDA"
+		(at 81.28 43.18 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a4a1b356-1808-446e-816d-764fc53c8869")
+	)
+	(label "I2C_SCL"
+		(at 81.28 45.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b2da3f86-195b-4218-9adf-407632cc889c")
+	)
 	(sheet
 		(at 101.6 38.1)
 		(size 45.72 101.6)
@@ -639,8 +756,8 @@
 		)
 	)
 	(sheet
-		(at 185.42 119.38)
-		(size 45.72 35.56)
+		(at 185.42 114.3)
+		(size 45.72 33.02)
 		(fields_autoplaced)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -655,7 +772,7 @@
 		)
 		(uuid "9ab3ed82-128b-4094-b7f4-a43e490a4140")
 		(property "Sheetname" "Interfaz y sensores"
-			(at 185.42 118.745 0)
+			(at 185.42 113.665 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -666,7 +783,7 @@
 			)
 		)
 		(property "Sheetfile" "05_interfaz.kicad_sch"
-			(at 185.42 155.575 0)
+			(at 185.42 150.495 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -675,6 +792,50 @@
 				)
 				(justify left top)
 			)
+		)
+		(pin "PDM_CLK" input
+			(at 185.42 116.84 180)
+			(uuid "ff40495d-703b-4930-8c57-e422554915c6")
+		)
+		(pin "PDM_DIN" output
+			(at 185.42 119.38 180)
+			(uuid "2189dc8c-9299-4a72-b1b6-fe3ca187638b")
+		)
+		(pin "BTN_UP" output
+			(at 185.42 121.92 180)
+			(uuid "18313d14-f4c6-4045-8011-0a84e8ba4b7e")
+		)
+		(pin "BTN_OK" output
+			(at 185.42 124.46 180)
+			(uuid "7fb64b3a-5522-4b2a-9974-dfadf14b2055")
+		)
+		(pin "BTN_DOWN" output
+			(at 185.42 127 180)
+			(uuid "f0159728-4dd1-4f8d-bf8d-559a9bd20b1a")
+		)
+		(pin "BUZZER" input
+			(at 185.42 129.54 180)
+			(uuid "c1cd280a-4454-45a0-a84a-188f11eeb410")
+		)
+		(pin "LED_STAT" input
+			(at 185.42 132.08 180)
+			(uuid "75df653d-4cb2-48d1-bfb9-775e2c208c55")
+		)
+		(pin "IMU_INT1" output
+			(at 185.42 134.62 180)
+			(uuid "ae39a759-c86d-42ff-a83b-04233e9352a3")
+		)
+		(pin "IMU_INT2" output
+			(at 185.42 137.16 180)
+			(uuid "485f88e7-4f9a-41a4-99cc-8ea472d2fb76")
+		)
+		(pin "I2C_SDA" bidirectional
+			(at 185.42 139.7 180)
+			(uuid "1171fcb8-d84f-4ae1-9e16-b73fc5176594")
+		)
+		(pin "I2C_SCL" input
+			(at 185.42 142.24 180)
+			(uuid "920f189b-b8b8-4a5d-a610-35efa0f35055")
 		)
 		(instances
 			(project "PocketNode5412"

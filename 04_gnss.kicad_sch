@@ -3326,16 +3326,6 @@
 		)
 		(uuid "5888caff-1175-49b7-b057-1151aebdb2c1")
 	)
-	(text "NOTAS · GNSS AT6558R-5N32 (referencias 4xx)\n1. AT6558R-5N32 = GPS + BeiDou, sin GLONASS. UART0 (TXD1/RXD1, pines 19/20) saca NMEA por defecto. Meshtastic: la sonda ATGM33xx ($PCAS06,1) busca HW=ATGM336H/ATGM332D; si el chip suelto contesta otro HW, añadirlo a esa familia (init CASIC de AT6558). Si cae en L76K/MTK manda $PCAS04,7: comprobar que lo acepta o mandar $PCAS04,3 (GPS+BDS)\n2. V_GNSS = BUCK1 del nPM1300 a 3,3 V (apagado al arrancar, GNSS_EN) → VANT_IN, VDD_IO, VDD_POR, DCDC_IN y TCXO. DC/DC interno: DCDC_OUT → L401 4,7 µH → VDX (1,4–1,8 V) → VDD_BBLDO, VDD_RFLDO, VDD_PLDO. BBLDO_OUT 1,2 V → VDD12_BB\n3. VDD_BK desde +3V3 (siempre encendido) por R441: RTC + efemérides con V_GNSS apagado → arranque en caliente ≤ 1 s. Consumo 10 µA típ., 40 µA máx.\n4. Con V_GNSS apagado el MCU deja GNSS_RX y GNSS_RST en bajo o en alta impedancia (la hoja pide entradas en bajo sin VDD_IO). R401/R402 10 k limitan la corriente\n5. Cadena RF: parche AE401 → π de ajuste (C431/R431/C432, sin montar los C) → C433 470 pF → L431 → LNA U402 (20 dB, alimentado y habilitado por ANT_BIAS) → SAW FL401 → L432 4,3 nH → LNA_IN\n   Ganancia externa ≈ 18–19 dB, en el mínimo que pide la hoja (18–35 dB). LNA_IN < 1,2 V DC: el SAW no deja pasar continua\n6. Placa: pistas RF de 50 Ω (coplanar con GND) y cortas; parche sobre plano de masa continuo; TCXO y cristal RTC lejos de L401 y del DC/DC\n7. ON_OFF (pull-up interno) y TEST (pull-down interno) sin conectar; GPIO2–9, TMS y TCK libres. Pines 5, 7, 38 y 40 NC según la hoja\n8. AE401 AIGC005 (25×25×4 mm, 1568 MHz, BW 20 MHz): huella pendiente, falta la hoja con la posición del pin de alimentación"
-		(at 20.32 22.86 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left top)
-		)
-		(uuid "33dbd4c0-3a59-4c90-8123-f9b5862508e6")
-	)
 	(label "ANT_BIAS"
 		(at 105.41 76.2 180)
 		(effects
@@ -3555,6 +3545,11 @@
     (at 287.02 140.97 0)
     (effects (font (size 1.27 1.27)) (justify left bottom))
     (uuid "4927d64b-59a6-4bf3-b08f-c985375c7f19")
+  )
+  (text "NOTAS · GNSS AT6558R-5N32 (referencias 4xx)\n1. AT6558R-5N32 = GPS + BeiDou, sin GLONASS. UART0 (TXD1/RXD1, pines 19/20) saca NMEA por defecto. Meshtastic: la sonda ATGM33xx ($PCAS06,1) busca HW=ATGM336H/ATGM332D; si el chip suelto contesta otro HW, añadirlo a esa familia (init CASIC de AT6558). Si cae en L76K/MTK manda $PCAS04,7: comprobar que lo acepta o mandar $PCAS04,3 (GPS+BDS)\n2. V_GNSS = BUCK1 del nPM1300 a 3,3 V (apagado al arrancar, GNSS_EN) → VANT_IN, VDD_IO, VDD_POR, DCDC_IN y TCXO. DC/DC interno: DCDC_OUT → L401 4,7 µH → VDX (1,4–1,8 V) → VDD_BBLDO, VDD_RFLDO, VDD_PLDO. BBLDO_OUT 1,2 V → VDD12_BB\n3. VDD_BK desde +3V3 (siempre encendido) por R441: RTC + efemérides con V_GNSS apagado → arranque en caliente ≤ 1 s. Consumo 10 µA típ., 40 µA máx.\n4. Con V_GNSS apagado el MCU deja GNSS_RX y GNSS_RST en bajo o en alta impedancia (la hoja pide entradas en bajo sin VDD_IO). R401/R402 10 k limitan la corriente\n5. Cadena RF: parche AE401 → π de ajuste (C431/R431/C432, sin montar los C) → C433 470 pF → L431 → LNA U402 (20 dB, alimentado y habilitado por ANT_BIAS) → SAW FL401 → L432 4,3 nH → LNA_IN\n   Ganancia externa ≈ 18–19 dB, en el mínimo que pide la hoja (18–35 dB). LNA_IN < 1,2 V DC: el SAW no deja pasar continua\n6. Placa: pistas RF de 50 Ω (coplanar con GND) y cortas; parche sobre plano de masa continuo; TCXO y cristal RTC lejos de L401 y del DC/DC\n7. ON_OFF (pull-up interno) y TEST (pull-down interno) sin conectar; GPIO2–9, TMS y TCK libres. Pines 5, 7, 38 y 40 NC según la hoja\n8. AE401 AIGC005 (25×25×4 mm, huella pocketnode:Antenna_Patch_MyAntenna_AIGC005_25x25mm): se pega con adhesivo sobre masa continua (la hoja mide con un plano de 27×27 mm); el pin Ø0,8 pasa por un taladro de 1,0 mm y se suelda en la otra cara, junto a la cadena RF\n   Centrado en 1568 MHz: +0,9 dBi en GPS L1 (1575 MHz) y ≈ −4 dBi en BeiDou B1I (1561 MHz) ⇒ ajustar el π (C431/R431/C432) con VNA dentro de la caja final"
+    (at 20.32 22.86 0)
+    (effects (font (size 1.27 1.27)) (justify left top))
+    (uuid "5d12f58d-1ee1-4c96-a552-eb1a0f839428")
   )(symbol
 		(lib_id "pocketnode:AT6558R-5N32")
 		(at 213.36 139.7 0)
@@ -4022,7 +4017,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "pocketnode:Antenna_Patch_MyAntenna_AIGC005_25x25mm"
 			(at 50.8 96.52 0)
 			(hide yes)
 			(effects
@@ -4031,7 +4026,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.aboosty.com"
 			(at 50.8 96.52 0)
 			(hide yes)
 			(effects
@@ -4040,7 +4035,7 @@
 				)
 			)
 		)
-		(property "Description" "Antena de parche cerámico 25×25×4 mm, 1568 MHz, BW 20 MHz (GPS L1 + BeiDou B1). HUELLA PENDIENTE: falta la hoja con la posición del pin de alimentación"
+		(property "Description" "Antena de parche cerámico pasiva 25×25×4 mm, 1568±10 MHz, BW 20 MHz (GPS L1 / Galileo E1 / BeiDou B1), RHCP, pin de alimentación pasante Ø0,8 mm, montaje con adhesivo"
 			(at 50.8 96.52 0)
 			(hide yes)
 			(effects
