@@ -54,11 +54,11 @@
 	(sheet
 		(at 25.4 38.1)
 		(size 45.72 40.64)
+		(fields_autoplaced)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(stroke
 			(width 0.1524)
 			(type solid)
@@ -88,6 +88,38 @@
 				)
 				(justify left top)
 			)
+		)
+		(pin "VBUS_MCU" output
+			(at 71.12 40.64 0)
+			(uuid "316a3d0d-c18a-4632-8b48-25bcc3f7d15e")
+		)
+		(pin "I2C_SDA" bidirectional
+			(at 71.12 43.18 0)
+			(uuid "8bb29877-78cc-410e-9384-1d5aaf833880")
+		)
+		(pin "I2C_SCL" input
+			(at 71.12 45.72 0)
+			(uuid "327716ac-40de-4cf1-b845-4ea880e2b7ce")
+		)
+		(pin "GNSS_EN" input
+			(at 71.12 48.26 0)
+			(uuid "b41d51bb-b435-4984-928d-c551d2c76328")
+		)
+		(pin "PMIC_INT" output
+			(at 71.12 50.8 0)
+			(uuid "630bc272-a3c3-4e4c-b82e-dceb449f5cb3")
+		)
+		(pin "USB_DP" bidirectional
+			(at 71.12 53.34 0)
+			(uuid "b2e89920-35ff-4e98-a1d6-cee894a60b88")
+		)
+		(pin "USB_DM" bidirectional
+			(at 71.12 55.88 0)
+			(uuid "7ea49939-721f-4790-b570-17e980e3c93c")
+		)
+		(pin "VBAT_SENSE" output
+			(at 71.12 58.42 0)
+			(uuid "893349e7-6a09-4832-a31a-0fd8751a67e8")
 		)
 		(instances
 			(project "PocketNode5412"
