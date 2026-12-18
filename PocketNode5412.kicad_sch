@@ -5,14 +5,207 @@
 	(uuid "5252cf77-91ce-4eec-94c6-b518ea7d1612")
 	(paper "A4")
 	(lib_symbols)
+	(wire
+		(pts
+			(xy 71.12 50.8)
+			(xy 101.6 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "00f3f53c-739c-4894-bf49-d4ade222767a")
+	)
+	(wire
+		(pts
+			(xy 147.32 55.88)
+			(xy 185.42 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1900d352-99d9-42ad-ab21-c0d7d6446466")
+	)
+	(wire
+		(pts
+			(xy 71.12 48.26)
+			(xy 101.6 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2abaed30-30a9-4ebb-a0b2-ad7bf6d4c85d")
+	)
+	(wire
+		(pts
+			(xy 71.12 43.18)
+			(xy 101.6 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "30f7ea96-1ab2-427c-8b6d-227482fc5b32")
+	)
+	(wire
+		(pts
+			(xy 147.32 45.72)
+			(xy 185.42 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3bb6a8ae-6d67-4fcb-8a09-6d5b64d37579")
+	)
+	(wire
+		(pts
+			(xy 71.12 40.64)
+			(xy 101.6 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3f18b82f-bbf0-48f2-8526-c1dc55c22319")
+	)
+	(wire
+		(pts
+			(xy 147.32 50.8)
+			(xy 185.42 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4062d3e8-2970-4ad5-9508-3a2247bd2cc5")
+	)
+	(wire
+		(pts
+			(xy 71.12 53.34)
+			(xy 101.6 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5925d8b0-7c26-464c-9336-e1d7de5c5b20")
+	)
+	(wire
+		(pts
+			(xy 71.12 55.88)
+			(xy 101.6 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6b0bca19-51be-4786-96eb-bbd31d40a426")
+	)
+	(wire
+		(pts
+			(xy 71.12 58.42)
+			(xy 101.6 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "914035a8-1641-499c-a068-affdd74f2323")
+	)
+	(wire
+		(pts
+			(xy 147.32 53.34)
+			(xy 185.42 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "950ef602-8d9f-4221-8976-9f4dd1d3b1f4")
+	)
+	(wire
+		(pts
+			(xy 147.32 48.26)
+			(xy 185.42 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "97f35974-52ee-4474-b094-d9df271164ce")
+	)
+	(wire
+		(pts
+			(xy 71.12 45.72)
+			(xy 101.6 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a125bd01-e843-4e2f-b4d6-809c4b52744d")
+	)
+	(wire
+		(pts
+			(xy 147.32 40.64)
+			(xy 185.42 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bb0e7542-d0e8-47e6-b55c-dddff26cf0bd")
+	)
+	(wire
+		(pts
+			(xy 147.32 43.18)
+			(xy 185.42 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bd06d576-6cad-4a5e-a95d-c9ce801741a5")
+	)
+	(wire
+		(pts
+			(xy 147.32 83.82)
+			(xy 185.42 83.82)
+		)
+		(uuid "311e6583-11f4-4b55-8c7c-9c8cc9fbda0e")
+	)
+	(wire
+		(pts
+			(xy 147.32 86.36)
+			(xy 185.42 86.36)
+		)
+		(uuid "fac66a15-fe48-44b1-99f5-99219e85314a")
+	)
+	(wire
+		(pts
+			(xy 147.32 88.9)
+			(xy 185.42 88.9)
+		)
+		(uuid "61365ee6-df2b-419b-a9fc-a2d4e817f7cb")
+	)
+	(wire
+		(pts
+			(xy 147.32 91.44)
+			(xy 185.42 91.44)
+		)
+		(uuid "938cec23-2773-459f-91ee-41738fa7df66")
+	)
 	(sheet
 		(at 101.6 38.1)
 		(size 45.72 101.6)
+		(fields_autoplaced)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(stroke
 			(width 0.1524)
 			(type solid)
@@ -42,6 +235,274 @@
 				)
 				(justify left top)
 			)
+		)
+		(pin "VBUS_MCU" input
+			(at 101.6 40.64 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "60d7e5ad-ff17-4471-b692-df91dbd4f33f")
+		)
+		(pin "I2C_SDA" bidirectional
+			(at 101.6 43.18 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "fea89b05-9b8f-4b50-83fb-29353384a24a")
+		)
+		(pin "I2C_SCL" output
+			(at 101.6 45.72 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "effe7f75-07b0-489c-a190-4541e4984574")
+		)
+		(pin "GNSS_EN" output
+			(at 101.6 48.26 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "c81acb21-2606-4a5e-b6b2-43c1ed502f05")
+		)
+		(pin "PMIC_INT" input
+			(at 101.6 50.8 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "00959361-8f9a-4119-99a9-7df3af9f3905")
+		)
+		(pin "USB_DP" bidirectional
+			(at 101.6 53.34 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "c901d5c5-25a6-49ee-beda-ed28860a24fe")
+		)
+		(pin "USB_DM" bidirectional
+			(at 101.6 55.88 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "a96fe3e2-bd8b-47bd-b962-76ea0ae62c4e")
+		)
+		(pin "VBAT_SENSE" input
+			(at 101.6 58.42 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "fa02f17b-530c-4f14-bcd0-c35a396da6e4")
+		)
+		(pin "LORA_NSS" output
+			(at 147.32 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "68b37323-8835-409b-831f-c2ba0d076c25")
+		)
+		(pin "LORA_SCK" output
+			(at 147.32 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "a2c56c58-7696-4db4-9e55-4ecac4a75e35")
+		)
+		(pin "LORA_MOSI" output
+			(at 147.32 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "bf5b32cb-ae28-40f3-8705-9e35bd6ac5b5")
+		)
+		(pin "LORA_MISO" input
+			(at 147.32 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "05c429b6-7cba-42dd-99b7-563b4e3801c9")
+		)
+		(pin "LORA_BUSY" input
+			(at 147.32 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "1c107bd1-2137-41a5-8edb-51e137da1c4c")
+		)
+		(pin "LORA_NRESET" output
+			(at 147.32 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "b6787fbe-bdff-43d2-b08d-762f0509699c")
+		)
+		(pin "LORA_IRQ" input
+			(at 147.32 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "049d3efd-cece-45c1-9325-302299e9e813")
+		)
+		(pin "GNSS_TX" input
+			(at 147.32 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "dd0f6518-95da-4cc2-8c9a-b1e27590c150")
+		)
+		(pin "GNSS_RX" output
+			(at 147.32 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "50c8274c-755e-46fc-8640-c9ceef444ee8")
+		)
+		(pin "GNSS_PPS" input
+			(at 147.32 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "3f7be41b-7c72-468a-bbf8-1cad9209d35d")
+		)
+		(pin "GNSS_RST" output
+			(at 147.32 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "55a67c5a-a74a-4f8b-bb54-8e635d895c53")
+		)
+		(pin "BTN_UP" input
+			(at 147.32 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "663506f8-f0be-45cf-b3f7-0154e5f31762")
+		)
+		(pin "BTN_OK" input
+			(at 147.32 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "58bef621-ae74-4781-98fc-f5510a074cf9")
+		)
+		(pin "BTN_DOWN" input
+			(at 147.32 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "cd255491-0fae-4a74-9845-77f4346b7d4b")
+		)
+		(pin "BUZZER" output
+			(at 147.32 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "0f186c9b-7f16-4a84-bf10-a78a5c7e5b94")
+		)
+		(pin "LED_STAT" output
+			(at 147.32 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "3a443e56-1499-4577-b14f-0d4e77fde4aa")
+		)
+		(pin "IMU_INT1" input
+			(at 147.32 134.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "70c5caef-48e2-4182-931d-6eb3a765fda0")
+		)
+		(pin "IMU_INT2" input
+			(at 147.32 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "bea12e22-1289-4dd7-9808-d1c3162c5317")
+		)
+		(pin "PDM_CLK" output
+			(at 147.32 116.84 0)
+			(uuid "fa95c44c-e49c-4599-b067-d8ea39331ba3")
+		)
+		(pin "PDM_DIN" input
+			(at 147.32 119.38 0)
+			(uuid "d39454ac-def0-47ea-8ac0-7e227e113aa4")
 		)
 		(instances
 			(project "PocketNode5412"
@@ -91,34 +552,82 @@
 		)
 		(pin "VBUS_MCU" output
 			(at 71.12 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
 			(uuid "316a3d0d-c18a-4632-8b48-25bcc3f7d15e")
 		)
 		(pin "I2C_SDA" bidirectional
 			(at 71.12 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
 			(uuid "8bb29877-78cc-410e-9384-1d5aaf833880")
 		)
 		(pin "I2C_SCL" input
 			(at 71.12 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
 			(uuid "327716ac-40de-4cf1-b845-4ea880e2b7ce")
 		)
 		(pin "GNSS_EN" input
 			(at 71.12 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
 			(uuid "b41d51bb-b435-4984-928d-c551d2c76328")
 		)
 		(pin "PMIC_INT" output
 			(at 71.12 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
 			(uuid "630bc272-a3c3-4e4c-b82e-dceb449f5cb3")
 		)
 		(pin "USB_DP" bidirectional
 			(at 71.12 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
 			(uuid "b2e89920-35ff-4e98-a1d6-cee894a60b88")
 		)
 		(pin "USB_DM" bidirectional
 			(at 71.12 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
 			(uuid "7ea49939-721f-4790-b570-17e980e3c93c")
 		)
 		(pin "VBAT_SENSE" output
 			(at 71.12 58.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
 			(uuid "893349e7-6a09-4832-a31a-0fd8751a67e8")
 		)
 		(instances
@@ -132,11 +641,11 @@
 	(sheet
 		(at 185.42 119.38)
 		(size 45.72 35.56)
+		(fields_autoplaced)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(stroke
 			(width 0.1524)
 			(type solid)
@@ -178,11 +687,11 @@
 	(sheet
 		(at 185.42 81.28)
 		(size 45.72 25.4)
+		(fields_autoplaced)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(stroke
 			(width 0.1524)
 			(type solid)
@@ -213,6 +722,22 @@
 				(justify left top)
 			)
 		)
+		(pin "GNSS_TX" output
+			(at 185.42 83.82 180)
+			(uuid "f06ad7f1-fe14-4229-8a8a-58168de638e6")
+		)
+		(pin "GNSS_RX" input
+			(at 185.42 86.36 180)
+			(uuid "3cbcee50-fcd1-40aa-a2af-59aeb646d537")
+		)
+		(pin "GNSS_PPS" output
+			(at 185.42 88.9 180)
+			(uuid "812c9eae-3c5d-466a-9467-01bb22502713")
+		)
+		(pin "GNSS_RST" input
+			(at 185.42 91.44 180)
+			(uuid "b42202b6-7b94-4423-ae2d-8b97f79c96d8")
+		)
 		(instances
 			(project "PocketNode5412"
 				(path "/5252cf77-91ce-4eec-94c6-b518ea7d1612"
@@ -224,11 +749,11 @@
 	(sheet
 		(at 185.42 38.1)
 		(size 45.72 30.48)
+		(fields_autoplaced)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(stroke
 			(width 0.1524)
 			(type solid)
@@ -261,73 +786,73 @@
 		)
 		(pin "LORA_NSS" input
 			(at 185.42 40.64 180)
-			(uuid "008264b8-8614-44fc-b746-906abc41d14e")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
+			(uuid "008264b8-8614-44fc-b746-906abc41d14e")
 		)
 		(pin "LORA_SCK" input
 			(at 185.42 43.18 180)
-			(uuid "d287646d-f7ce-4097-bc19-455cc227b342")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
+			(uuid "d287646d-f7ce-4097-bc19-455cc227b342")
 		)
 		(pin "LORA_MOSI" input
 			(at 185.42 45.72 180)
-			(uuid "d320e3b2-37e2-462a-855f-bcf9cc964d90")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
+			(uuid "d320e3b2-37e2-462a-855f-bcf9cc964d90")
 		)
 		(pin "LORA_MISO" output
 			(at 185.42 48.26 180)
-			(uuid "92289207-fee5-43c8-b35f-c01d9ad4a161")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
+			(uuid "92289207-fee5-43c8-b35f-c01d9ad4a161")
 		)
 		(pin "LORA_BUSY" output
 			(at 185.42 50.8 180)
-			(uuid "2e7c7eec-2f34-4b2d-ab26-9e19eb275d71")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
+			(uuid "2e7c7eec-2f34-4b2d-ab26-9e19eb275d71")
 		)
 		(pin "LORA_NRESET" input
 			(at 185.42 53.34 180)
-			(uuid "ab972ee3-41a6-4e7c-aa4c-4d8e3c0e3566")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
+			(uuid "ab972ee3-41a6-4e7c-aa4c-4d8e3c0e3566")
 		)
 		(pin "LORA_IRQ" output
 			(at 185.42 55.88 180)
-			(uuid "31eb3986-b950-4761-8def-8adb410ff71f")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
+			(uuid "31eb3986-b950-4761-8def-8adb410ff71f")
 		)
 		(instances
 			(project "PocketNode5412"
@@ -337,10 +862,10 @@
 			)
 		)
 	)
+	(embedded_fonts no)
 	(sheet_instances
 		(path "/"
 			(page "1")
 		)
 	)
-	(embedded_fonts no)
 )
