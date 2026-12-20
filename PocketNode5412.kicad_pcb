@@ -5125,7 +5125,7 @@
 		(descr "5-pin SAW filter package - 1.1x0.9 mm Body; (see https://www.murata.com/~/media/webrenewal/support/library/catalog/products/filter/rf/p73e.ashx?la=en-gb)")
 		(tags "Filter 5")
 		(property "Reference" "FL401"
-			(at 0 1.6 -90)
+			(at 0 1.6 270)
 			(layer "F.SilkS")
 			(uuid "94c9ef21-c396-4c38-95f4-a1a4719250dd")
 			(effects
@@ -5136,7 +5136,7 @@
 			)
 		)
 		(property "Value" "SAFFB1G56KB0F0A"
-			(at 0 -1.4 -90)
+			(at 0 -1.4 270)
 			(layer "F.Fab")
 			(uuid "23a59812-6ba4-4cc5-8fbc-90c7926af702")
 			(effects
@@ -5147,7 +5147,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1810181724_Murata-Electronics-SAFFB1G56KB0F0AR1X_C91647.pdf"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -5160,7 +5160,7 @@
 			)
 		)
 		(property "Description" "Filtro SAW GPS/GLONASS/BeiDou B1 (1559–1606 MHz), 50 Ω, 1,1×0,9 mm; pin 1 entrada, pin 4 salida"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -5173,7 +5173,7 @@
 			)
 		)
 		(property "LCSC Part" "C91647"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -5186,7 +5186,7 @@
 			)
 		)
 		(property "MPN" "SAFFB1G56KB0F0AR1X"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -5199,7 +5199,7 @@
 			)
 		)
 		(property "Manufacturer" "Murata"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -5385,7 +5385,7 @@
 			(uuid "217739cb-4dff-48c7-a6a8-3357b5800a3a")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 -2.7 -90)
+			(at 0 -2.7 270)
 			(layer "F.Fab")
 			(uuid "83f4b262-3016-4d9e-b234-ea7095e63861")
 			(effects
@@ -16906,7 +16906,7 @@
 		(at 139.15 148 -90)
 		(descr "Lite-On LTST-S270 side-looking LED, 1.65x1.15x0.6 mm; pads per DS22-2000-175 rev H p.7 (1.10x1.10, gap 0.90); lens towards -y; pad 1 = cathode")
 		(property "Reference" "D103"
-			(at 0 -1.8 -90)
+			(at 0 -1.8 270)
 			(layer "F.SilkS")
 			(uuid "34f3873f-e068-4e06-b24e-7d87254f4897")
 			(effects
@@ -16917,7 +16917,7 @@
 			)
 		)
 		(property "Value" "LED verde"
-			(at 0 1.8 -90)
+			(at 0 1.8 270)
 			(layer "F.Fab")
 			(uuid "2463d818-5fcf-4b5a-a53c-2dbae92c500e")
 			(effects
@@ -16928,7 +16928,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1912111437_Lite-On-LTST-S270TGKT_C364567.pdf"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c340a328-1521-43ff-b541-dfe23accf4e0")
@@ -16939,7 +16939,7 @@
 			)
 		)
 		(property "Description" "LED verde de canto (LTST-S270) en LED1 del nPM1300 (cargando)"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "8b04c9f0-073b-4297-a9a9-c9d20efbde5f")
@@ -16950,7 +16950,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -16963,7 +16963,7 @@
 			)
 		)
 		(property "LCSC Part" "C364567"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -16976,7 +16976,7 @@
 			)
 		)
 		(property "MPN" "LTST-S270TGKT"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -16989,7 +16989,7 @@
 			)
 		)
 		(property "Manufacturer" "Lite-On"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -18303,7 +18303,7 @@
 		(descr "QFN, 32 Pin (https://www.espressif.com/sites/default/files/documentation/0a-esp8285_datasheet_en.pdf)")
 		(tags "QFN NoLead")
 		(property "Reference" "U301"
-			(at 0 -3.8 -90)
+			(at 0 -3.8 270)
 			(layer "F.SilkS")
 			(uuid "50e22922-4a1c-468a-8dd9-d2247514d677")
 			(effects
@@ -18314,7 +18314,7 @@
 			)
 		)
 		(property "Value" "LR2012"
-			(at 0 3.8 -90)
+			(at 0 3.8 270)
 			(layer "F.Fab")
 			(uuid "9eec18d1-4f27-4697-b2d0-d8eeb07fea6e")
 			(effects
@@ -18325,7 +18325,7 @@
 			)
 		)
 		(property "Datasheet" "${KIPRJMOD}/datasheets/63293790.LR20xxDatasheet_V2_2.pdf"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e01718be-07b5-4e76-a9ee-68dea5264c2c")
@@ -18336,7 +18336,7 @@
 			)
 		)
 		(property "Description" "Transceptor LoRa LR2012 sub-GHz, +22 dBm, QFN32 5x5"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "40007aa8-65d5-4b56-b981-9c3d5f18a39f")
@@ -18347,7 +18347,7 @@
 			)
 		)
 		(property "KiLib_Generator" "package/no_lead"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "fdd5ca59-9567-4e21-9bc6-c2e18a6bb584")
@@ -18359,7 +18359,7 @@
 			)
 		)
 		(property "MPN" "LR2012IMLTRT"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -18372,7 +18372,7 @@
 			)
 		)
 		(property "Manufacturer" "Semtech"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -18703,7 +18703,7 @@
 			(uuid "7994ea33-40a4-4483-895f-3d488ca37f73")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(uuid "8cdc6969-5ecc-449f-b1c7-7c1b34b9536d")
 			(effects
@@ -24516,7 +24516,7 @@
 		(at 139.15 142 -90)
 		(descr "Lite-On LTST-S270 side-looking LED, 1.65x1.15x0.6 mm; pads per DS22-2000-175 rev H p.7 (1.10x1.10, gap 0.90); lens towards -y; pad 1 = cathode")
 		(property "Reference" "D501"
-			(at 0 -1.8 -90)
+			(at 0 -1.8 270)
 			(layer "F.SilkS")
 			(uuid "6d4c2d05-26f3-419a-b04b-033c5456c539")
 			(effects
@@ -24527,7 +24527,7 @@
 			)
 		)
 		(property "Value" "LED verde"
-			(at 0 1.8 -90)
+			(at 0 1.8 270)
 			(layer "F.Fab")
 			(uuid "6b0ce10c-a666-475e-b046-c99d5dede006")
 			(effects
@@ -24538,7 +24538,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1912111437_Lite-On-LTST-S270TGKT_C364567.pdf"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a113ef95-0ba7-4bfe-b742-b6722fb74b92")
@@ -24549,7 +24549,7 @@
 			)
 		)
 		(property "Description" "LED de estado verde de canto (LTST-S270)"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b9cd02a4-9b88-47c7-a0a5-e151c434ff4e")
@@ -24560,7 +24560,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -24573,7 +24573,7 @@
 			)
 		)
 		(property "LCSC Part" "C364567"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -24586,7 +24586,7 @@
 			)
 		)
 		(property "MPN" "LTST-S270TGKT"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -24599,7 +24599,7 @@
 			)
 		)
 		(property "Manufacturer" "Lite-On"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -28582,7 +28582,7 @@
 		(at 139.15 152 -90)
 		(descr "Lite-On LTST-S270 side-looking LED, 1.65x1.15x0.6 mm; pads per DS22-2000-175 rev H p.7 (1.10x1.10, gap 0.90); lens towards -y; pad 1 = cathode")
 		(property "Reference" "D102"
-			(at 0 -1.8 -90)
+			(at 0 -1.8 270)
 			(layer "F.SilkS")
 			(uuid "f5a46942-ea57-4d1e-a3b2-5327d30a5b4a")
 			(effects
@@ -28593,7 +28593,7 @@
 			)
 		)
 		(property "Value" "LED azul"
-			(at 0 1.8 -90)
+			(at 0 1.8 270)
 			(layer "F.Fab")
 			(uuid "513bd456-b2db-468c-a892-eb7879d5e19d")
 			(effects
@@ -28604,7 +28604,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1810231514_Lite-On-LTST-S270TBKT_C125115.pdf"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e4947c9f-1009-4186-91ab-d2989b36b834")
@@ -28615,7 +28615,7 @@
 			)
 		)
 		(property "Description" "LED azul de canto (LTST-S270) en LED0 del nPM1300 (error del cargador)"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "88349b08-cb1c-41a0-9ea8-b4862973d7b5")
@@ -28626,7 +28626,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -28639,7 +28639,7 @@
 			)
 		)
 		(property "LCSC Part" "C125115"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -28652,7 +28652,7 @@
 			)
 		)
 		(property "MPN" "LTST-S270TBKT"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -28665,7 +28665,7 @@
 			)
 		)
 		(property "Manufacturer" "Lite-On"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -33656,45 +33656,16 @@
 			(layer "Cmts.User")
 			(uuid "56d0cb1b-a723-478a-a89c-d7b02b9ca06f")
 		)
-		(fp_line
-			(start -4.47 -2.47)
-			(end 4.47 -2.47)
+		(fp_rect
+			(start -5.07 -3.32)
+			(end 5.07 5.08)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
+			(fill no)
 			(layer "F.CrtYd")
-			(uuid "ae12111f-0cc5-479b-8a3d-f6f386d96bb1")
-		)
-		(fp_line
-			(start -4.47 5.08)
-			(end -4.47 -2.47)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "4bde8bd3-c878-4b18-81b5-a56f9830cc7f")
-		)
-		(fp_line
-			(start 4.47 -2.47)
-			(end 4.47 5.08)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "f760d71f-912f-4a01-831c-73ef586b2698")
-		)
-		(fp_line
-			(start 4.47 5.08)
-			(end -4.47 5.08)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "7242186f-7505-42a3-9369-7a8552be2926")
+			(uuid "48d7158d-b771-4841-b3ad-8b85da9bea70")
 		)
 		(pad "" np_thru_hole circle
 			(at -2.89 -1.23)
@@ -35527,7 +35498,7 @@
 			(uuid "a6510ef8-100e-4cf2-90ef-c403804d1362")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(uuid "664178a2-fc5e-4452-af55-57f2650cc602")
 			(effects
