@@ -12768,7 +12768,7 @@
 	(footprint "Capacitor_SMD:C_0201_0603Metric"
 		(layer "F.Cu")
 		(uuid "619002d4-4276-4ca6-9f36-e612e87d99ad")
-		(at 45.6 87.845)
+		(at 115.4 122.975)
 		(descr "Capacitor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C416"
@@ -25131,10 +25131,10 @@
 	(footprint "Crystal:Crystal_SMD_2520-4Pin_2.5x2.0mm"
 		(layer "F.Cu")
 		(uuid "ad902769-1de6-4dd1-a771-08eb0e5d155d")
-		(at 115.7 120.8 180)
+		(at 115.4 120.775 90)
 		(descr "SMD2520/4, Crystal, 2.5x2.0mm package, SMD, http://www.newxtal.com/UploadFiles/Images/2012-11-12-09-29-09-776.pdf")
 		(property "Reference" "Y401"
-			(at 0 -2.2 180)
+			(at -2.575 0.225 0)
 			(layer "F.SilkS")
 			(uuid "1b9031ba-0bd4-4d02-b6c9-0a2ece407d66")
 			(effects
@@ -25145,7 +25145,7 @@
 			)
 		)
 		(property "Value" "26MHz 0.5ppm"
-			(at 0 2.2 180)
+			(at 0 2.2 90)
 			(layer "F.Fab")
 			(uuid "930e6c33-7854-43c3-bef9-2d96260e80c7")
 			(effects
@@ -25156,7 +25156,7 @@
 			)
 		)
 		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2312221755_huaxindianzi-2T026000VY_C19725361.pdf"
-			(at 0 0 180)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "dd7c2112-1636-4a6d-a0e3-ac420bbdfccf")
@@ -25167,7 +25167,7 @@
 			)
 		)
 		(property "Description" "TCXO 26 MHz ±0,5 ppm, seno recortado, 1,8–3,3 V, 2520 (frecuencia por defecto del AT6558)"
-			(at 0 0 180)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "5b5a023f-0ad1-4e42-8c05-01e460a82ad6")
@@ -25178,7 +25178,7 @@
 			)
 		)
 		(property "KiLib_Generator" "crystal_resonator_oscillator"
-			(at 0 0 180)
+			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "66457ee5-b4fc-41f3-907d-3e43a88dedc7")
@@ -25190,7 +25190,7 @@
 			)
 		)
 		(property "LCSC Part" "C47018483"
-			(at 0 0 180)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -25203,7 +25203,7 @@
 			)
 		)
 		(property "MPN" "2T026000VX"
-			(at 0 0 180)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -25216,7 +25216,7 @@
 			)
 		)
 		(property "Manufacturer" "HUAXIN (huaxindianzi)"
-			(at 0 0 180)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -25240,16 +25240,6 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -1.71 1.46)
-			(end 1.71 1.46)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "58ceca01-9188-4b55-97d8-c05187fc7fcd")
-		)
-		(fp_line
 			(start -1.71 -1.46)
 			(end -1.71 1.46)
 			(stroke
@@ -25258,6 +25248,16 @@
 			)
 			(layer "F.SilkS")
 			(uuid "3c67183a-d846-4d64-8b6c-9ab59e6ec6e5")
+		)
+		(fp_line
+			(start -1.71 1.46)
+			(end 1.71 1.46)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "58ceca01-9188-4b55-97d8-c05187fc7fcd")
 		)
 		(fp_rect
 			(start -1.75 -1.5)
@@ -25283,7 +25283,7 @@
 			(uuid "94bf6591-8772-46ed-9b00-25ee329b9f0d")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 180)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "1101f7a9-a739-4677-8b80-0faae9de0928")
 			(effects
@@ -25294,7 +25294,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.875 0.7 180)
+			(at -0.875 0.7 90)
 			(size 1.15 1)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -25304,7 +25304,7 @@
 			(uuid "32832e7d-4874-4655-9ca2-71bcf33f8ed7")
 		)
 		(pad "2" smd roundrect
-			(at 0.875 0.7 180)
+			(at 0.875 0.7 90)
 			(size 1.15 1)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -25314,7 +25314,7 @@
 			(uuid "39d1e31a-602b-418c-a086-1e3d8a40c005")
 		)
 		(pad "3" smd roundrect
-			(at 0.875 -0.7 180)
+			(at 0.875 -0.7 90)
 			(size 1.15 1)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -25324,7 +25324,7 @@
 			(uuid "abeaf9e6-de79-4c00-9434-948e5bdbda7d")
 		)
 		(pad "4" smd roundrect
-			(at -0.875 -0.7 180)
+			(at -0.875 -0.7 90)
 			(size 1.15 1)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
