@@ -19,3 +19,8 @@ __pycache__/
 
 # Third-party datasheets and vendor archives (not redistributed)
 datasheets/
+
+# kicad-placement-mcp: solo se versionan las reglas (anclas y restricciones, editadas a mano);
+# medidas, propuestas e imágenes se regeneran
+placement/*
+!placement/*.rules.json
