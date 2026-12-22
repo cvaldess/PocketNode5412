@@ -1,0 +1,447 @@
+{
+ "source": "PocketNode5412. Anclas y restricciones del texto de la sesión de diseño; desacoplos del campo Description de cada condensador. 21-12-2026: U401 con el patillaje del AT6558R (DS-AT6558R V1.11, fig. 5-1), respuesta de la ventana de diseño. 21-12 (2): nears de §6.7/§6.8 (VDD_PLL, VDD_RF, VDD_ANA, DX_OUT, DX_IN, VDD12BB) y separate DC/DC–RF, de la ventana de diseño. 21-12 (3): U101 según la referencia QFN del nPM1300 (PS v1.3, fig. 59, 65, 69): salidas de los buck en el nodo de su bobina, VOUT1/VOUT2 como tomas sin condensador, lazos de entrada y SW, de la ventana de diseño.. 21-12 (4): C410 a 2,1 (L432 no se gira), de la ventana de diseño. 21-12 (5): Y301 movible donde Semtech, NTC y polarización junto al cristal, corte de 0,8 mm (AN1200.106 §4.2.2, fig. 5), de la ventana de diseño. 21-12 (6): U201 según la referencia de Nordic (nRF54LM20B QFN52, config. 1, IPC-356), cadena de antena fija, de la ventana de diseño. 22-12: L432 y C410 donde las puso Carlos (anclas; C410 a 1,5) y entradas de U101 con C103 (BUCK1), C104 (BUCK2) y C105 (pin 20), de la ventana de diseño",
+ "anchors": [
+  "C416",
+  "D102",
+  "D103",
+  "D501",
+  "Y402",
+  "L202",
+  "L203",
+  "L204",
+  "C210",
+  "C211",
+  "C212",
+  "L205",
+  "C213",
+  "C214",
+  "L432",
+  "C410"
+ ],
+ "movable": [
+  "TH101",
+  "TH301",
+  "Y202",
+  "Y301",
+  "Y201"
+ ],
+ "edge_exempt": [
+  "AE201",
+  "D102",
+  "D103",
+  "D501",
+  "J501",
+  "SW101",
+  "SW501",
+  "SW502",
+  "SW503"
+ ],
+ "decoupling": {
+  "C106": "U101:19",
+  "C108": "L102:2",
+  "C110": "U101:12",
+  "C201": "U201:42",
+  "C202": "U201:42",
+  "C203": "U201:6",
+  "C204": "U201:51",
+  "C205": "U201:44",
+  "C206": "U201:46",
+  "C207": "U201:36",
+  "C208": "U201:17",
+  "C209": "U201:18",
+  "C402": "U401:7",
+  "C404": "U401:21",
+  "C405": "U401:23",
+  "C408": "U401:24",
+  "C410": "U401:1",
+  "C412": "U401:38",
+  "C413": "U401:39",
+  "C414": "U401:5",
+  "C415": "U401:6",
+  "C416": "U401:2",
+  "C434": "U402:6",
+  "C435": "U402:6",
+  "C436": "U402:6",
+  "C507": "U101:29",
+  "C107": "L101:2"
+ },
+ "decoupling_exempt": [
+  "U401:10",
+  "U101:1",
+  "U101:32"
+ ],
+ "constraints": [
+  {
+   "type": "zone",
+   "refs": [
+    "L205"
+   ],
+   "rect": [
+    133.8,
+    100.0,
+    140.0,
+    106.2
+   ],
+   "_": "hoja Walsin V09: serie dentro del hueco"
+  },
+  {
+   "type": "near",
+   "a": "TH301",
+   "b": "Y301",
+   "max": 1.0,
+   "_": "NTC pegado al cristal (e776v01a)"
+  },
+  {
+   "type": "near",
+   "a": "Y402",
+   "b": "U401:11",
+   "max": 1.0,
+   "_": "RTC_O (ventana de diseño)"
+  },
+  {
+   "type": "near",
+   "a": "Y402",
+   "b": "U401:12",
+   "max": 1.0,
+   "_": "RTC_I (ventana de diseño)"
+  },
+  {
+   "type": "near",
+   "a": "L432",
+   "b": "FL401:4",
+   "max": 1.0,
+   "_": "serie SAW → RF_IN (ventana de diseño)"
+  },
+  {
+   "type": "near",
+   "a": "L432",
+   "b": "U401:40",
+   "max": 1.0,
+   "_": "serie SAW → RF_IN (ventana de diseño)"
+  },
+  {
+   "type": "near",
+   "a": "C405:1",
+   "b": "L401:2",
+   "max": 0.5,
+   "_": "VCORE: el pad de C405 junto a L401:2 (ventana de diseño)"
+  },
+  {
+   "type": "outside",
+   "rect": [
+    106.6,
+    121.9,
+    107.4,
+    122.45
+   ],
+   "refs": [
+    "C*",
+    "L*",
+    "R*"
+   ],
+   "_": "paso de XREF Y401:3 → U401:3 (ventana de diseño)"
+  },
+  {
+   "type": "near",
+   "a": "C412:1",
+   "b": "U401:38",
+   "max": 1.0,
+   "_": "VDD_PLL, §6.8 (ahora 0,64; para que no se aleje)"
+  },
+  {
+   "type": "near",
+   "a": "C413:1",
+   "b": "U401:39",
+   "max": 1.0,
+   "_": "VDD_RF, §6.8"
+  },
+  {
+   "type": "near",
+   "a": "C410:1",
+   "b": "U401:1",
+   "max": 1.5,
+   "_": "VDD_ANA §6.8"
+  },
+  {
+   "type": "near",
+   "a": "L401:1",
+   "b": "U401:22",
+   "max": 1.0,
+   "_": "DX_OUT corto, §6.7"
+  },
+  {
+   "type": "near",
+   "a": "C404:1",
+   "b": "U401:21",
+   "max": 1.0,
+   "_": "DX_IN ≥ 2,2 µF pegado al pin, §6.7 (ahora 1,63)"
+  },
+  {
+   "type": "near",
+   "a": "C408:1",
+   "b": "U401:24",
+   "max": 1.0,
+   "_": "VDD12BB (ahora 0,59; para que no se aleje al moverlo)"
+  },
+  {
+   "type": "separate",
+   "a": [
+    "L401",
+    "C404",
+    "C405"
+   ],
+   "b": [
+    "FL401",
+    "L432",
+    "U402"
+   ],
+   "min": 5.0,
+   "_": "DC/DC lejos de la RF, §6.7 (measure lo comprueba; place no lo usa al colocar)"
+  },
+  {
+   "type": "near",
+   "a": "C107:1",
+   "b": "L101:2",
+   "max": 1.0,
+   "_": "salida BUCK1 en el nodo de L101 (nPM1300 PS fig. 59 y 65)"
+  },
+  {
+   "type": "near",
+   "a": "C107:2",
+   "b": "U101:2",
+   "max": 3.0,
+   "_": "masa de la salida BUCK1 hacia PVSS1 (fig. 59)"
+  },
+  {
+   "type": "near",
+   "a": "C108:1",
+   "b": "L102:2",
+   "max": 1.0,
+   "_": "salida BUCK2 en el nodo de L102 (fig. 65)"
+  },
+  {
+   "type": "near",
+   "a": "L101:1",
+   "b": "U101:3",
+   "max": 3.0,
+   "_": "SW1 (referencia ~2,5–3 mm, fig. 65)"
+  },
+  {
+   "type": "near",
+   "a": "L102:1",
+   "b": "U101:5",
+   "max": 3.2,
+   "_": "SW2 (referencia ~2,5–3 mm, fig. 65)"
+  },
+  {
+   "type": "near",
+   "a": "C103:2",
+   "b": "U101:2",
+   "max": 2.0,
+   "_": "lazo de entrada BUCK1: masa a PVSS1 (fig. 59)"
+  },
+  {
+   "type": "near",
+   "a": "C104:2",
+   "b": "U101:6",
+   "max": 2.0,
+   "_": "lazo de entrada BUCK2: masa a PVSS2 (fig. 59)"
+  },
+  {
+   "type": "near",
+   "a": "C103:1",
+   "b": "U101:4",
+   "max": 1.0,
+   "_": "VSYS de C103 en PVDD"
+  },
+  {
+   "type": "near",
+   "a": "C104:1",
+   "b": "U101:4",
+   "max": 3.0,
+   "_": "VSYS de C104 hacia PVDD (ahora 2,61)"
+  },
+  {
+   "type": "near",
+   "a": "C105:1",
+   "b": "U101:20",
+   "max": 3.0,
+   "_": "C4 de la fig. 59: VSYS, pin 20 (ahora 2,51)"
+  },
+  {
+   "type": "near",
+   "a": "Y301:1",
+   "b": "U301:5",
+   "max": 1.8,
+   "_": "XTB; Y301 donde Semtech (AN1200.106 fig. 5)"
+  },
+  {
+   "type": "near",
+   "a": "Y301:3",
+   "b": "U301:4",
+   "max": 2.2,
+   "_": "XTA (en la fig. 5 va por vía)"
+  },
+  {
+   "type": "near",
+   "a": "TH301:2",
+   "b": "Y301:2",
+   "max": 0.6,
+   "_": "masa de la NTC frente a la masa del cristal (AN1200.106 §4.2.2)"
+  },
+  {
+   "type": "near",
+   "a": "TH301:1",
+   "b": "U301:3",
+   "max": 1.5,
+   "_": "nodo NTC corto"
+  },
+  {
+   "type": "near",
+   "a": "R301:2",
+   "b": "TH301:1",
+   "max": 0.6,
+   "_": "polarización junto a la NTC (fig. 5)"
+  },
+  {
+   "type": "separate",
+   "a": [
+    "Y301",
+    "TH301"
+   ],
+   "b": [
+    "U301"
+   ],
+   "min": 0.8,
+   "_": "corte de masa entre U301 y el islote cristal+NTC (AN1200.106 §4.2.2)"
+  },
+  {
+   "type": "near",
+   "a": "L201:1",
+   "b": "U201:43",
+   "max": 1.5,
+   "_": "DCC corto (referencia Nordic 1,29)"
+  },
+  {
+   "type": "near",
+   "a": "L201:2",
+   "b": "C205:1",
+   "max": 2.0,
+   "_": "vuelta de la bobina a DECD (ref 1,64)"
+  },
+  {
+   "type": "near",
+   "a": "C205:1",
+   "b": "U201:44",
+   "max": 1.0,
+   "_": "DECD (ref 0,73)"
+  },
+  {
+   "type": "near",
+   "a": "C205:2",
+   "b": "U201:45",
+   "max": 1.0,
+   "_": "masa de DECD frente al pin 45 (ref 0,73)"
+  },
+  {
+   "type": "near",
+   "a": "C202:1",
+   "b": "U201:42",
+   "max": 1.0,
+   "_": "entrada del DC/DC (ref 0,85)"
+  },
+  {
+   "type": "near",
+   "a": "C201:1",
+   "b": "U201:42",
+   "max": 1.8,
+   "_": "entrada del DC/DC, 10 µF (ref 1,63)"
+  },
+  {
+   "type": "separate",
+   "a": [
+    "L201"
+   ],
+   "b": [
+    "Y201",
+    "Y202"
+   ],
+   "min": 2.0,
+   "_": "bobina lejos de los cristales (ref 2,7–3,1; criterio de la ventana)"
+  },
+  {
+   "type": "near",
+   "a": "C206:1",
+   "b": "U201:46",
+   "max": 1.0,
+   "_": "DECA (ref 0,88)"
+  },
+  {
+   "type": "near",
+   "a": "C207:1",
+   "b": "U201:36",
+   "max": 1.0,
+   "_": "DECRF (ref 0,67)"
+  },
+  {
+   "type": "near",
+   "a": "C207:2",
+   "b": "U201:35",
+   "max": 1.5,
+   "_": "masa de DECRF hacia el pin 35 (ref 1,29)"
+  },
+  {
+   "type": "near",
+   "a": "Y201:1",
+   "b": "U201:38",
+   "max": 2.8,
+   "_": "XC2 (ref 1,57)"
+  },
+  {
+   "type": "near",
+   "a": "Y201:3",
+   "b": "U201:37",
+   "max": 3.7,
+   "_": "XC1 (ref 3,66)"
+  },
+  {
+   "type": "separate",
+   "a": [
+    "Y201"
+   ],
+   "b": [
+    "C207"
+   ],
+   "min": 0.8,
+   "_": "paso de XC1 entre el cristal y C207 (ref 1,38; criterio de la ventana)"
+  },
+  {
+   "type": "near",
+   "a": "Y202:2",
+   "b": "U201:48",
+   "max": 3.0,
+   "_": "XL1 (ref 2,68)"
+  },
+  {
+   "type": "near",
+   "a": "Y202:1",
+   "b": "U201:49",
+   "max": 3.5,
+   "_": "XL2 (ref 3,31)"
+  },
+  {
+   "type": "near",
+   "a": "R202:1",
+   "b": "C208:1",
+   "max": 1.0,
+   "_": "R serie VBUS junto a su condensador (ref 0,41)"
+  },
+  {
+   "type": "near",
+   "a": "C208:1",
+   "b": "U201:17",
+   "max": 1.5,
+   "_": "VBUS (ref 0,95)"
+  }
+ ]
+}
