@@ -15405,7 +15405,7 @@
 			(uuid "bbf93124-3842-4d17-9391-d4ea035b8021")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Sensor_Audio.3dshapes/Knowles_LGA-5_3.5x2.65mm.step"
+		(model "${KIPRJMOD}/libs/pocketnode.3dshapes/Knowles_SPH0641LU4H-1_3.5x2.65mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
