@@ -1226,9 +1226,9 @@
 			(uuid "f52de4e7-8865-4b92-936f-ecfd74dc020f")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/KEY-SMD_HX-TS35CA-250GF.wrl"
+		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/KEY-SMD_HX-TS35CA-250GF.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 1.03 1.6)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -4726,9 +4726,9 @@
 			(uuid "1a8229f1-64f4-4001-82c5-7f362a10f0e1")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/KEY-SMD_HX-TS35CA-250GF.wrl"
+		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/KEY-SMD_HX-TS35CA-250GF.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 1.03 1.6)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -15724,9 +15724,9 @@
 			(uuid "82b0c0f2-fcfe-4929-8b7e-170ec0e5834f")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/KEY-SMD_HX-TS35CA-250GF.wrl"
+		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/KEY-SMD_HX-TS35CA-250GF.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 1.03 1.6)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -28620,9 +28620,9 @@
 			(uuid "edd32941-9eb2-4809-91db-9b0340e66787")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/KEY-SMD_HX-TS35CA-250GF.wrl"
+		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/KEY-SMD_HX-TS35CA-250GF.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 1.03 1.6)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -33014,9 +33014,9 @@
 			(uuid "e01ee536-0fea-4a12-829c-a725449ce44a")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/USB-C-SMD_KH-TYPE-C-16P.wrl"
+		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/USB-C-SMD_KH-TYPE-C-16P.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 -1.38 0.09)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -35514,9 +35514,9 @@
 			(uuid "b82592a0-6e48-43a4-9729-203194b1e366")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/OLED-TH_L38.0-W12.0_HS91L02W2C01.wrl"
+		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/OLED-TH_L38.0-W12.0_HS91L02W2C01.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 17.5 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
