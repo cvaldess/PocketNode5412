@@ -9807,7 +9807,7 @@
 			(uuid "53e23c76-882f-46d7-b0f0-7cc03e388334")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_JST.3dshapes/JST_PH_S2B-PH-SM4-TB_1x02-1MP_P2.00mm_Horizontal.step"
+		(model "${KIPRJMOD}/libs/pocketnode.3dshapes/JST_PH_S2B-PH-SM4-TB_1x02_Horizontal.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -16526,6 +16526,17 @@
 			(uuid "e7c043e7-ff57-4b12-a7a8-eb2538fbe4c3")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/libs/pocketnode.3dshapes/LED_LiteOn_LTST-S270_SideView.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Package_DFN_QFN:VQFN-52-1EP_6x6mm_P0.4mm_EP4.7x4.7mm"
 		(layer "F.Cu")
@@ -24043,6 +24054,17 @@
 			(uuid "19727d23-8ab1-4758-bad5-e11e25b8eb33")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/libs/pocketnode.3dshapes/LED_LiteOn_LTST-S270_SideView.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "easyeda2kicad:BUZ-SMD_3P-L5.0-W5.0-P3.50-BL"
 		(layer "F.Cu")
@@ -27918,6 +27940,17 @@
 			(uuid "adc79596-4db1-40a5-8ccd-723745fac75d")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/libs/pocketnode.3dshapes/LED_LiteOn_LTST-S270_SideView.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "F.Cu")
@@ -35147,6 +35180,17 @@
 			(uuid "6f7e6ab4-a781-4e5c-a39d-49b2d1ee3a19")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/libs/pocketnode.3dshapes/Antenna_Patch_MyAntenna_AIGC005_25x25x4mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "TestPoint:TestPoint_Pad_D1.0mm"
 		(layer "B.Cu")
