@@ -3389,17 +3389,6 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "NOTAS · INTERFAZ Y SENSORES (referencias 5xx)\n1. Bus I²C (P0.03 SDA / P0.04 SCL) compartido con el nPM1300 (0x6B): R501/R502 4k7 a +3V3 son las únicas pull-ups del bus.\n   OLED SSD1306 0x3C, SHT41 0x44, QMA6100P 0x12. Qwiic J501 (JST SH: 1 GND, 2 3V3, 3 SDA, 4 SCL) para sensores externos\n2. U502 QMA6100P en modo I²C (SENB a VDD) con AD0 a GND → 0x12, la dirección que busca Meshtastic (QMA6100P_ADDR).\n   INT1/INT2 → P1.01/P1.02 (pads NFC como GPIO). RESV1, RESV2 y NC al aire, como la figura 4 de la hoja. Desacoplo 100 nF + 2,2 µF\n3. U501 Nyfea FSHT41-P (C55108905), elegido (el mismo de la V2)\n4. MK501 SPH0641LU4H-1 (PDM, puerto inferior, hoja de Knowles comprobada): V_MIC = LDSW1 del nPM1300 (LSIN1 = +3V3), encendido sólo al escuchar.\n   SEL a VDD: el micro saca el dato en el flanco de subida y se captura en el de bajada = PDM.MODE.EDGE LeftFalling (valor por defecto del nRF)\n   Knowles: sin dieléctricos de clase 2 junto al micro ⇒ C506 100 nF C0G (1206) pegado a VDD; C507 1 µF X5R en la salida de LDSW1, junto al nPM1300\n   Placa: taladro del puerto en la huella (Ø0,5 mm; puerto del micro Ø0,325) y anillo de GND alrededor\n5. SW501–SW503 a GND con el pull-up interno del nRF. El botón de encendido es SW101 (SHPHLD del nPM1300, hoja 1)\n6. Zumbador BZ501 HYG-5020A (magnético, 4 kHz): PWM en BUZZER → R504 → Q501 BSS138; R505 100k lo deja apagado en el arranque,\n   D502 recoge el pico de la bobina y R506 ‖ R507 (5 Ω) limitan la corriente desde VSYS. Igual que la V2. Poco stock en LCSC (453): se deja así por ahora\n7. OLED DS501 HS91L02W2C01 (SSD1306, 128×32) siempre en +3V3: en reposo el firmware la apaga por I²C (Display OFF)"
-		(exclude_from_sim no)
-		(at 228.6 101.6 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left top)
-		)
-		(uuid "779b65b4-db17-49ef-8cee-38a306ac1843")
-	)
 	(junction
 		(at 175.26 171.45)
 		(diameter 0)
@@ -4181,7 +4170,12 @@
 		)
 		(uuid "fe2c5aed-4d75-42cb-ba80-96223453f928")
 	)
-	(symbol
+	
+  (text "NOTAS · INTERFAZ Y SENSORES (referencias 5xx)\n1. Bus I²C (P0.03 SDA / P0.04 SCL) compartido con el nPM1300 (0x6B): R501/R502 4k7 a +3V3 son las únicas pull-ups del bus.\n   OLED SSD1306 0x3C, SHT41 0x44, QMA6100P 0x12. Qwiic J501 (JST SH: 1 GND, 2 3V3, 3 SDA, 4 SCL) para sensores externos\n2. U502 QMA6100P en modo I²C (SENB a VDD) con AD0 a GND → 0x12, la dirección que busca Meshtastic (QMA6100P_ADDR).\n   INT1/INT2 → P1.31/P1.00. RESV1, RESV2 y NC al aire, como la figura 4 de la hoja. Desacoplo 100 nF + 2,2 µF\n3. U501 Nyfea FSHT41-P (C55108905), elegido (el mismo de la V2)\n4. MK501 SPH0641LU4H-1 (PDM, puerto inferior, hoja de Knowles comprobada): V_MIC = LDSW1 del nPM1300 (LSIN1 = +3V3), encendido sólo al escuchar.\n   SEL a VDD: el micro saca el dato en el flanco de subida y se captura en el de bajada = PDM.MODE.EDGE LeftFalling (valor por defecto del nRF)\n   Knowles: sin dieléctricos de clase 2 junto al micro ⇒ C506 100 nF C0G (1206) pegado a VDD; C507 1 µF X5R en la salida de LDSW1, junto al nPM1300\n   Placa: taladro del puerto en la huella (Ø0,5 mm; puerto del micro Ø0,325) y anillo de GND alrededor\n5. SW501–SW503 a GND con el pull-up interno del nRF. El botón de encendido es SW101 (SHPHLD del nPM1300, hoja 1)\n6. Zumbador BZ501 HYG-5020A (magnético, 4 kHz): PWM en BUZZER → R504 → Q501 BSS138; R505 100k lo deja apagado en el arranque,\n   D502 recoge el pico de la bobina y R506 ‖ R507 (5 Ω) limitan la corriente desde VSYS. Igual que la V2. Poco stock en LCSC (453): se deja así por ahora\n7. OLED DS501 HS91L02W2C01 (SSD1306, 128×32) siempre en +3V3: en reposo el firmware la apaga por I²C (Display OFF)"
+    (at 228.6 101.6 0)
+    (effects (font (size 1.27 1.27)) (justify left top))
+    (uuid "346c06b5-55b1-4e9e-848d-50f8ff6a9539")
+  )(symbol
 		(lib_id "pocketnode:HYG-5020A")
 		(at 185.42 181.61 0)
 		(unit 1)

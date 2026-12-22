@@ -1,0 +1,121 @@
+(footprint "Molex_Micro-Lock_Plus_505567-0271_1x02-1MP_P1.25mm_Horizontal"
+  (version 20240108)
+  (generator "konnect")
+  (layer "F.Cu")
+  (descr "Molex Micro-Lock Plus 505567-0271, 2 contactos, paso 1,25 mm, SMD acostado, 3,9 mm de alto. Boca hacia -Y. Patrón de pads de EasyEDA (C5197296), sin contrastar con el plano 5055670271_sd de Molex")
+  (attr smd)
+  (pad "1" smd roundrect (at 0.625 1.75) (size 0.8 1.2) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.25))
+  (pad "2" smd roundrect (at -0.625 1.75) (size 0.8 1.2) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.25))
+  (pad "MP" smd roundrect (at 2.53 -0.55) (size 1.3 2.15) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.19))
+  (pad "MP" smd roundrect (at -2.53 -0.55) (size 1.3 2.15) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.19))
+  (fp_rect
+    (start -3.43 -2.35)
+    (end 3.43 2.6)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (fill no)
+    (layer "F.CrtYd")
+    (uuid "145aacf6-34c3-47b5-b014-79c3d3fb62cd")
+  )
+  (fp_line
+    (start -2.985 -1.89)
+    (end -2.985 -2.21)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "ce93c27a-1386-4319-abf5-70b1373a9be8")
+  )
+  (fp_line
+    (start -2.985 -2.21)
+    (end 2.985 -2.21)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "04b3639f-8c98-4110-84dc-988bc83f5c34")
+  )
+  (fp_line
+    (start 2.985 -2.21)
+    (end 2.985 -1.89)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "08a2ecb6-2c04-406d-9aaa-ed2bc87d4764")
+  )
+  (fp_line
+    (start -2.985 0.79)
+    (end -2.985 2.21)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "18208ff4-92f0-43c7-9472-aa55554f7414")
+  )
+  (fp_line
+    (start -2.985 2.21)
+    (end -1.3 2.21)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "2f6cdd41-e1a3-4d85-b40f-e155ab57f2a4")
+  )
+  (fp_line
+    (start 2.985 0.79)
+    (end 2.985 2.21)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "d42d86ce-13b2-4095-9afe-5476b9490af9")
+  )
+  (fp_line
+    (start 2.985 2.21)
+    (end 1.3 2.21)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "ebe8eb82-676b-4278-9dae-078393afc9b9")
+  )
+  (fp_line
+    (start 1.3 2.21)
+    (end 1.3 2.5)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "441927dc-79d8-4ae7-b5ce-2fc974a13fcb")
+  )
+  (fp_poly
+    (pts
+      (xy -2.875 -2.1) (xy 2.875 -2.1) (xy 2.875 2.1) (xy 1.125 2.1) (xy 0.625 1.6) (xy 0.125 2.1) (xy -2.875 2.1)
+    )
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (fill no)
+    (layer "F.Fab")
+    (uuid "4f15d4be-799a-4be1-989f-937b40aa2c34")
+  )
+  (fp_text reference "REF**" (at 0.0000 -2.8750 0) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))))
+  (fp_text value "Molex_Micro-Lock_Plus_505567-0271_1x02-1MP_P1.25mm_Horizontal" (at 0.0000 3.6000 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+  (model "${KIPRJMOD}/libs/pocketnode.3dshapes/Molex_Micro-Lock_Plus_505567-0271_1x02_Horizontal.step"
+    (offset (xyz 0 0 0))
+    (scale (xyz 1 1 1))
+    (rotate (xyz 0 0 0))
+  )
+)
