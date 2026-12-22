@@ -7509,7 +7509,7 @@
 	(footprint "Connector_PinHeader_1.27mm:PinHeader_2x05_P1.27mm_Vertical_SMD"
 		(layer "F.Cu")
 		(uuid "48153889-41d3-46ce-89c9-3b86d9c08dc8")
-		(at 105 107.4)
+		(at 105 108.2)
 		(descr "surface-mounted straight pin header, 2x05, 1.27mm pitch, double rows")
 		(tags "Surface mounted pin header SMD 2x05 1.27mm double row")
 		(property "Reference" "J201"
@@ -31495,6 +31495,17 @@
 			(uuid "d5610a62-627d-4dbd-99b9-2113216823d8")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/libs/pocketnode.3dshapes/Crystal_MicroCrystal_CM8V-T1A_2.0x1.2x0.6mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Inductor_SMD:L_0603_1608Metric"
 		(layer "F.Cu")
