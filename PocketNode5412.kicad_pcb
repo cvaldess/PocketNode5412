@@ -350,11 +350,11 @@
 	(footprint "Inductor_SMD:L_0201_0603Metric"
 		(layer "F.Cu")
 		(uuid "0769334f-6ec3-4533-aac3-0c285bfc33c6")
-		(at 127.25 163.5)
+		(at 129.55 164.16 90)
 		(descr "Inductor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
 		(tags "inductor")
 		(property "Reference" "FB301"
-			(at 0 -1.05 0)
+			(at 0 -1.05 90)
 			(layer "F.SilkS")
 			(uuid "1ee35fda-29e4-4c09-a2d3-a9795416f5a1")
 			(effects
@@ -365,7 +365,7 @@
 			)
 		)
 		(property "Value" "50R@100MHz"
-			(at 0 1.05 0)
+			(at 0 1.05 90)
 			(layer "F.Fab")
 			(uuid "fe3cbb10-70cd-4139-a873-4ea2864e85bf")
 			(effects
@@ -376,7 +376,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "fb8da349-f9c4-499e-b9d3-3cc81a941b06")
@@ -387,7 +387,7 @@
 			)
 		)
 		(property "Description" "Ferrita 50 Ω @100 MHz, 400 mA, 0201 (VDCC1 → VDCC2)"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f250c877-1bd6-45e0-9bf4-f973d1c49986")
@@ -398,7 +398,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "124a690a-5edd-4902-91cb-375e18fd6f2c")
@@ -410,7 +410,7 @@
 			)
 		)
 		(property "MPN" "BLM03EB500SN1D"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -423,7 +423,7 @@
 			)
 		)
 		(property "Manufacturer" "Murata"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -470,7 +470,7 @@
 			(uuid "2bbeb9b6-7a66-4f4e-a434-0b43a0ec90b9")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 -0.68 0)
+			(at 0 -0.68 90)
 			(layer "F.Fab")
 			(uuid "4075e4ec-7188-470e-bbe2-5750d40543be")
 			(effects
@@ -481,21 +481,21 @@
 			)
 		)
 		(pad "" smd roundrect
-			(at -0.345 0)
+			(at -0.345 0 90)
 			(size 0.318 0.36)
 			(layers "F.Paste")
 			(roundrect_rratio 0.25)
 			(uuid "c9917120-2f8e-46fd-9cec-8ad5281505d4")
 		)
 		(pad "" smd roundrect
-			(at 0.345 0)
+			(at 0.345 0 90)
 			(size 0.318 0.36)
 			(layers "F.Paste")
 			(roundrect_rratio 0.25)
 			(uuid "2b382a57-d1dc-4261-856a-f57ccfd3ab63")
 		)
 		(pad "1" smd roundrect
-			(at -0.32 0)
+			(at -0.32 0 90)
 			(size 0.46 0.4)
 			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.25)
@@ -504,7 +504,7 @@
 			(uuid "d4ea081c-ea1e-49b4-b3bf-6c7825775c59")
 		)
 		(pad "2" smd roundrect
-			(at 0.32 0)
+			(at 0.32 0 90)
 			(size 0.46 0.4)
 			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.25)
@@ -1438,7 +1438,7 @@
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "13b7b0f3-5c80-40cf-bde5-3b81890a3b81")
-		(at 123.5 116.5 180)
+		(at 115.3 126.5 180)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R401"
@@ -2390,11 +2390,11 @@
 	(footprint "Resistor_SMD:R_0201_0603Metric"
 		(layer "F.Cu")
 		(uuid "1d72e864-8e21-454d-9a71-81521dda2862")
-		(at 127 146 90)
+		(at 127.18 163 -90)
 		(descr "Resistor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
 		(tags "resistor")
 		(property "Reference" "R302"
-			(at 0 -1.05 90)
+			(at 0 -1.05 -90)
 			(layer "F.SilkS")
 			(uuid "fa80ba5f-fa2d-4469-a26c-7a41f7f6c7c6")
 			(effects
@@ -2405,7 +2405,7 @@
 			)
 		)
 		(property "Value" "220R"
-			(at 0 1.05 90)
+			(at 0 1.05 -90)
 			(layer "F.Fab")
 			(uuid "7d260aaa-2670-415b-b6bc-68e4cc7fae98")
 			(effects
@@ -2416,7 +2416,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 90)
+			(at 0 0 -90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b6344448-d759-4fbf-9b90-cd79341a8d5d")
@@ -2427,7 +2427,7 @@
 			)
 		)
 		(property "Description" "Resistencia serie 220 Ω 5 % 0201 (SPI NSS)"
-			(at 0 0 90)
+			(at 0 0 -90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e1c29042-d912-423d-8e21-c3b3033aa725")
@@ -2438,7 +2438,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 90)
+			(at 0 0 -90)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "41744dd0-b5a7-4b94-9fc0-7d4773df753c")
@@ -2450,7 +2450,7 @@
 			)
 		)
 		(property "MPN" "CRCW0201220RJNED"
-			(at 0 0 90)
+			(at 0 0 -90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -2463,7 +2463,7 @@
 			)
 		)
 		(property "Manufacturer" "Vishay/Dale"
-			(at 0 0 90)
+			(at 0 0 -90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -2510,7 +2510,7 @@
 			(uuid "a823ae81-d4e1-4eb9-b5ed-87a06333475e")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 -0.68 90)
+			(at 0 -0.68 270)
 			(layer "F.Fab")
 			(uuid "aa55b40c-6c65-4d99-8ed3-f4bef1792ea8")
 			(effects
@@ -2521,21 +2521,21 @@
 			)
 		)
 		(pad "" smd roundrect
-			(at -0.345 0 90)
+			(at -0.345 0 270)
 			(size 0.318 0.36)
 			(layers "F.Paste")
 			(roundrect_rratio 0.25)
 			(uuid "7c304a06-06b0-4945-a47a-dfa5431df185")
 		)
 		(pad "" smd roundrect
-			(at 0.345 0 90)
+			(at 0.345 0 270)
 			(size 0.318 0.36)
 			(layers "F.Paste")
 			(roundrect_rratio 0.25)
 			(uuid "c2261646-7e15-45c0-b119-d9dab7a72c46")
 		)
 		(pad "1" smd roundrect
-			(at -0.32 0 90)
+			(at -0.32 0 270)
 			(size 0.46 0.4)
 			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.25)
@@ -2544,7 +2544,7 @@
 			(uuid "e494c066-2acf-4f74-888a-20e34c7b85f5")
 		)
 		(pad "2" smd roundrect
-			(at 0.32 0 90)
+			(at 0.32 0 270)
 			(size 0.46 0.4)
 			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.25)
@@ -2568,11 +2568,11 @@
 	(footprint "Resistor_SMD:R_0201_0603Metric"
 		(layer "F.Cu")
 		(uuid "1fd54365-18cd-4425-a326-22f6eca15468")
-		(at 127 152 90)
+		(at 126.48 163 -90)
 		(descr "Resistor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
 		(tags "resistor")
 		(property "Reference" "R303"
-			(at 0 -1.05 90)
+			(at 0 -1.05 -90)
 			(layer "F.SilkS")
 			(uuid "812eaa17-b703-4808-881b-a07f7b1470fd")
 			(effects
@@ -2583,7 +2583,7 @@
 			)
 		)
 		(property "Value" "220R"
-			(at 0 1.05 90)
+			(at 0 1.05 -90)
 			(layer "F.Fab")
 			(uuid "37cdf414-c2d4-4395-a9b1-c8e79b398c71")
 			(effects
@@ -2594,7 +2594,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 90)
+			(at 0 0 -90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "82a0ff3b-f83a-4718-b392-8a47865ef806")
@@ -2605,7 +2605,7 @@
 			)
 		)
 		(property "Description" "Resistencia serie 220 Ω 5 % 0201 (SPI SCK)"
-			(at 0 0 90)
+			(at 0 0 -90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "8ff72283-148b-40dd-8e90-f38af1440cf0")
@@ -2616,7 +2616,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 90)
+			(at 0 0 -90)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "8323cff1-f48b-4951-8f49-f42969bd6ab7")
@@ -2628,7 +2628,7 @@
 			)
 		)
 		(property "MPN" "CRCW0201220RJNED"
-			(at 0 0 90)
+			(at 0 0 -90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -2641,7 +2641,7 @@
 			)
 		)
 		(property "Manufacturer" "Vishay/Dale"
-			(at 0 0 90)
+			(at 0 0 -90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -2688,7 +2688,7 @@
 			(uuid "8c8e4fe3-b03a-46e9-995f-9224744c958d")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 -0.68 90)
+			(at 0 -0.68 270)
 			(layer "F.Fab")
 			(uuid "e7e14965-f388-4bd7-9a75-4d2b14636811")
 			(effects
@@ -2699,21 +2699,21 @@
 			)
 		)
 		(pad "" smd roundrect
-			(at -0.345 0 90)
+			(at -0.345 0 270)
 			(size 0.318 0.36)
 			(layers "F.Paste")
 			(roundrect_rratio 0.25)
 			(uuid "e131b6df-084d-4605-ba47-1c448bf4fd33")
 		)
 		(pad "" smd roundrect
-			(at 0.345 0 90)
+			(at 0.345 0 270)
 			(size 0.318 0.36)
 			(layers "F.Paste")
 			(roundrect_rratio 0.25)
 			(uuid "0cfd6349-806d-4b9b-ac23-2ec87786e452")
 		)
 		(pad "1" smd roundrect
-			(at -0.32 0 90)
+			(at -0.32 0 270)
 			(size 0.46 0.4)
 			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.25)
@@ -2722,7 +2722,7 @@
 			(uuid "e92625e7-be1e-4bf8-a008-7f5724feb735")
 		)
 		(pad "2" smd roundrect
-			(at 0.32 0 90)
+			(at 0.32 0 270)
 			(size 0.46 0.4)
 			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.25)
@@ -6097,11 +6097,11 @@
 	(footprint "Resistor_SMD:R_0201_0603Metric"
 		(layer "F.Cu")
 		(uuid "4111c8ec-cdd2-4979-978d-341a319afee7")
-		(at 126 147 90)
+		(at 125.26 162.54 180)
 		(descr "Resistor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
 		(tags "resistor")
 		(property "Reference" "R305"
-			(at 0 -1.05 90)
+			(at 0 -1.05 180)
 			(layer "F.SilkS")
 			(uuid "12cd26ac-29fc-4032-b4cf-11ce07b49b0a")
 			(effects
@@ -6112,7 +6112,7 @@
 			)
 		)
 		(property "Value" "0R"
-			(at 0 1.05 90)
+			(at 0 1.05 180)
 			(layer "F.Fab")
 			(uuid "5d38b556-416a-4f4a-a51b-aeb24f7d7273")
 			(effects
@@ -6123,7 +6123,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 90)
+			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "63d4d324-86d1-4500-accf-6c2acbb2d431")
@@ -6134,7 +6134,7 @@
 			)
 		)
 		(property "Description" "Puente 0 Ω 0201 (SPI MISO)"
-			(at 0 0 90)
+			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ac758bad-7d8c-4df9-a65d-a0c54d735421")
@@ -6145,7 +6145,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 90)
+			(at 0 0 180)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "be054b8c-576b-4c05-8baa-213c029f2e3f")
@@ -6157,7 +6157,7 @@
 			)
 		)
 		(property "MPN" "CRCW02010000Z0ED"
-			(at 0 0 90)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -6170,7 +6170,7 @@
 			)
 		)
 		(property "Manufacturer" "Vishay/Dale"
-			(at 0 0 90)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -6217,7 +6217,7 @@
 			(uuid "2bf196bd-4c85-45d2-9bbd-79503198ea32")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 -0.68 90)
+			(at 0 -0.68 180)
 			(layer "F.Fab")
 			(uuid "1bb91272-a4bb-46fd-997d-dc250f10c6a8")
 			(effects
@@ -6228,21 +6228,21 @@
 			)
 		)
 		(pad "" smd roundrect
-			(at -0.345 0 90)
+			(at -0.345 0 180)
 			(size 0.318 0.36)
 			(layers "F.Paste")
 			(roundrect_rratio 0.25)
 			(uuid "a600e7c7-9220-4205-99e1-9cd6659f940a")
 		)
 		(pad "" smd roundrect
-			(at 0.345 0 90)
+			(at 0.345 0 180)
 			(size 0.318 0.36)
 			(layers "F.Paste")
 			(roundrect_rratio 0.25)
 			(uuid "61c18bfd-65e0-4e10-badb-7310b0f2eb4d")
 		)
 		(pad "1" smd roundrect
-			(at -0.32 0 90)
+			(at -0.32 0 180)
 			(size 0.46 0.4)
 			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.25)
@@ -6251,7 +6251,7 @@
 			(uuid "e3af1f49-efc8-4244-a4e0-1da368af2da8")
 		)
 		(pad "2" smd roundrect
-			(at 0.32 0 90)
+			(at 0.32 0 180)
 			(size 0.46 0.4)
 			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.25)
@@ -8325,11 +8325,11 @@
 	(footprint "Resistor_SMD:R_0201_0603Metric"
 		(layer "F.Cu")
 		(uuid "4b9b2481-2e12-4502-b449-354760006c5f")
-		(at 126 124 90)
+		(at 127.88 162.86 -90)
 		(descr "Resistor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
 		(tags "resistor")
 		(property "Reference" "R306"
-			(at 0 -1.05 90)
+			(at 0 -1.05 -90)
 			(layer "F.SilkS")
 			(uuid "87468c8d-82c9-45be-8560-f4fd9d695a41")
 			(effects
@@ -8340,7 +8340,7 @@
 			)
 		)
 		(property "Value" "470R"
-			(at 0 1.05 90)
+			(at 0 1.05 -90)
 			(layer "F.Fab")
 			(uuid "d2c9dcf5-56b8-4519-a11a-e95db2af5555")
 			(effects
@@ -8351,7 +8351,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 90)
+			(at 0 0 -90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "3bd1e4c1-f5b2-48d2-826f-35c57297b82a")
@@ -8362,7 +8362,7 @@
 			)
 		)
 		(property "Description" "Resistencia serie 470 Ω 5 % 0201 (BUSY)"
-			(at 0 0 90)
+			(at 0 0 -90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "391e25b6-27eb-42d4-95cd-f91e5c022108")
@@ -8373,7 +8373,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 90)
+			(at 0 0 -90)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "abecd016-3f25-4dde-9cb6-afe71178a7dc")
@@ -8385,7 +8385,7 @@
 			)
 		)
 		(property "MPN" "CRCW0201470RJNED"
-			(at 0 0 90)
+			(at 0 0 -90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -8398,7 +8398,7 @@
 			)
 		)
 		(property "Manufacturer" "Vishay/Dale"
-			(at 0 0 90)
+			(at 0 0 -90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -8445,7 +8445,7 @@
 			(uuid "22ef542d-8a29-4d73-bba9-f25ce7afde28")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 -0.68 90)
+			(at 0 -0.68 270)
 			(layer "F.Fab")
 			(uuid "99516e8d-993f-41ef-99c5-9a458a3488c2")
 			(effects
@@ -8456,21 +8456,21 @@
 			)
 		)
 		(pad "" smd roundrect
-			(at -0.345 0 90)
+			(at -0.345 0 270)
 			(size 0.318 0.36)
 			(layers "F.Paste")
 			(roundrect_rratio 0.25)
 			(uuid "8d5cfee1-9fcf-4607-80a8-d9f31e31017a")
 		)
 		(pad "" smd roundrect
-			(at 0.345 0 90)
+			(at 0.345 0 270)
 			(size 0.318 0.36)
 			(layers "F.Paste")
 			(roundrect_rratio 0.25)
 			(uuid "d12de1c5-c9e6-4507-a4b0-c18ba1bd9337")
 		)
 		(pad "1" smd roundrect
-			(at -0.32 0 90)
+			(at -0.32 0 270)
 			(size 0.46 0.4)
 			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.25)
@@ -8479,7 +8479,7 @@
 			(uuid "d8407349-b75e-4ac1-82d9-c51788538395")
 		)
 		(pad "2" smd roundrect
-			(at 0.32 0 90)
+			(at 0.32 0 270)
 			(size 0.46 0.4)
 			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.25)
@@ -11638,7 +11638,7 @@
 	(footprint "Capacitor_SMD:C_0201_0603Metric"
 		(layer "F.Cu")
 		(uuid "5de2bada-1fa9-413a-b3a5-bda3047592f0")
-		(at 123.75 163 -90)
+		(at 123.72 162.8 -90)
 		(descr "Capacitor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C307"
@@ -13522,7 +13522,7 @@
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "750e39a5-8946-4258-b780-706db4b2c32e")
-		(at 117 155)
+		(at 123 141)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "TH101"
@@ -13719,7 +13719,7 @@
 	(footprint "Diode_SMD:D_SOD-523"
 		(layer "F.Cu")
 		(uuid "775e5c90-4232-45f8-8624-4d4a2bb4486e")
-		(at 124 149.25 90)
+		(at 115.7 161.5 90)
 		(descr "http://www.diodes.com/datasheets/ap02001.pdf p.144")
 		(tags "Diode SOD523")
 		(property "Reference" "D101"
@@ -19102,7 +19102,7 @@
 	(footprint "Resistor_SMD:R_0201_0603Metric"
 		(layer "F.Cu")
 		(uuid "94a2a389-9000-499c-8b20-6eb852383a54")
-		(at 132.5 108)
+		(at 132.5 107.75)
 		(descr "Resistor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
 		(tags "resistor")
 		(property "Reference" "R203"
@@ -21432,11 +21432,11 @@
 	(footprint "Resistor_SMD:R_0201_0603Metric"
 		(layer "F.Cu")
 		(uuid "9ddd0729-9194-4694-98cb-9530776a8fc1")
-		(at 128 117 90)
+		(at 122.2 156.95 180)
 		(descr "Resistor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
 		(tags "resistor")
 		(property "Reference" "R308"
-			(at 0 -1.05 90)
+			(at 0 -1.05 180)
 			(layer "F.SilkS")
 			(uuid "10838846-c9d3-4379-993f-dadb75764726")
 			(effects
@@ -21447,7 +21447,7 @@
 			)
 		)
 		(property "Value" "470R"
-			(at 0 1.05 90)
+			(at 0 1.05 180)
 			(layer "F.Fab")
 			(uuid "fc8e8c0e-0f2e-468d-ac86-317880c4498b")
 			(effects
@@ -21458,7 +21458,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 90)
+			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b5b565e1-81c2-493c-b126-c7ee428b052d")
@@ -21469,7 +21469,7 @@
 			)
 		)
 		(property "Description" "Resistencia serie 470 Ω 5 % 0201 (DIO8 → IRQ)"
-			(at 0 0 90)
+			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "bb0f8743-550d-4efe-966a-934c52ddc11e")
@@ -21480,7 +21480,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 90)
+			(at 0 0 180)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "280b2f35-3b3b-4c7b-a92f-b073c70e5029")
@@ -21492,7 +21492,7 @@
 			)
 		)
 		(property "MPN" "CRCW0201470RJNED"
-			(at 0 0 90)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -21505,7 +21505,7 @@
 			)
 		)
 		(property "Manufacturer" "Vishay/Dale"
-			(at 0 0 90)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -21552,7 +21552,7 @@
 			(uuid "2e29e940-1534-475c-90a5-de901806cac0")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 -0.68 90)
+			(at 0 -0.68 180)
 			(layer "F.Fab")
 			(uuid "6e319f6c-76c3-4d8e-8c3c-f7313e880d5e")
 			(effects
@@ -21563,21 +21563,21 @@
 			)
 		)
 		(pad "" smd roundrect
-			(at -0.345 0 90)
+			(at -0.345 0 180)
 			(size 0.318 0.36)
 			(layers "F.Paste")
 			(roundrect_rratio 0.25)
 			(uuid "e49ab390-8681-4f4c-8536-62a76b48910f")
 		)
 		(pad "" smd roundrect
-			(at 0.345 0 90)
+			(at 0.345 0 180)
 			(size 0.318 0.36)
 			(layers "F.Paste")
 			(roundrect_rratio 0.25)
 			(uuid "7f5fae08-21ec-46df-a2d2-6efa82e1ab4d")
 		)
 		(pad "1" smd roundrect
-			(at -0.32 0 90)
+			(at -0.32 0 180)
 			(size 0.46 0.4)
 			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.25)
@@ -21586,7 +21586,7 @@
 			(uuid "e4bb1886-ecd4-4ad8-b8fc-ecf86c046df6")
 		)
 		(pad "2" smd roundrect
-			(at 0.32 0 90)
+			(at 0.32 0 180)
 			(size 0.46 0.4)
 			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.25)
@@ -22340,7 +22340,7 @@
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "a546c085-2bba-4e4f-add4-a3c375e40571")
-		(at 128.5 163.25 -90)
+		(at 128.69 163.33 -90)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C303"
@@ -25518,11 +25518,11 @@
 	(footprint "Resistor_SMD:R_0201_0603Metric"
 		(layer "F.Cu")
 		(uuid "b92270ef-7bf5-4969-a5fd-6ec4c921ed81")
-		(at 128 124 90)
+		(at 124.8 163.59 -90)
 		(descr "Resistor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
 		(tags "resistor")
 		(property "Reference" "R307"
-			(at 0 -1.05 90)
+			(at 0 -1.05 -90)
 			(layer "F.SilkS")
 			(uuid "4016a23d-d92b-4506-a285-1c5511ab6b4e")
 			(effects
@@ -25533,7 +25533,7 @@
 			)
 		)
 		(property "Value" "470R"
-			(at 0 1.05 90)
+			(at 0 1.05 -90)
 			(layer "F.Fab")
 			(uuid "b14e5ca6-3d19-42c8-82e9-5d08050d5db1")
 			(effects
@@ -25544,7 +25544,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 90)
+			(at 0 0 -90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "eda91285-5de2-449e-b4af-c6836f512887")
@@ -25555,7 +25555,7 @@
 			)
 		)
 		(property "Description" "Resistencia serie 470 Ω 5 % 0201 (NRESET)"
-			(at 0 0 90)
+			(at 0 0 -90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "958971bb-aa48-4bff-849e-4aea89f0a24c")
@@ -25566,7 +25566,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 90)
+			(at 0 0 -90)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "24cf273b-6905-4521-9d4c-26f654243972")
@@ -25578,7 +25578,7 @@
 			)
 		)
 		(property "MPN" "CRCW0201470RJNED"
-			(at 0 0 90)
+			(at 0 0 -90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -25591,7 +25591,7 @@
 			)
 		)
 		(property "Manufacturer" "Vishay/Dale"
-			(at 0 0 90)
+			(at 0 0 -90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -25638,7 +25638,7 @@
 			(uuid "c4cfd229-ef05-4e6f-9626-d008425ff8e9")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 -0.68 90)
+			(at 0 -0.68 270)
 			(layer "F.Fab")
 			(uuid "4d340e45-303d-45b9-8453-dcc3b4b42326")
 			(effects
@@ -25649,21 +25649,21 @@
 			)
 		)
 		(pad "" smd roundrect
-			(at -0.345 0 90)
+			(at -0.345 0 270)
 			(size 0.318 0.36)
 			(layers "F.Paste")
 			(roundrect_rratio 0.25)
 			(uuid "3718fbf5-1533-47d1-9f4f-a48ca02f2d36")
 		)
 		(pad "" smd roundrect
-			(at 0.345 0 90)
+			(at 0.345 0 270)
 			(size 0.318 0.36)
 			(layers "F.Paste")
 			(roundrect_rratio 0.25)
 			(uuid "7a7a052a-630a-471d-9c8f-ee925f15cfab")
 		)
 		(pad "1" smd roundrect
-			(at -0.32 0 90)
+			(at -0.32 0 270)
 			(size 0.46 0.4)
 			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.25)
@@ -25672,7 +25672,7 @@
 			(uuid "6ce6a6fe-3360-445e-9999-ffb3005c2279")
 		)
 		(pad "2" smd roundrect
-			(at 0.32 0 90)
+			(at 0.32 0 270)
 			(size 0.46 0.4)
 			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.25)
@@ -25887,11 +25887,11 @@
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "bc6463e4-d7ec-4af7-8f9a-ab1311df4faa")
-		(at 133.5 109.75)
+		(at 132.1 111.8 -90)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C208"
-			(at 0 -1.16 0)
+			(at 0 -1.16 -90)
 			(layer "F.SilkS")
 			(uuid "a2b99812-6fcc-4ee5-8c29-8467a1567166")
 			(effects
@@ -25902,7 +25902,7 @@
 			)
 		)
 		(property "Value" "4u7 10V"
-			(at 0 1.16 0)
+			(at 0 1.16 -90)
 			(layer "F.Fab")
 			(uuid "206fd6ca-6f54-4d39-a8e6-4f7b148f30a4")
 			(effects
@@ -25913,7 +25913,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 -90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "79fcbf5f-51a5-4e1c-8f87-48329597e653")
@@ -25924,7 +25924,7 @@
 			)
 		)
 		(property "Description" "Desacoplo del pin VBUS del nRF, 4,7 µF 10 V"
-			(at 0 0 0)
+			(at 0 0 -90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "3c1690f3-26a5-4458-b5b6-8e5acd39c61a")
@@ -25935,7 +25935,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
+			(at 0 0 -90)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "a23c6b37-117b-4a70-bd68-8d6e2426eea4")
@@ -25947,7 +25947,7 @@
 			)
 		)
 		(property "LCSC Part" "C335105"
-			(at 0 0 0)
+			(at 0 0 -90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -25960,7 +25960,7 @@
 			)
 		)
 		(property "MPN" "GRM155R61A475MEAAD"
-			(at 0 0 0)
+			(at 0 0 -90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -25973,7 +25973,7 @@
 			)
 		)
 		(property "Manufacturer" "Murata"
-			(at 0 0 0)
+			(at 0 0 -90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -25998,16 +25998,6 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -0.107836 -0.36)
-			(end 0.107836 -0.36)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "1974d70c-773f-441b-b233-a90dea13b333")
-		)
-		(fp_line
 			(start -0.107836 0.36)
 			(end 0.107836 0.36)
 			(stroke
@@ -26016,6 +26006,16 @@
 			)
 			(layer "F.SilkS")
 			(uuid "e7ed7f2f-300d-4016-8624-7384e28edd63")
+		)
+		(fp_line
+			(start -0.107836 -0.36)
+			(end 0.107836 -0.36)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "1974d70c-773f-441b-b233-a90dea13b333")
 		)
 		(fp_rect
 			(start -0.91 -0.46)
@@ -26040,7 +26040,7 @@
 			(uuid "010f6d89-080f-41a1-a555-56395ccb6c0b")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(uuid "092e8411-a54a-4e04-8f61-baec66cb77a8")
 			(effects
@@ -26051,7 +26051,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.48 0)
+			(at -0.48 0 270)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -26060,7 +26060,7 @@
 			(uuid "3aaf48c1-7a4c-4f94-8563-440b08dfeef1")
 		)
 		(pad "2" smd roundrect
-			(at 0.48 0)
+			(at 0.48 0 270)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27232,7 +27232,7 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "d17df233-a626-4740-bccd-243d8ba5a72f")
-		(at 133.3 111.7 -90)
+		(at 133.3 111.4 -90)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R202"
@@ -29516,11 +29516,11 @@
 	(footprint "Resistor_SMD:R_0201_0603Metric"
 		(layer "F.Cu")
 		(uuid "da54dd75-3e60-48fe-9318-2b598e3b15f0")
-		(at 126 149 90)
+		(at 125.72 163.59 -90)
 		(descr "Resistor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
 		(tags "resistor")
 		(property "Reference" "R304"
-			(at 0 -1.05 90)
+			(at 0 -1.05 -90)
 			(layer "F.SilkS")
 			(uuid "470a5829-33e5-4604-b7e5-8a37f9fe0b7a")
 			(effects
@@ -29531,7 +29531,7 @@
 			)
 		)
 		(property "Value" "220R"
-			(at 0 1.05 90)
+			(at 0 1.05 -90)
 			(layer "F.Fab")
 			(uuid "bdec4028-2444-4024-8dfb-d91d96305030")
 			(effects
@@ -29542,7 +29542,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 90)
+			(at 0 0 -90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "174228df-8448-4709-a92c-e8efd5600357")
@@ -29553,7 +29553,7 @@
 			)
 		)
 		(property "Description" "Resistencia serie 220 Ω 5 % 0201 (SPI MOSI)"
-			(at 0 0 90)
+			(at 0 0 -90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ea2d0cfa-a019-41b6-ac90-529d387b3cd1")
@@ -29564,7 +29564,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 90)
+			(at 0 0 -90)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "ddf67962-a880-45c4-8cac-1926eba9e088")
@@ -29576,7 +29576,7 @@
 			)
 		)
 		(property "MPN" "CRCW0201220RJNED"
-			(at 0 0 90)
+			(at 0 0 -90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -29589,7 +29589,7 @@
 			)
 		)
 		(property "Manufacturer" "Vishay/Dale"
-			(at 0 0 90)
+			(at 0 0 -90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -29636,7 +29636,7 @@
 			(uuid "4df2ea23-5322-45be-a285-4ca508047f81")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 -0.68 90)
+			(at 0 -0.68 270)
 			(layer "F.Fab")
 			(uuid "75328ce3-c49d-4d78-a265-99f5664732d4")
 			(effects
@@ -29647,21 +29647,21 @@
 			)
 		)
 		(pad "" smd roundrect
-			(at -0.345 0 90)
+			(at -0.345 0 270)
 			(size 0.318 0.36)
 			(layers "F.Paste")
 			(roundrect_rratio 0.25)
 			(uuid "5658194e-6a17-4857-a4b6-a54e3b6c366f")
 		)
 		(pad "" smd roundrect
-			(at 0.345 0 90)
+			(at 0.345 0 270)
 			(size 0.318 0.36)
 			(layers "F.Paste")
 			(roundrect_rratio 0.25)
 			(uuid "8a1c48f2-b5f2-424f-a9ae-6275630c6a89")
 		)
 		(pad "1" smd roundrect
-			(at -0.32 0 90)
+			(at -0.32 0 270)
 			(size 0.46 0.4)
 			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.25)
@@ -29670,7 +29670,7 @@
 			(uuid "42a3af32-83a0-43ba-bd8c-fa8efc800a11")
 		)
 		(pad "2" smd roundrect
-			(at 0.32 0 90)
+			(at 0.32 0 270)
 			(size 0.46 0.4)
 			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.25)
@@ -30227,7 +30227,7 @@
 	(footprint "Inductor_SMD:L_0201_0603Metric"
 		(layer "F.Cu")
 		(uuid "dda931a2-3d86-43c5-a795-1a0258be5e23")
-		(at 124.5 163.75 90)
+		(at 123.72 164.35 90)
 		(descr "Inductor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
 		(tags "inductor")
 		(property "Reference" "FB303"
@@ -33843,7 +33843,7 @@
 	(footprint "Capacitor_SMD:C_0201_0603Metric"
 		(layer "F.Cu")
 		(uuid "fa01d471-96e4-43d2-8c24-166df746b70a")
-		(at 133.5 108.75)
+		(at 132.3 109.5)
 		(descr "Capacitor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C209"

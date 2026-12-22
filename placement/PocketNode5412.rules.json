@@ -1,5 +1,5 @@
 {
- "source": "PocketNode5412. Anclas y restricciones del texto de la sesión de diseño; desacoplos del campo Description de cada condensador. 21-12-2026: U401 con el patillaje del AT6558R (DS-AT6558R V1.11, fig. 5-1), respuesta de la ventana de diseño. 21-12 (2): nears de §6.7/§6.8 (VDD_PLL, VDD_RF, VDD_ANA, DX_OUT, DX_IN, VDD12BB) y separate DC/DC–RF, de la ventana de diseño. 21-12 (3): U101 según la referencia QFN del nPM1300 (PS v1.3, fig. 59, 65, 69): salidas de los buck en el nodo de su bobina, VOUT1/VOUT2 como tomas sin condensador, lazos de entrada y SW, de la ventana de diseño.. 21-12 (4): C410 a 2,1 (L432 no se gira), de la ventana de diseño. 21-12 (5): Y301 movible donde Semtech, NTC y polarización junto al cristal, corte de 0,8 mm (AN1200.106 §4.2.2, fig. 5), de la ventana de diseño. 21-12 (6): U201 según la referencia de Nordic (nRF54LM20B QFN52, config. 1, IPC-356), cadena de antena fija, de la ventana de diseño. 22-12: L432 y C410 donde las puso Carlos (anclas; C410 a 1,5) y entradas de U101 con C103 (BUCK1), C104 (BUCK2) y C105 (pin 20), de la ventana de diseño",
+ "source": "PocketNode5412. Anclas y restricciones del texto de la sesión de diseño; desacoplos del campo Description de cada condensador. 21-12-2026: U401 con el patillaje del AT6558R (DS-AT6558R V1.11, fig. 5-1), respuesta de la ventana de diseño. 21-12 (2): nears de §6.7/§6.8 (VDD_PLL, VDD_RF, VDD_ANA, DX_OUT, DX_IN, VDD12BB) y separate DC/DC–RF, de la ventana de diseño. 21-12 (3): U101 según la referencia QFN del nPM1300 (PS v1.3, fig. 59, 65, 69): salidas de los buck en el nodo de su bobina, VOUT1/VOUT2 como tomas sin condensador, lazos de entrada y SW, de la ventana de diseño.. 21-12 (4): C410 a 2,1 (L432 no se gira), de la ventana de diseño. 21-12 (5): Y301 movible donde Semtech, NTC y polarización junto al cristal, corte de 0,8 mm (AN1200.106 §4.2.2, fig. 5), de la ventana de diseño. 21-12 (6): U201 según la referencia de Nordic (nRF54LM20B QFN52, config. 1, IPC-356), cadena de antena fija, de la ventana de diseño. 22-12: L432 y C410 donde las puso Carlos (anclas; C410 a 1,5) y entradas de U101 con C103 (BUCK1), C104 (BUCK2) y C105 (pin 20), de la ventana de diseño. 22-12 (2): series digitales de U301 junto al chip (AN1200.66), TVS de VBUS en el conector, salida del par USB, NTC de batería lejos del calor y bajo la batería, serie de TXD0, y cadenas de RF como anclas, de la ventana de diseño",
  "anchors": [
   "C416",
   "D102",
@@ -16,7 +16,27 @@
   "C213",
   "C214",
   "L432",
-  "C410"
+  "C410",
+  "L302",
+  "L303",
+  "L304",
+  "L305",
+  "L306",
+  "L307",
+  "C306",
+  "C309",
+  "C310",
+  "C311",
+  "C312",
+  "C313",
+  "C314",
+  "C315",
+  "C316",
+  "L431",
+  "C431",
+  "C432",
+  "C433",
+  "R431"
  ],
  "movable": [
   "TH101",
@@ -442,6 +462,125 @@
    "b": "U201:17",
    "max": 1.5,
    "_": "VBUS (ref 0,95)"
+  },
+  {
+   "type": "near",
+   "a": "R307:1",
+   "b": "U301:20",
+   "max": 1.5,
+   "_": "NRESET, AN1200.66"
+  },
+  {
+   "type": "near",
+   "a": "R305:1",
+   "b": "U301:21",
+   "max": 1.5,
+   "_": "MISO, AN1200.66"
+  },
+  {
+   "type": "near",
+   "a": "R304:1",
+   "b": "U301:22",
+   "max": 1.5,
+   "_": "MOSI, AN1200.66"
+  },
+  {
+   "type": "near",
+   "a": "R303:1",
+   "b": "U301:23",
+   "max": 1.5,
+   "_": "SCK, AN1200.66"
+  },
+  {
+   "type": "near",
+   "a": "R302:1",
+   "b": "U301:24",
+   "max": 1.5,
+   "_": "NSS, AN1200.66"
+  },
+  {
+   "type": "near",
+   "a": "R306:1",
+   "b": "U301:25",
+   "max": 1.5,
+   "_": "BUSY, AN1200.66"
+  },
+  {
+   "type": "near",
+   "a": "R308:1",
+   "b": "U301:10",
+   "max": 1.5,
+   "_": "DIO8, AN1200.66"
+  },
+  {
+   "type": "near",
+   "a": "C303:1",
+   "b": "U301:26",
+   "max": 2.2,
+   "_": "VDCC: que no se aleje al hacer sitio (ahora 2,12)"
+  },
+  {
+   "type": "near",
+   "a": "D101:1",
+   "b": "J101:B9",
+   "max": 3.0,
+   "_": "TVS de VBUS junto al conector (criterio)"
+  },
+  {
+   "type": "outside",
+   "rect": [
+    131.4,
+    108.25,
+    135.5,
+    109.15
+   ],
+   "margin": 0.0,
+   "refs": [
+    "C*",
+    "R*",
+    "L*"
+   ],
+   "_": "salida del par USB"
+  },
+  {
+   "type": "near",
+   "a": "C209:1",
+   "b": "U201:18",
+   "max": 1.2,
+   "_": "DECUSB (ref 0,9)"
+  },
+  {
+   "type": "separate",
+   "a": [
+    "TH101"
+   ],
+   "b": [
+    "U101",
+    "L101",
+    "L102"
+   ],
+   "min": 8.0,
+   "_": "NTC lejos del calor (criterio)"
+  },
+  {
+   "type": "zone",
+   "refs": [
+    "TH101"
+   ],
+   "rect": [
+    104.0,
+    112.0,
+    138.0,
+    159.0
+   ],
+   "_": "NTC bajo la batería, con almohadilla térmica"
+  },
+  {
+   "type": "near",
+   "a": "R401:2",
+   "b": "U401:19",
+   "max": 3.0,
+   "_": "serie de TXD0 junto al chip (criterio)"
   }
  ]
 }
