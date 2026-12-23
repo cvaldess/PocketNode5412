@@ -355,7 +355,7 @@
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C216"
-			(at 0 -1.16 -90)
+			(at 0 -1.16 270)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "4f598512-66a1-4b2f-8b4f-76477bfd206a")
@@ -367,7 +367,7 @@
 			)
 		)
 		(property "Value" "68p"
-			(at 0 1.16 -90)
+			(at 0 1.16 270)
 			(layer "F.Fab")
 			(uuid "f34045f0-909c-466e-a36c-c654024e7cd1")
 			(effects
@@ -378,7 +378,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 -90)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "30864a29-6a35-425c-9f78-4fdf0c0e57fe")
@@ -389,7 +389,7 @@
 			)
 		)
 		(property "Description" "Sintonía de la antena NFC, NFC2 a GND, 68 pF C0G 5 %"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "9eaf2ad4-5cb9-4b69-92af-2819ec546d8d")
@@ -400,7 +400,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "a173d9f0-d12a-4b6a-891a-b9ac1d47f6c7")
@@ -505,7 +505,7 @@
 			(uuid "5cab3157-ad6e-48d5-851f-5cbd8fd78e42")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(uuid "9ebc6dee-7e2e-4578-99f4-65ede81b7989")
 			(effects
@@ -628,6 +628,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "fa78c5a3-5945-42dc-acd1-7c92f27340dc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part" "C88957"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "932ea094-5a12-4ff1-a974-28b22b391707")
 			(effects
 				(font
 					(size 1 1)
@@ -2316,6 +2329,19 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C464981"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "455e73f8-aab8-48dc-ab01-d81256ab5f7d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/f8013de5-98da-4bdf-ac64-db73fe462945/7b4280f1-711b-4182-9a43-649734256031")
 		(sheetname "/LoRa/")
@@ -2634,7 +2660,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistencia serie 220 Ω 5 % 0201 (SPI NSS)"
+		(property "Description" "Resistencia serie 220 Ω 1 % 0201 (SPI NSS)"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -2657,7 +2683,7 @@
 				)
 			)
 		)
-		(property "MPN" "CRCW0201220RJNED"
+		(property "MPN" "RC0201FR-07220RL"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2670,12 +2696,25 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Vishay/Dale"
+		(property "Manufacturer" "YAGEO"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "54e373b5-8ac3-461c-8e90-899e215510f6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part" "C274342"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2111b9cc-5587-4c32-8649-b9ab107997b9")
 			(effects
 				(font
 					(size 1 1)
@@ -2812,7 +2851,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistencia serie 220 Ω 5 % 0201 (SPI SCK)"
+		(property "Description" "Resistencia serie 220 Ω 1 % 0201 (SPI SCK)"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -2835,7 +2874,7 @@
 				)
 			)
 		)
-		(property "MPN" "CRCW0201220RJNED"
+		(property "MPN" "RC0201FR-07220RL"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2848,12 +2887,25 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Vishay/Dale"
+		(property "Manufacturer" "YAGEO"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "4fb653e5-72d0-4265-9c25-43f0e858e499")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part" "C274342"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e4e0f732-0a7b-4a5a-a265-10426139be52")
 			(effects
 				(font
 					(size 1 1)
@@ -3350,7 +3402,7 @@
 		(descr "Capacitor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C203"
-			(at 1.125 0.95 -90)
+			(at 1.125 0.95 270)
 			(layer "F.SilkS")
 			(uuid "e1c67215-253a-4782-9b73-efe641db4355")
 			(effects
@@ -3361,7 +3413,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 0 1.05 -90)
+			(at 0 1.05 270)
 			(layer "F.Fab")
 			(uuid "ef8aaa56-e6ea-47b0-9311-cfa894e63654")
 			(effects
@@ -3372,7 +3424,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 -90)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f648a824-5a91-4bd7-bb97-8867bebd15e0")
@@ -3383,7 +3435,7 @@
 			)
 		)
 		(property "Description" "Desacoplo VDD pin 6, 100 nF"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "0d2334e1-4620-4626-abd5-fadd17544702")
@@ -3394,7 +3446,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "918d4ee8-b2cc-4925-9f21-92c36034b1a2")
@@ -3406,7 +3458,7 @@
 			)
 		)
 		(property "LCSC Part" "C76934"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -3419,7 +3471,7 @@
 			)
 		)
 		(property "MPN" "GRM033R61A104KE15D"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -3432,7 +3484,7 @@
 			)
 		)
 		(property "Manufacturer" "Murata"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -3479,7 +3531,7 @@
 			(uuid "04fe3637-36db-4c0b-ad6e-cf8a72d2c6a4")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 -0.68 -90)
+			(at 0 -0.68 270)
 			(layer "F.Fab")
 			(uuid "5b2c6429-945f-4308-9c7b-bf853652ef56")
 			(effects
@@ -3590,6 +3642,45 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "921352d6-82da-46ac-b7bb-e7ac04f6e968")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part" "C19702"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "09292ea5-6a96-4ead-9abb-b818760194e4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "CL10A106KP8NNNC"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "592b5da5-02e2-4f87-801d-0371ce753571")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "39d92f22-dfd4-4f40-a748-6c26bf5d70d3")
 			(effects
 				(font
 					(size 1 1)
@@ -4210,7 +4301,7 @@
 				)
 			)
 		)
-		(property "MPN" "GRM0335C1H2R2BA01D"
+		(property "MPN" "GJM0335C1H2R2BB01D"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4229,6 +4320,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f8375f85-cbce-471e-889e-abf2f0e5d26d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part" "C161295"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fb81a842-d628-4928-a1d6-ad42236d2a70")
 			(effects
 				(font
 					(size 1 1)
@@ -4582,7 +4686,7 @@
 			)
 		)
 		(property "LCSC Part" "C319184"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -4595,7 +4699,7 @@
 			)
 		)
 		(property "MPN" "GRM033R61A225ME47D"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -4608,7 +4712,7 @@
 			)
 		)
 		(property "Manufacturer" "Murata"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -6630,7 +6734,7 @@
 				)
 			)
 		)
-		(property "MPN" "CRCW02010000Z0ED"
+		(property "MPN" "RC0201FR-070RL"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6643,12 +6747,25 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Vishay/Dale"
+		(property "Manufacturer" "YAGEO"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "1a438506-320b-4606-ae4f-fb36a82704d6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part" "C106227"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "64ea7001-80a1-436f-893a-725760f7e781")
 			(effects
 				(font
 					(size 1 1)
@@ -6786,7 +6903,7 @@
 				)
 			)
 		)
-		(property "Description" "Bobina bobinada 12 nH ±5 % 0402 (alimentación del PA, nodo VR_PA)"
+		(property "Description" "Bobina bobinada 12 nH ±2 % 0402 (alimentación del PA, nodo VR_PA)"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -6809,7 +6926,7 @@
 				)
 			)
 		)
-		(property "MPN" "LQW15AN12NJ00D"
+		(property "MPN" "LQW15AN12NG00D"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6828,6 +6945,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "1abeaba0-59b6-4ba6-a27c-07b80e65c0c2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part" "C86128"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2019d7ab-2a52-4024-bc69-5fe78eb9e011")
 			(effects
 				(font
 					(size 1 1)
@@ -8704,6 +8834,45 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C19702"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e3a730b3-0fcc-4f9d-b5c0-244ca8f9ad15")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "CL10A106KP8NNNC"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dbdc307c-abf4-47a3-9a16-7a8968d9d444")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0dac4888-9f3a-430b-bb55-7e62b3bc255a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/5c77f9f4-7bb7-4d4f-93c2-d6c43995458b/4bbd7bcc-538f-4466-b063-1860fdcdea1e")
 		(sheetname "/Alimentación/")
@@ -8840,7 +9009,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistencia serie 470 Ω 5 % 0201 (BUSY)"
+		(property "Description" "Resistencia serie 470 Ω 1 % 0201 (BUSY)"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -8863,7 +9032,7 @@
 				)
 			)
 		)
-		(property "MPN" "CRCW0201470RJNED"
+		(property "MPN" "RC0201FR-07470RL"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8876,12 +9045,25 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Vishay/Dale"
+		(property "Manufacturer" "YAGEO"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "d973f4c2-804f-46e3-85fe-73b10a4d9cba")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part" "C295802"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "767813b1-9b4a-4757-b623-c0d0be65eeb1")
 			(effects
 				(font
 					(size 1 1)
@@ -11291,6 +11473,19 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C337911"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9f8fb7c9-5252-44e7-80ac-45c3a02cd1b3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Choke_* *Coil* Inductor_* L_*")
 		(path "/f8013de5-98da-4bdf-ac64-db73fe462945/1c923d2f-f385-49f5-a502-b4bc713697ba")
 		(sheetname "/LoRa/")
@@ -11752,6 +11947,19 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C88957"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bfbde284-ae28-45f3-aeea-cda58068e506")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Inductor_* L_* *Ferrite*")
 		(path "/f8013de5-98da-4bdf-ac64-db73fe462945/e65c31fe-8340-464f-9530-a8444095fba5")
 		(sheetname "/LoRa/")
@@ -11924,6 +12132,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e29a8c7f-c9f4-4cd9-ad50-a7b4a7d0381b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part" "C161415"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f4cc5114-d17e-4231-be1a-6b95ce09637e")
 			(effects
 				(font
 					(size 1 1)
@@ -12300,6 +12521,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "610d320c-dd67-4733-be03-9177e3d4a226")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part" "C85923"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ec7dcf14-7411-4291-9b51-5917bc6a3bda")
 			(effects
 				(font
 					(size 1 1)
@@ -12863,6 +13097,19 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C1329450"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4457e9e0-5b80-4178-a272-621bf913f710")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Choke_* *Coil* Inductor_* L_*")
 		(path "/f8013de5-98da-4bdf-ac64-db73fe462945/893606c3-77c9-4bfa-8a3c-37e045acbdf5")
 		(sheetname "/LoRa/")
@@ -13010,6 +13257,45 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "6b6f1389-0bf0-4757-9f16-4e14cba6d7f0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part" "C19702"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a1d06646-abf5-4dcd-9baf-db0d8c94a5b2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "CL10A106KP8NNNC"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1c8828ca-fb6e-4fa1-845b-f31a22ec9e27")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "996d0be6-6536-412a-8780-183b003ae2d7")
 			(effects
 				(font
 					(size 1 1)
@@ -13175,7 +13461,7 @@
 				)
 			)
 		)
-		(property "MPN" "ERT-JZER104F"
+		(property "MPN" "NCP03WF104F05RL"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13188,12 +13474,25 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Panasonic"
+		(property "Manufacturer" "Murata"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e4eaf4a4-8fe3-4eac-8085-3128d1de76a0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part" "C91635"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "773a6f3f-bd9c-44b6-8b4e-a3ee23c0a6db")
 			(effects
 				(font
 					(size 1 1)
@@ -13570,6 +13869,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "0b13ef14-a14c-4653-acda-9551f6ba58f6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part" "C76942"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "62581af1-1cdb-4399-92a6-ed51ade25b2b")
 			(effects
 				(font
 					(size 1 1)
@@ -14632,7 +14944,7 @@
 		(descr "Hirose U.FL Coaxial (https://www.hirose.com/en/product/document?clcode=CL0331-0472-2-01&productname=U.FL-R-SMT-1(01)&series=U.FL&documenttype=2DDrawing&lang=en&documentid=0000940668)")
 		(tags "Hirose U.FL Coaxial")
 		(property "Reference" "J301"
-			(at 0 -3.2 -90)
+			(at 0 -3.2 270)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "63995eb2-bc05-40c8-b4ed-7433f616c319")
@@ -14644,7 +14956,7 @@
 			)
 		)
 		(property "Value" "U.FL"
-			(at 0 3.2 -90)
+			(at 0 3.2 270)
 			(layer "F.Fab")
 			(uuid "107e5812-04af-4b0e-a0d4-33194acab1c5")
 			(effects
@@ -14655,7 +14967,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 -90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -14668,7 +14980,7 @@
 			)
 		)
 		(property "Description" "Conector U.FL (IPEX1) antena LoRa"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -14681,7 +14993,7 @@
 			)
 		)
 		(property "LCSC Part" "C5137195"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -14694,7 +15006,7 @@
 			)
 		)
 		(property "MPN" "BWU.FL-IPEX1"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -14707,7 +15019,7 @@
 			)
 		)
 		(property "Manufacturer" "BAT WIRELESS"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -15132,6 +15444,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "bd43d98e-61f8-4091-bc0e-2b13d2206569")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part" "C907753"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "75b1c730-5d04-4d0b-bf00-63848e984af0")
 			(effects
 				(font
 					(size 1 1)
@@ -16730,6 +17055,19 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C2167130"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6f59b7d6-2716-4ed8-a660-b80b6ecde447")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/f8013de5-98da-4bdf-ac64-db73fe462945/24e32edb-33f4-4efd-9b00-ca66f64f1866")
 		(sheetname "/LoRa/")
@@ -17138,7 +17476,7 @@
 				)
 			)
 		)
-		(path "/54b41e8f-428d-482e-90c3-e71f882fd9f5/bd3fb4d1-bdf6-41f7-922e-b9f15625e43c")
+		(path "/54b41e8f-428d-482e-90c3-e71f882fd9f5/45b9d180-0908-4ced-a472-2cb05c8acebd")
 		(sheetname "/MCU/")
 		(sheetfile "02_mcu.kicad_sch")
 		(units
@@ -19815,7 +20153,7 @@
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C217"
-			(at 1.45 -1.225 -90)
+			(at 1.45 -1.225 270)
 			(layer "F.SilkS")
 			(uuid "8e951b8c-8b53-4cce-ae8b-e8c6ab863940")
 			(effects
@@ -19826,7 +20164,7 @@
 			)
 		)
 		(property "Value" "DNP"
-			(at 0 1.16 -90)
+			(at 0 1.16 270)
 			(layer "F.Fab")
 			(uuid "9d2c73a4-ada9-4c46-8f03-eadd8b06971c")
 			(effects
@@ -19837,7 +20175,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 -90)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b2208beb-d353-45a7-b085-2f22664be903")
@@ -19848,7 +20186,7 @@
 			)
 		)
 		(property "Description" "Ajuste fino de la sintonía NFC (NFC1), sin montar: valor C0G tras medir"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "d9e81832-0b37-4dab-a80d-8eb6644e560a")
@@ -19859,7 +20197,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "d9a37b11-f1ce-468f-bb8d-4fa232f4833d")
@@ -19964,7 +20302,7 @@
 			(uuid "3615cd21-81fd-4bab-a9c2-d9787836a856")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(uuid "814d2bd1-0939-465c-a8e9-c12569758984")
 			(effects
@@ -22377,7 +22715,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistencia serie 470 Ω 5 % 0201 (DIO8 → IRQ)"
+		(property "Description" "Resistencia serie 470 Ω 1 % 0201 (DIO8 → IRQ)"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -22400,7 +22738,7 @@
 				)
 			)
 		)
-		(property "MPN" "CRCW0201470RJNED"
+		(property "MPN" "RC0201FR-07470RL"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -22413,12 +22751,25 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Vishay/Dale"
+		(property "Manufacturer" "YAGEO"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "1f9191cd-6fd3-4288-86cd-e0af0025759a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part" "C295802"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e4f36028-6e27-4043-87b3-bf731597e2c4")
 			(effects
 				(font
 					(size 1 1)
@@ -22697,6 +23048,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e238e554-7c5f-4c4b-9b04-cee63cd23daf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part" "C76919"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c197163d-ddd0-4e7b-9948-187c5c22c998")
 			(effects
 				(font
 					(size 1 1)
@@ -23436,6 +23800,19 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C2167130"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "968cb6c5-0401-40c0-a355-9da9cf1e4b81")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/f8013de5-98da-4bdf-ac64-db73fe462945/5362ec62-0b9e-4441-b71e-9c4ff92b9712")
 		(sheetname "/LoRa/")
@@ -23614,6 +23991,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "d90ab732-7188-4b6b-9dee-794fd5abeb85")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part" "C907753"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cf6b6b9a-ba38-49f8-8525-68db944b5bd5")
 			(effects
 				(font
 					(size 1 1)
@@ -23977,7 +24367,7 @@
 			)
 		)
 		(property "LCSC Part" "C76934"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -23990,7 +24380,7 @@
 			)
 		)
 		(property "MPN" "GRM033R61A104KE15D"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -24003,7 +24393,7 @@
 			)
 		)
 		(property "Manufacturer" "Murata"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -25086,6 +25476,45 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C19702"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4af8f045-36db-4cec-8feb-5b36cf64458c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "CL10A106KP8NNNC"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "01fbb0d8-a8ee-4f0e-a34d-3947d454a98f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fd36bb0c-8a4d-4e5f-895e-2c7f4a302715")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/5c77f9f4-7bb7-4d4f-93c2-d6c43995458b/892a36c9-2763-4e25-aa88-aa3925f96db4")
 		(sheetname "/Alimentación/")
@@ -25407,7 +25836,7 @@
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C215"
-			(at 0.9 1.1 -90)
+			(at 0.9 1.1 270)
 			(layer "F.SilkS")
 			(uuid "32693555-0a64-4363-a0d4-7e7130cb79bb")
 			(effects
@@ -25418,7 +25847,7 @@
 			)
 		)
 		(property "Value" "68p"
-			(at 0 1.16 -90)
+			(at 0 1.16 270)
 			(layer "F.Fab")
 			(uuid "44baa076-1b18-4b65-a266-383f44039dca")
 			(effects
@@ -25429,7 +25858,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 -90)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "39b475de-92aa-4508-b94b-835a26dbbe02")
@@ -25440,7 +25869,7 @@
 			)
 		)
 		(property "Description" "Sintonía de la antena NFC, NFC1 a GND, 68 pF C0G 5 %"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "7d974c31-cdba-431c-a7e5-d8292e674477")
@@ -25451,7 +25880,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "f366f270-cf0b-41cd-b776-3b8891c5ffcd")
@@ -25556,7 +25985,7 @@
 			(uuid "115faf54-08a7-4a18-aba2-148b472b98aa")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(uuid "5c005f8c-99c3-4762-a6bd-890bafb2308c")
 			(effects
@@ -25825,7 +26254,7 @@
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C218"
-			(at 0 -1.16 -90)
+			(at 0 -1.16 270)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "ed35736b-ec8c-44de-8712-d38e6df595dd")
@@ -25837,7 +26266,7 @@
 			)
 		)
 		(property "Value" "DNP"
-			(at 0 1.16 -90)
+			(at 0 1.16 270)
 			(layer "F.Fab")
 			(uuid "63232ab1-09d7-4594-b671-dfa85a93211f")
 			(effects
@@ -25848,7 +26277,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 -90)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ca299bdf-06ba-45c1-9cd1-77809b2aa26e")
@@ -25859,7 +26288,7 @@
 			)
 		)
 		(property "Description" "Ajuste fino de la sintonía NFC (NFC2), sin montar: valor C0G tras medir"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c9017e15-c9ba-445d-8280-4fbbc1e1b333")
@@ -25870,7 +26299,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "c0f037a1-5345-4e49-938c-f256a1b1f261")
@@ -25975,7 +26404,7 @@
 			(uuid "158582d8-9ef9-4f60-8d54-c11fe7067b78")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(uuid "6cf6ba8c-8e0c-42e9-8d59-48fa71a52eb3")
 			(effects
@@ -26295,6 +26724,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "dac6cb69-41fe-4548-9061-0f63a23796de")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part" "C156225"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "be198e7e-1fba-42e9-982b-06b4691f1193")
 			(effects
 				(font
 					(size 1 1)
@@ -26652,6 +27094,45 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C19702"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4bb00ada-4290-449d-880e-0b0f189d03ca")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "CL10A106KP8NNNC"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1c60d72d-eb51-4e01-ad4b-be983b633851")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "64efc096-0589-4705-beed-e74a8cba5dfa")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/5c77f9f4-7bb7-4d4f-93c2-d6c43995458b/6bbbde33-2eca-4cdd-97f1-a44275ac6cb1")
 		(sheetname "/Alimentación/")
@@ -26837,6 +27318,19 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C237270"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b665dee5-2310-4b58-8325-7375de9a6d74")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/f8013de5-98da-4bdf-ac64-db73fe462945/c64e8823-78da-41d6-acd4-f73f5b6df077")
 		(sheetname "/LoRa/")
@@ -26934,7 +27428,7 @@
 		(descr "Resistor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
 		(tags "resistor")
 		(property "Reference" "R307"
-			(at 2.6 -0.075 -90)
+			(at 2.6 -0.075 270)
 			(layer "F.SilkS")
 			(uuid "4016a23d-d92b-4506-a285-1c5511ab6b4e")
 			(effects
@@ -26945,7 +27439,7 @@
 			)
 		)
 		(property "Value" "470R"
-			(at 0 1.05 -90)
+			(at 0 1.05 270)
 			(layer "F.Fab")
 			(uuid "b14e5ca6-3d19-42c8-82e9-5d08050d5db1")
 			(effects
@@ -26956,7 +27450,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 -90)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "eda91285-5de2-449e-b4af-c6836f512887")
@@ -26966,8 +27460,8 @@
 				)
 			)
 		)
-		(property "Description" "Resistencia serie 470 Ω 5 % 0201 (NRESET)"
-			(at 0 0 -90)
+		(property "Description" "Resistencia serie 470 Ω 1 % 0201 (NRESET)"
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "958971bb-aa48-4bff-849e-4aea89f0a24c")
@@ -26978,7 +27472,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "24cf273b-6905-4521-9d4c-26f654243972")
@@ -26989,8 +27483,8 @@
 				)
 			)
 		)
-		(property "MPN" "CRCW0201470RJNED"
-			(at 0 0 -90)
+		(property "MPN" "RC0201FR-07470RL"
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -27002,12 +27496,25 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Vishay/Dale"
-			(at 0 0 -90)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "2e3cf80a-60d1-4758-a0b4-e68bf8860ccd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part" "C295802"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "85187042-013d-4686-9d7b-8568f8e1926c")
 			(effects
 				(font
 					(size 1 1)
@@ -27050,7 +27557,7 @@
 			(uuid "c4cfd229-ef05-4e6f-9626-d008425ff8e9")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 -0.68 -90)
+			(at 0 -0.68 270)
 			(layer "F.Fab")
 			(uuid "4d340e45-303d-45b9-8453-dcc3b4b42326")
 			(effects
@@ -27304,7 +27811,7 @@
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C208"
-			(at -0.025 -1.2 -90)
+			(at -0.025 -1.2 270)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "a2b99812-6fcc-4ee5-8c29-8467a1567166")
@@ -27316,7 +27823,7 @@
 			)
 		)
 		(property "Value" "4u7 10V"
-			(at 0 1.16 -90)
+			(at 0 1.16 270)
 			(layer "F.Fab")
 			(uuid "206fd6ca-6f54-4d39-a8e6-4f7b148f30a4")
 			(effects
@@ -27327,7 +27834,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 -90)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "79fcbf5f-51a5-4e1c-8f87-48329597e653")
@@ -27338,7 +27845,7 @@
 			)
 		)
 		(property "Description" "Desacoplo del pin VBUS del nRF, 4,7 µF 10 V"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "3c1690f3-26a5-4458-b5b6-8e5acd39c61a")
@@ -27349,7 +27856,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "a23c6b37-117b-4a70-bd68-8d6e2426eea4")
@@ -27361,7 +27868,7 @@
 			)
 		)
 		(property "LCSC Part" "C335105"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -27374,7 +27881,7 @@
 			)
 		)
 		(property "MPN" "GRM155R61A475MEAAD"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -27387,7 +27894,7 @@
 			)
 		)
 		(property "Manufacturer" "Murata"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -27454,7 +27961,7 @@
 			(uuid "010f6d89-080f-41a1-a555-56395ccb6c0b")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(uuid "092e8411-a54a-4e04-8f61-baec66cb77a8")
 			(effects
@@ -28276,7 +28783,7 @@
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C111"
-			(at 0 -1.16 -90)
+			(at 0 -1.16 270)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "fef6737c-8219-451e-896a-e0e99495652d")
@@ -28288,7 +28795,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 0 1.16 -90)
+			(at 0 1.16 270)
 			(layer "F.Fab")
 			(uuid "2e8552ff-efc0-4dc7-b6b8-bd23088fe335")
 			(effects
@@ -28299,7 +28806,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 -90)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c0b4fbb3-6a3f-4b40-9cfa-813c850d30e7")
@@ -28310,7 +28817,7 @@
 			)
 		)
 		(property "Description" "Condensador cerámico 100 nF 16 V X7R 0402 (filtro de VBAT_SENSE)"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "1592f079-5112-4096-801a-812f641e4903")
@@ -28321,7 +28828,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "1a74af84-ac8c-4baf-b7c2-bcedba166e25")
@@ -28333,7 +28840,7 @@
 			)
 		)
 		(property "LCSC Part" "C1525"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -28346,7 +28853,7 @@
 			)
 		)
 		(property "MPN" "CL05B104KO5NNNC"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -28359,7 +28866,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -28426,7 +28933,7 @@
 			(uuid "36321cc0-a0af-4a18-bc03-272a4616c0aa")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(uuid "8b9b50f1-c25a-4753-bd19-ee2d9434f745")
 			(effects
@@ -28556,6 +29063,19 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C237443"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7f38cbff-2f25-44c9-a677-e12ad247fbc0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Choke_* *Coil* Inductor_* L_*")
 		(path "/f8013de5-98da-4bdf-ac64-db73fe462945/8943a19b-cfbd-4aad-82a9-006fc25faac5")
 		(sheetname "/LoRa/")
@@ -28655,7 +29175,7 @@
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R202"
-			(at 0 -1.43 -90)
+			(at 0 -1.43 270)
 			(layer "F.SilkS")
 			(uuid "8c3a79a5-4936-45e2-898a-7e1addf68f7f")
 			(effects
@@ -28666,7 +29186,7 @@
 			)
 		)
 		(property "Value" "2R2"
-			(at 0 1.43 -90)
+			(at 0 1.43 270)
 			(layer "F.Fab")
 			(uuid "cd58bc4a-01c0-440c-a305-8581062c01ac")
 			(effects
@@ -28677,7 +29197,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 -90)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "8c8289fc-8df8-44df-add5-a5fbdd22a090")
@@ -28688,7 +29208,7 @@
 			)
 		)
 		(property "Description" "Serie VBUS → pin VBUS del nRF, 2,2 Ω 0603 (referencia Nordic)"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "71949c8a-3a8b-4c61-ac0f-025def0e71a7")
@@ -28699,7 +29219,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "6778ca65-762b-44d7-a693-744ee6422639")
@@ -28711,7 +29231,7 @@
 			)
 		)
 		(property "LCSC Part" "C112307"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -28724,7 +29244,7 @@
 			)
 		)
 		(property "MPN" "RC0603FR-072R2L"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -28737,7 +29257,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -28804,7 +29324,7 @@
 			(uuid "5257bc1f-d7c1-4d96-a124-1e004e904d56")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(uuid "20506132-75d8-4956-a489-22f87a43c00c")
 			(effects
@@ -30984,7 +31504,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistencia serie 220 Ω 5 % 0201 (SPI MOSI)"
+		(property "Description" "Resistencia serie 220 Ω 1 % 0201 (SPI MOSI)"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -31007,7 +31527,7 @@
 				)
 			)
 		)
-		(property "MPN" "CRCW0201220RJNED"
+		(property "MPN" "RC0201FR-07220RL"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -31020,12 +31540,25 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Vishay/Dale"
+		(property "Manufacturer" "YAGEO"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "36d316a6-d5ac-4978-b4af-1a4bb096e5f7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part" "C274342"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ac83127f-18a8-47df-ab41-95a95bc76844")
 			(effects
 				(font
 					(size 1 1)
@@ -31398,6 +31931,19 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C161374"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e9b1ff2f-8053-46a9-803f-dc5d2ef65c51")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/f8013de5-98da-4bdf-ac64-db73fe462945/2aedd35c-ba8a-4c79-b551-884595579892")
 		(sheetname "/LoRa/")
@@ -31570,6 +32116,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e3e79c8a-f390-467f-a09b-e0a8a3c745f9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part" "C337939"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "46ee9734-d47b-4102-9afe-8f7cc5578f5c")
 			(effects
 				(font
 					(size 1 1)
@@ -31750,6 +32309,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "2136c064-1eb6-4207-8cf2-2bcb490a4e89")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part" "C88957"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "73eaf691-7156-43df-ae5f-9af78efb118e")
 			(effects
 				(font
 					(size 1 1)
@@ -33099,6 +33671,19 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C85888"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d8223adc-e791-41c5-a9eb-39fca6726c82")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/f8013de5-98da-4bdf-ac64-db73fe462945/161cc44d-70b0-4e40-998a-1e78228ddfe8")
 		(sheetname "/LoRa/")
@@ -33196,7 +33781,7 @@
 		(descr "Inductor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
 		(tags "inductor")
 		(property "Reference" "FB201"
-			(at 0 -1.05 -90)
+			(at 0 -1.05 270)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "1f1ff7a8-b4e2-40f8-9886-4cd2a0aef2b1")
@@ -33208,7 +33793,7 @@
 			)
 		)
 		(property "Value" "120R@100MHz"
-			(at 0 1.05 -90)
+			(at 0 1.05 270)
 			(layer "F.Fab")
 			(uuid "c1000040-6c4f-4f61-a1e9-7cac694b3b18")
 			(effects
@@ -33219,7 +33804,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 -90)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "172fdfd9-78c9-435d-a75c-2aa0b1e8a2ef")
@@ -33230,7 +33815,7 @@
 			)
 		)
 		(property "Description" "Ferrita DECD → DECA/DECRF, 120 Ω @ 100 MHz 0201"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "23c1725a-55c2-4a4e-a479-1f83b75e82c3")
@@ -33241,7 +33826,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "19824ac5-5daf-4e30-97c6-bb8ca77e4424")
@@ -33253,7 +33838,7 @@
 			)
 		)
 		(property "LCSC Part" "C83991"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -33266,7 +33851,7 @@
 			)
 		)
 		(property "MPN" "BLM03AX121SN1D"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -33279,7 +33864,7 @@
 			)
 		)
 		(property "Manufacturer" "Murata"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -33326,7 +33911,7 @@
 			(uuid "c2519258-3c15-4db9-be0c-9dc0abe7279c")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 -0.68 -90)
+			(at 0 -0.68 270)
 			(layer "F.Fab")
 			(uuid "763082fa-b719-4c3f-9cae-391947162db9")
 			(effects
@@ -34401,7 +34986,7 @@
 				)
 			)
 		)
-		(property "MPN" "CRCW0201120KFKED"
+		(property "MPN" "RC0201FR-07120KL"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -34414,12 +34999,25 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Vishay/Dale"
+		(property "Manufacturer" "YAGEO"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "87950a44-a4c8-47e1-bbdb-1a39c5d9c635")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part" "C274344"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6a2c346d-0317-4746-9569-bf2d66101c43")
 			(effects
 				(font
 					(size 1 1)
@@ -34606,6 +35204,19 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C2044085"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6ae6aab5-8042-4d2f-94d6-a36499e5bcd2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Choke_* *Coil* Inductor_* L_*")
 		(path "/f8013de5-98da-4bdf-ac64-db73fe462945/b17e14a7-7347-45be-aaae-8d3fbab3e62e")
 		(sheetname "/LoRa/")
@@ -34780,6 +35391,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "54902baf-577e-417a-98fe-1ba9621e0039")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part" "C161415"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "af37159d-df9e-4064-b461-568b18919a6b")
 			(effects
 				(font
 					(size 1 1)
@@ -35933,6 +36557,7 @@
 				(pins "1")
 			)
 		)
+		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -36367,6 +36992,7 @@
 				(pins "1")
 			)
 		)
+		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -36733,6 +37359,7 @@
 				(pins "1")
 			)
 		)
+		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -36847,6 +37474,7 @@
 				(pins "1")
 			)
 		)
+		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -36961,6 +37589,7 @@
 				(pins "1")
 			)
 		)
+		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -37075,6 +37704,7 @@
 				(pins "1")
 			)
 		)
+		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -37189,6 +37819,7 @@
 				(pins "1")
 			)
 		)
+		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -37303,6 +37934,7 @@
 				(pins "1")
 			)
 		)
+		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -37417,6 +38049,7 @@
 				(pins "1")
 			)
 		)
+		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -40689,6 +41322,62 @@
 		(uuid "fe490169-10a7-4b26-8acc-993e12a5827d")
 	)
 	(segment
+		(start 124 111.46)
+		(end 124 112.65)
+		(width 0.15)
+		(layer "F.Cu")
+		(net "/MCU/NFC2")
+		(uuid "24035bf9-4ac3-4beb-8d8a-c11cfeb66d97")
+	)
+	(segment
+		(start 124 112.65)
+		(end 124.35 113)
+		(width 0.15)
+		(layer "F.Cu")
+		(net "/MCU/NFC2")
+		(uuid "59118929-30e0-4dd4-bf0e-4fa8f2375f5a")
+	)
+	(segment
+		(start 129.9 113)
+		(end 130.125 113.225)
+		(width 0.15)
+		(layer "F.Cu")
+		(net "/MCU/NFC2")
+		(uuid "6d28b010-8ed3-45f5-b84a-450612c0f580")
+	)
+	(segment
+		(start 130.125 113.225)
+		(end 130.125 114.3)
+		(width 0.15)
+		(layer "F.Cu")
+		(net "/MCU/NFC2")
+		(uuid "c0b7f1f6-c4ed-45e5-87ff-ef14abef9a77")
+	)
+	(segment
+		(start 125.3 113)
+		(end 125.3 113.24)
+		(width 0.15)
+		(layer "F.Cu")
+		(net "/MCU/NFC2")
+		(uuid "cb0a3c59-40e7-4863-83e3-12130238fd3a")
+	)
+	(segment
+		(start 124.35 113)
+		(end 129.9 113)
+		(width 0.15)
+		(layer "F.Cu")
+		(net "/MCU/NFC2")
+		(uuid "d291a31a-b65d-47cc-9af2-35d5e6716920")
+	)
+	(segment
+		(start 124.35 113)
+		(end 124.35 113.24)
+		(width 0.15)
+		(layer "F.Cu")
+		(net "/MCU/NFC2")
+		(uuid "f0f44f68-faed-4601-a79a-73702ce80626")
+	)
+	(segment
 		(start 121.8 149)
 		(end 120.5 149)
 		(width 0.25)
@@ -42583,6 +43272,94 @@
 		(layer "B.Cu")
 		(net "VSYS")
 		(uuid "e90762b0-e722-45c9-bf04-c4c62ed5ff9a")
+	)
+	(segment
+		(start 126.03 113.32)
+		(end 128.67 113.32)
+		(width 0.15)
+		(layer "F.Cu")
+		(net "/MCU/NFC1")
+		(uuid "01c2faba-1392-4104-aeb8-4dd61cfa83ac")
+	)
+	(segment
+		(start 124.1 115.3)
+		(end 124.1 115.52)
+		(width 0.15)
+		(layer "F.Cu")
+		(net "/MCU/NFC1")
+		(uuid "066784c3-1d4f-4581-8616-d9948bb6800f")
+	)
+	(segment
+		(start 123.8 115.3)
+		(end 125.7 115.3)
+		(width 0.15)
+		(layer "F.Cu")
+		(net "/MCU/NFC1")
+		(uuid "0d523ac0-dd92-4682-990c-486c7f8f0a83")
+	)
+	(segment
+		(start 123.6 115.1)
+		(end 123.8 115.3)
+		(width 0.15)
+		(layer "F.Cu")
+		(net "/MCU/NFC1")
+		(uuid "1e8ea51e-ffda-46e1-981e-30085781bfff")
+	)
+	(segment
+		(start 128.875 113.525)
+		(end 128.875 114.3)
+		(width 0.15)
+		(layer "F.Cu")
+		(net "/MCU/NFC1")
+		(uuid "38433ac3-8cc0-4859-aa2a-8129ec915f23")
+	)
+	(segment
+		(start 123.6 111.46)
+		(end 123.6 115.1)
+		(width 0.15)
+		(layer "F.Cu")
+		(net "/MCU/NFC1")
+		(uuid "54900113-3321-4222-8328-34137b63792e")
+	)
+	(segment
+		(start 123.6 115.1)
+		(end 123.3 115.4)
+		(width 0.15)
+		(layer "F.Cu")
+		(net "/MCU/NFC1")
+		(uuid "5736fe6f-94f0-4c7a-8a3d-e06b8772d14e")
+	)
+	(segment
+		(start 125.9 115.1)
+		(end 125.9 113.45)
+		(width 0.15)
+		(layer "F.Cu")
+		(net "/MCU/NFC1")
+		(uuid "74e42c27-e920-4ffb-ac8b-001a6fe91c72")
+	)
+	(segment
+		(start 125.7 115.3)
+		(end 125.9 115.1)
+		(width 0.15)
+		(layer "F.Cu")
+		(net "/MCU/NFC1")
+		(uuid "7d34d0c0-2997-4e08-b09c-4f8697c48ca2")
+	)
+	(segment
+		(start 128.67 113.32)
+		(end 128.875 113.525)
+		(width 0.15)
+		(layer "F.Cu")
+		(net "/MCU/NFC1")
+		(uuid "a2ea216c-2330-47a7-a9a4-8e2a23bbd004")
+	)
+	(segment
+		(start 125.9 113.45)
+		(end 126.03 113.32)
+		(width 0.15)
+		(layer "F.Cu")
+		(net "/MCU/NFC1")
+		(uuid "ee7285bc-ebcf-4e38-a9cb-d3845fa2ce90")
 	)
 	(segment
 		(start 104.62 120.87)
@@ -48713,278 +49490,6 @@
 		(uuid "feee5ccb-c45c-41db-a792-e71e02090bf1")
 	)
 	(segment
-		(start 121.2 111.5)
-		(end 121.2 111.95)
-		(width 0.13)
-		(layer "F.Cu")
-		(net "/Interfaz y sensores/LED_STAT")
-		(uuid "0c2b7542-5a08-4e9e-8272-93e5b45c02f7")
-	)
-	(segment
-		(start 120.5 112.65)
-		(end 121.2 111.95)
-		(width 0.13)
-		(layer "F.Cu")
-		(net "/Interfaz y sensores/LED_STAT")
-		(uuid "97c8b70a-c2d0-4f4f-a9cf-453d2ad7f29d")
-	)
-	(segment
-		(start 120.5 113)
-		(end 120.75 113.25)
-		(width 0.13)
-		(layer "F.Cu")
-		(net "/Interfaz y sensores/LED_STAT")
-		(uuid "9c7978b7-8da3-4fb4-b952-8342f010af8f")
-	)
-	(segment
-		(start 120.5 112.65)
-		(end 120.5 113)
-		(width 0.13)
-		(layer "F.Cu")
-		(net "/Interfaz y sensores/LED_STAT")
-		(uuid "a6ad0b38-43a8-4b71-bf64-fe33baf60ad4")
-	)
-	(segment
-		(start 122.8 117.49)
-		(end 123.4 117.49)
-		(width 0.13)
-		(layer "F.Cu")
-		(net "/Interfaz y sensores/LED_STAT")
-		(uuid "ba7eed0c-bdb6-43db-8855-0f149cadf090")
-	)
-	(via
-		(at 120.75 113.25)
-		(size 0.45)
-		(drill 0.2)
-		(layers "F.Cu" "B.Cu")
-		(net "/Interfaz y sensores/LED_STAT")
-		(uuid "c4884690-ab98-4718-b55f-0c369fb7e562")
-	)
-	(via
-		(at 122.8 117.49)
-		(size 0.45)
-		(drill 0.2)
-		(layers "F.Cu" "B.Cu")
-		(net "/Interfaz y sensores/LED_STAT")
-		(uuid "d03c1a5c-f607-40c3-8e95-56cb31bdb38a")
-	)
-	(segment
-		(start 121.04 117.49)
-		(end 122.8 117.49)
-		(width 0.13)
-		(layer "In2.Cu")
-		(net "/Interfaz y sensores/LED_STAT")
-		(uuid "a1c85561-4a05-4fd6-9782-9c2d712e9fb6")
-	)
-	(segment
-		(start 120.75 117.2)
-		(end 121.04 117.49)
-		(width 0.13)
-		(layer "In2.Cu")
-		(net "/Interfaz y sensores/LED_STAT")
-		(uuid "d46a1ab3-5788-4957-ad66-d5ca5a69246e")
-	)
-	(segment
-		(start 120.75 113.25)
-		(end 120.75 117.2)
-		(width 0.13)
-		(layer "In2.Cu")
-		(net "/Interfaz y sensores/LED_STAT")
-		(uuid "f9d347e4-052e-45a1-8459-d976247d2a17")
-	)
-	(segment
-		(start 118.2 116.62)
-		(end 121.65 116.62)
-		(width 0.13)
-		(layer "F.Cu")
-		(net "/GNSS/GNSS_RX")
-		(uuid "7e0c8878-8d89-450d-938c-f6135f39710c")
-	)
-	(segment
-		(start 121.99 112.12)
-		(end 122 111.5)
-		(width 0.13)
-		(layer "F.Cu")
-		(net "/GNSS/GNSS_RX")
-		(uuid "969d8cb6-c0fe-4cf0-9384-9654a72aadb4")
-	)
-	(via
-		(at 121.65 116.62)
-		(size 0.45)
-		(drill 0.2)
-		(layers "F.Cu" "B.Cu")
-		(net "/GNSS/GNSS_RX")
-		(uuid "11c557fe-b0a6-41af-afcc-53b5b8a7db4e")
-	)
-	(via
-		(at 121.99 112.12)
-		(size 0.45)
-		(drill 0.2)
-		(layers "F.Cu" "B.Cu")
-		(net "/GNSS/GNSS_RX")
-		(uuid "eaab707b-10ee-4020-ac11-b2b081849880")
-	)
-	(segment
-		(start 121.65 115.55)
-		(end 122 115.2)
-		(width 0.13)
-		(layer "In2.Cu")
-		(net "/GNSS/GNSS_RX")
-		(uuid "09379eab-8173-4c9d-a812-f3fed6750ffb")
-	)
-	(segment
-		(start 121.65 115.55)
-		(end 121.65 116.62)
-		(width 0.13)
-		(layer "In2.Cu")
-		(net "/GNSS/GNSS_RX")
-		(uuid "9181bae9-0bbe-4167-aec7-d1c045d9d368")
-	)
-	(segment
-		(start 121.99 112.12)
-		(end 122 115.2)
-		(width 0.13)
-		(layer "In2.Cu")
-		(net "/GNSS/GNSS_RX")
-		(uuid "de9cbcf6-5dcf-429a-9df0-86832ee6dfc6")
-	)
-	(segment
-		(start 122.4 111.9)
-		(end 122.43 111.95)
-		(width 0.13)
-		(layer "F.Cu")
-		(net "/Alimentación/VBAT_SENSE")
-		(uuid "23cef77f-993c-44ca-ad4a-48fb59403b5c")
-	)
-	(segment
-		(start 126.8 129.4)
-		(end 126.8 139.3)
-		(width 0.15)
-		(layer "F.Cu")
-		(net "/Alimentación/VBAT_SENSE")
-		(uuid "2efeb2ca-c2e7-4f55-849c-5b9c1e68e755")
-	)
-	(segment
-		(start 126.8 139.3)
-		(end 127 139.5)
-		(width 0.15)
-		(layer "F.Cu")
-		(net "/Alimentación/VBAT_SENSE")
-		(uuid "3a45a962-c606-4b5b-86d2-5136e74a65bb")
-	)
-	(segment
-		(start 122.4 111.5)
-		(end 122.4 111.9)
-		(width 0.13)
-		(layer "F.Cu")
-		(net "/Alimentación/VBAT_SENSE")
-		(uuid "5e5b3fc2-18a6-43cd-9f1b-4f0d47b78098")
-	)
-	(segment
-		(start 124.2 126.8)
-		(end 126.8 129.4)
-		(width 0.15)
-		(layer "F.Cu")
-		(net "/Alimentación/VBAT_SENSE")
-		(uuid "62ef8ae0-ec22-4640-85bd-d2bc24f94b69")
-	)
-	(segment
-		(start 127 139.5)
-		(end 127.3 139.5)
-		(width 0.15)
-		(layer "F.Cu")
-		(net "/Alimentación/VBAT_SENSE")
-		(uuid "a260f38e-06f0-43a8-8750-a48c91ab0e70")
-	)
-	(segment
-		(start 122.35 112.4)
-		(end 122.43 112.3)
-		(width 0.13)
-		(layer "F.Cu")
-		(net "/Alimentación/VBAT_SENSE")
-		(uuid "af95474e-4d24-4349-a0f1-339ff596d21d")
-	)
-	(segment
-		(start 124.2 117.15)
-		(end 124.2 126.8)
-		(width 0.15)
-		(layer "F.Cu")
-		(net "/Alimentación/VBAT_SENSE")
-		(uuid "b02a81bc-7c13-4c3a-9e50-cd3ef8ee84b8")
-	)
-	(segment
-		(start 127.5 139.51)
-		(end 127.5 140.49)
-		(width 0.15)
-		(layer "F.Cu")
-		(net "/Alimentación/VBAT_SENSE")
-		(uuid "d714dc67-91f1-4099-916e-f371d6196a1d")
-	)
-	(segment
-		(start 122.46 113.52)
-		(end 123.1 113.55)
-		(width 0.15)
-		(layer "F.Cu")
-		(net "/Alimentación/VBAT_SENSE")
-		(uuid "eca2c7b6-a9c1-44eb-9385-768b28210618")
-	)
-	(segment
-		(start 122.43 111.95)
-		(end 122.43 112.3)
-		(width 0.13)
-		(layer "F.Cu")
-		(net "/Alimentación/VBAT_SENSE")
-		(uuid "ed8aa481-89af-41d5-95ec-8d5b5c15e8c7")
-	)
-	(segment
-		(start 122.35 112.4)
-		(end 122.35 113.3)
-		(width 0.13)
-		(layer "F.Cu")
-		(net "/Alimentación/VBAT_SENSE")
-		(uuid "fa1fa98c-be73-4dc3-98a1-718d9b8dea63")
-	)
-	(via
-		(at 123.1 113.55)
-		(size 0.45)
-		(drill 0.2)
-		(layers "F.Cu" "B.Cu")
-		(net "/Alimentación/VBAT_SENSE")
-		(uuid "4b16d4c7-e86b-44bc-a096-4f68bb562e69")
-	)
-	(via
-		(at 124.2 117.15)
-		(size 0.45)
-		(drill 0.2)
-		(layers "F.Cu" "B.Cu")
-		(net "/Alimentación/VBAT_SENSE")
-		(uuid "71ed0514-6626-4fca-887a-e7f520f8bf4d")
-	)
-	(segment
-		(start 123.65 116.6)
-		(end 124.2 117.15)
-		(width 0.13)
-		(layer "In2.Cu")
-		(net "/Alimentación/VBAT_SENSE")
-		(uuid "634b1170-756f-4276-8cf4-44ec7b8436be")
-	)
-	(segment
-		(start 123.65 114.1)
-		(end 123.65 116.6)
-		(width 0.13)
-		(layer "In2.Cu")
-		(net "/Alimentación/VBAT_SENSE")
-		(uuid "6640ea51-2c90-49b9-a41c-85bd4ccb8093")
-	)
-	(segment
-		(start 123.1 113.55)
-		(end 123.65 114.1)
-		(width 0.13)
-		(layer "In2.Cu")
-		(net "/Alimentación/VBAT_SENSE")
-		(uuid "b3b4e37b-b074-4a33-ad37-358fb05b971c")
-	)
-	(segment
 		(start 123 154.6)
 		(end 123 155.9)
 		(width 0.13)
@@ -49287,6 +49792,278 @@
 		(layer "In2.Cu")
 		(net "/GNSS/GNSS_RST")
 		(uuid "a0923f5b-0acc-4805-8089-8bf82928c3a1")
+	)
+	(segment
+		(start 121.2 111.5)
+		(end 121.2 111.95)
+		(width 0.13)
+		(layer "F.Cu")
+		(net "/Interfaz y sensores/LED_STAT")
+		(uuid "0c2b7542-5a08-4e9e-8272-93e5b45c02f7")
+	)
+	(segment
+		(start 120.5 112.65)
+		(end 121.2 111.95)
+		(width 0.13)
+		(layer "F.Cu")
+		(net "/Interfaz y sensores/LED_STAT")
+		(uuid "97c8b70a-c2d0-4f4f-a9cf-453d2ad7f29d")
+	)
+	(segment
+		(start 120.5 113)
+		(end 120.75 113.25)
+		(width 0.13)
+		(layer "F.Cu")
+		(net "/Interfaz y sensores/LED_STAT")
+		(uuid "9c7978b7-8da3-4fb4-b952-8342f010af8f")
+	)
+	(segment
+		(start 120.5 112.65)
+		(end 120.5 113)
+		(width 0.13)
+		(layer "F.Cu")
+		(net "/Interfaz y sensores/LED_STAT")
+		(uuid "a6ad0b38-43a8-4b71-bf64-fe33baf60ad4")
+	)
+	(segment
+		(start 122.8 117.49)
+		(end 123.4 117.49)
+		(width 0.13)
+		(layer "F.Cu")
+		(net "/Interfaz y sensores/LED_STAT")
+		(uuid "ba7eed0c-bdb6-43db-8855-0f149cadf090")
+	)
+	(via
+		(at 120.75 113.25)
+		(size 0.45)
+		(drill 0.2)
+		(layers "F.Cu" "B.Cu")
+		(net "/Interfaz y sensores/LED_STAT")
+		(uuid "c4884690-ab98-4718-b55f-0c369fb7e562")
+	)
+	(via
+		(at 122.8 117.49)
+		(size 0.45)
+		(drill 0.2)
+		(layers "F.Cu" "B.Cu")
+		(net "/Interfaz y sensores/LED_STAT")
+		(uuid "d03c1a5c-f607-40c3-8e95-56cb31bdb38a")
+	)
+	(segment
+		(start 121.04 117.49)
+		(end 122.8 117.49)
+		(width 0.13)
+		(layer "In2.Cu")
+		(net "/Interfaz y sensores/LED_STAT")
+		(uuid "a1c85561-4a05-4fd6-9782-9c2d712e9fb6")
+	)
+	(segment
+		(start 120.75 117.2)
+		(end 121.04 117.49)
+		(width 0.13)
+		(layer "In2.Cu")
+		(net "/Interfaz y sensores/LED_STAT")
+		(uuid "d46a1ab3-5788-4957-ad66-d5ca5a69246e")
+	)
+	(segment
+		(start 120.75 113.25)
+		(end 120.75 117.2)
+		(width 0.13)
+		(layer "In2.Cu")
+		(net "/Interfaz y sensores/LED_STAT")
+		(uuid "f9d347e4-052e-45a1-8459-d976247d2a17")
+	)
+	(segment
+		(start 118.2 116.62)
+		(end 121.65 116.62)
+		(width 0.13)
+		(layer "F.Cu")
+		(net "/GNSS/GNSS_RX")
+		(uuid "7e0c8878-8d89-450d-938c-f6135f39710c")
+	)
+	(segment
+		(start 121.99 112.12)
+		(end 122 111.5)
+		(width 0.13)
+		(layer "F.Cu")
+		(net "/GNSS/GNSS_RX")
+		(uuid "969d8cb6-c0fe-4cf0-9384-9654a72aadb4")
+	)
+	(via
+		(at 121.65 116.62)
+		(size 0.45)
+		(drill 0.2)
+		(layers "F.Cu" "B.Cu")
+		(net "/GNSS/GNSS_RX")
+		(uuid "11c557fe-b0a6-41af-afcc-53b5b8a7db4e")
+	)
+	(via
+		(at 121.99 112.12)
+		(size 0.45)
+		(drill 0.2)
+		(layers "F.Cu" "B.Cu")
+		(net "/GNSS/GNSS_RX")
+		(uuid "eaab707b-10ee-4020-ac11-b2b081849880")
+	)
+	(segment
+		(start 121.65 115.55)
+		(end 122 115.2)
+		(width 0.13)
+		(layer "In2.Cu")
+		(net "/GNSS/GNSS_RX")
+		(uuid "09379eab-8173-4c9d-a812-f3fed6750ffb")
+	)
+	(segment
+		(start 121.65 115.55)
+		(end 121.65 116.62)
+		(width 0.13)
+		(layer "In2.Cu")
+		(net "/GNSS/GNSS_RX")
+		(uuid "9181bae9-0bbe-4167-aec7-d1c045d9d368")
+	)
+	(segment
+		(start 121.99 112.12)
+		(end 122 115.2)
+		(width 0.13)
+		(layer "In2.Cu")
+		(net "/GNSS/GNSS_RX")
+		(uuid "de9cbcf6-5dcf-429a-9df0-86832ee6dfc6")
+	)
+	(segment
+		(start 122.4 111.9)
+		(end 122.43 111.95)
+		(width 0.13)
+		(layer "F.Cu")
+		(net "/Alimentación/VBAT_SENSE")
+		(uuid "23cef77f-993c-44ca-ad4a-48fb59403b5c")
+	)
+	(segment
+		(start 126.8 129.4)
+		(end 126.8 139.3)
+		(width 0.15)
+		(layer "F.Cu")
+		(net "/Alimentación/VBAT_SENSE")
+		(uuid "2efeb2ca-c2e7-4f55-849c-5b9c1e68e755")
+	)
+	(segment
+		(start 126.8 139.3)
+		(end 127 139.5)
+		(width 0.15)
+		(layer "F.Cu")
+		(net "/Alimentación/VBAT_SENSE")
+		(uuid "3a45a962-c606-4b5b-86d2-5136e74a65bb")
+	)
+	(segment
+		(start 122.4 111.5)
+		(end 122.4 111.9)
+		(width 0.13)
+		(layer "F.Cu")
+		(net "/Alimentación/VBAT_SENSE")
+		(uuid "5e5b3fc2-18a6-43cd-9f1b-4f0d47b78098")
+	)
+	(segment
+		(start 124.2 126.8)
+		(end 126.8 129.4)
+		(width 0.15)
+		(layer "F.Cu")
+		(net "/Alimentación/VBAT_SENSE")
+		(uuid "62ef8ae0-ec22-4640-85bd-d2bc24f94b69")
+	)
+	(segment
+		(start 127 139.5)
+		(end 127.3 139.5)
+		(width 0.15)
+		(layer "F.Cu")
+		(net "/Alimentación/VBAT_SENSE")
+		(uuid "a260f38e-06f0-43a8-8750-a48c91ab0e70")
+	)
+	(segment
+		(start 122.35 112.4)
+		(end 122.43 112.3)
+		(width 0.13)
+		(layer "F.Cu")
+		(net "/Alimentación/VBAT_SENSE")
+		(uuid "af95474e-4d24-4349-a0f1-339ff596d21d")
+	)
+	(segment
+		(start 124.2 117.15)
+		(end 124.2 126.8)
+		(width 0.15)
+		(layer "F.Cu")
+		(net "/Alimentación/VBAT_SENSE")
+		(uuid "b02a81bc-7c13-4c3a-9e50-cd3ef8ee84b8")
+	)
+	(segment
+		(start 127.5 139.51)
+		(end 127.5 140.49)
+		(width 0.15)
+		(layer "F.Cu")
+		(net "/Alimentación/VBAT_SENSE")
+		(uuid "d714dc67-91f1-4099-916e-f371d6196a1d")
+	)
+	(segment
+		(start 122.46 113.52)
+		(end 123.1 113.55)
+		(width 0.15)
+		(layer "F.Cu")
+		(net "/Alimentación/VBAT_SENSE")
+		(uuid "eca2c7b6-a9c1-44eb-9385-768b28210618")
+	)
+	(segment
+		(start 122.43 111.95)
+		(end 122.43 112.3)
+		(width 0.13)
+		(layer "F.Cu")
+		(net "/Alimentación/VBAT_SENSE")
+		(uuid "ed8aa481-89af-41d5-95ec-8d5b5c15e8c7")
+	)
+	(segment
+		(start 122.35 112.4)
+		(end 122.35 113.3)
+		(width 0.13)
+		(layer "F.Cu")
+		(net "/Alimentación/VBAT_SENSE")
+		(uuid "fa1fa98c-be73-4dc3-98a1-718d9b8dea63")
+	)
+	(via
+		(at 123.1 113.55)
+		(size 0.45)
+		(drill 0.2)
+		(layers "F.Cu" "B.Cu")
+		(net "/Alimentación/VBAT_SENSE")
+		(uuid "4b16d4c7-e86b-44bc-a096-4f68bb562e69")
+	)
+	(via
+		(at 124.2 117.15)
+		(size 0.45)
+		(drill 0.2)
+		(layers "F.Cu" "B.Cu")
+		(net "/Alimentación/VBAT_SENSE")
+		(uuid "71ed0514-6626-4fca-887a-e7f520f8bf4d")
+	)
+	(segment
+		(start 123.65 116.6)
+		(end 124.2 117.15)
+		(width 0.13)
+		(layer "In2.Cu")
+		(net "/Alimentación/VBAT_SENSE")
+		(uuid "634b1170-756f-4276-8cf4-44ec7b8436be")
+	)
+	(segment
+		(start 123.65 114.1)
+		(end 123.65 116.6)
+		(width 0.13)
+		(layer "In2.Cu")
+		(net "/Alimentación/VBAT_SENSE")
+		(uuid "6640ea51-2c90-49b9-a41c-85bd4ccb8093")
+	)
+	(segment
+		(start 123.1 113.55)
+		(end 123.65 114.1)
+		(width 0.13)
+		(layer "In2.Cu")
+		(net "/Alimentación/VBAT_SENSE")
+		(uuid "b3b4e37b-b074-4a33-ad37-358fb05b971c")
 	)
 	(segment
 		(start 122.71 111.95)
@@ -51279,150 +52056,6 @@
 		(layer "F.Cu")
 		(net "Net-(U401-DX_OUT)")
 		(uuid "768e7f2d-e406-4864-83f7-bef3c3bc08da")
-	)
-	(segment
-		(start 126.03 113.32)
-		(end 128.67 113.32)
-		(width 0.15)
-		(layer "F.Cu")
-		(net "/MCU/NFC1")
-		(uuid "01c2faba-1392-4104-aeb8-4dd61cfa83ac")
-	)
-	(segment
-		(start 124.1 115.3)
-		(end 124.1 115.52)
-		(width 0.15)
-		(layer "F.Cu")
-		(net "/MCU/NFC1")
-		(uuid "066784c3-1d4f-4581-8616-d9948bb6800f")
-	)
-	(segment
-		(start 123.8 115.3)
-		(end 125.7 115.3)
-		(width 0.15)
-		(layer "F.Cu")
-		(net "/MCU/NFC1")
-		(uuid "0d523ac0-dd92-4682-990c-486c7f8f0a83")
-	)
-	(segment
-		(start 123.6 115.1)
-		(end 123.8 115.3)
-		(width 0.15)
-		(layer "F.Cu")
-		(net "/MCU/NFC1")
-		(uuid "1e8ea51e-ffda-46e1-981e-30085781bfff")
-	)
-	(segment
-		(start 128.875 113.525)
-		(end 128.875 114.3)
-		(width 0.15)
-		(layer "F.Cu")
-		(net "/MCU/NFC1")
-		(uuid "38433ac3-8cc0-4859-aa2a-8129ec915f23")
-	)
-	(segment
-		(start 123.6 111.46)
-		(end 123.6 115.1)
-		(width 0.15)
-		(layer "F.Cu")
-		(net "/MCU/NFC1")
-		(uuid "54900113-3321-4222-8328-34137b63792e")
-	)
-	(segment
-		(start 123.6 115.1)
-		(end 123.3 115.4)
-		(width 0.15)
-		(layer "F.Cu")
-		(net "/MCU/NFC1")
-		(uuid "5736fe6f-94f0-4c7a-8a3d-e06b8772d14e")
-	)
-	(segment
-		(start 125.9 115.1)
-		(end 125.9 113.45)
-		(width 0.15)
-		(layer "F.Cu")
-		(net "/MCU/NFC1")
-		(uuid "74e42c27-e920-4ffb-ac8b-001a6fe91c72")
-	)
-	(segment
-		(start 125.7 115.3)
-		(end 125.9 115.1)
-		(width 0.15)
-		(layer "F.Cu")
-		(net "/MCU/NFC1")
-		(uuid "7d34d0c0-2997-4e08-b09c-4f8697c48ca2")
-	)
-	(segment
-		(start 128.67 113.32)
-		(end 128.875 113.525)
-		(width 0.15)
-		(layer "F.Cu")
-		(net "/MCU/NFC1")
-		(uuid "a2ea216c-2330-47a7-a9a4-8e2a23bbd004")
-	)
-	(segment
-		(start 125.9 113.45)
-		(end 126.03 113.32)
-		(width 0.15)
-		(layer "F.Cu")
-		(net "/MCU/NFC1")
-		(uuid "ee7285bc-ebcf-4e38-a9cb-d3845fa2ce90")
-	)
-	(segment
-		(start 124 111.46)
-		(end 124 112.65)
-		(width 0.15)
-		(layer "F.Cu")
-		(net "/MCU/NFC2")
-		(uuid "24035bf9-4ac3-4beb-8d8a-c11cfeb66d97")
-	)
-	(segment
-		(start 124 112.65)
-		(end 124.35 113)
-		(width 0.15)
-		(layer "F.Cu")
-		(net "/MCU/NFC2")
-		(uuid "59118929-30e0-4dd4-bf0e-4fa8f2375f5a")
-	)
-	(segment
-		(start 129.9 113)
-		(end 130.125 113.225)
-		(width 0.15)
-		(layer "F.Cu")
-		(net "/MCU/NFC2")
-		(uuid "6d28b010-8ed3-45f5-b84a-450612c0f580")
-	)
-	(segment
-		(start 130.125 113.225)
-		(end 130.125 114.3)
-		(width 0.15)
-		(layer "F.Cu")
-		(net "/MCU/NFC2")
-		(uuid "c0b7f1f6-c4ed-45e5-87ff-ef14abef9a77")
-	)
-	(segment
-		(start 125.3 113)
-		(end 125.3 113.24)
-		(width 0.15)
-		(layer "F.Cu")
-		(net "/MCU/NFC2")
-		(uuid "cb0a3c59-40e7-4863-83e3-12130238fd3a")
-	)
-	(segment
-		(start 124.35 113)
-		(end 129.9 113)
-		(width 0.15)
-		(layer "F.Cu")
-		(net "/MCU/NFC2")
-		(uuid "d291a31a-b65d-47cc-9af2-35d5e6716920")
-	)
-	(segment
-		(start 124.35 113)
-		(end 124.35 113.24)
-		(width 0.15)
-		(layer "F.Cu")
-		(net "/MCU/NFC2")
-		(uuid "f0f44f68-faed-4601-a79a-73702ce80626")
 	)
 	(zone
 		(net "GND")
