@@ -17138,7 +17138,7 @@
 				)
 			)
 		)
-		(path "/54b41e8f-428d-482e-90c3-e71f882fd9f5/04e35443-5cd7-4c66-b8a5-78f6a0ba855b")
+		(path "/54b41e8f-428d-482e-90c3-e71f882fd9f5/bd3fb4d1-bdf6-41f7-922e-b9f15625e43c")
 		(sheetname "/MCU/")
 		(sheetfile "02_mcu.kicad_sch")
 		(units
@@ -24799,7 +24799,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C7544810.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -24810,7 +24810,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Zumbador magnético 4 kHz 5×5 mm"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -24861,6 +24861,12 @@
 		(path "/9ab3ed82-128b-4094-b7f4-a43e490a4140/01eaebf8-f87f-4389-8841-eb988e12a59c")
 		(sheetname "/Interfaz y sensores/")
 		(sheetfile "05_interfaz.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -33605,7 +33611,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Conector USB-C de 16 contactos (USB 2.0), SMD"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -33759,7 +33765,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "kinghelm(金航标)"
+		(property "Manufacturer" "Kinghelm"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -33866,6 +33872,14 @@
 		(path "/5c77f9f4-7bb7-4d4f-93c2-d6c43995458b/7d8534e9-605c-4887-8bf0-387721df77c7")
 		(sheetname "/Alimentación/")
 		(sheetfile "01_alimentacion.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "A1" "A4" "A5" "A6" "A7" "A8" "A9" "A12" "1" "2" "3" "4" "B12"
+					"B9" "B8" "B7" "B6" "B5" "B4" "B1"
+				)
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -37591,6 +37605,54 @@
 				(thickness 0.15)
 			)
 			(justify left bottom)
+		)
+	)
+	(gr_text "4"
+		(at 106 128.275 0)
+		(layer "B.SilkS")
+		(uuid "0a582d85-99ea-4501-ada9-9fbfbfcf1656")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom mirror)
+		)
+	)
+	(gr_text "3"
+		(at 108.575 128.275 0)
+		(layer "B.SilkS")
+		(uuid "71fe15bd-a6e9-4f37-a654-82ca24d9482e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom mirror)
+		)
+	)
+	(gr_text "2"
+		(at 111.025 128.25 0)
+		(layer "B.SilkS")
+		(uuid "8d784d37-7d5a-4619-b95e-eb50dd80ba84")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom mirror)
+		)
+	)
+	(gr_text "1"
+		(at 113.475 128.225 0)
+		(layer "B.SilkS")
+		(uuid "e5938379-2abe-404f-aaaa-351b432a496f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom mirror)
 		)
 	)
 	(gr_text "UP"
