@@ -34734,9 +34734,9 @@
 			(uuid "e01ee536-0fea-4a12-829c-a725449ce44a")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/USB-C-SMD_KH-TYPE-C-16P.wrl"
+		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/USB-C-SMD_KH-TYPE-C-16P.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 -1.38 0.09)
 			)
 			(scale
 				(xyz 1 1 1)
