@@ -386,7 +386,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Sintonía de la antena NFC, NFC2 a GND, 68 pF C0G 5 %"
 			(at 0 0 -90)
 			(layer "F.Fab")
 			(hide yes)
@@ -402,6 +402,45 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "a173d9f0-d12a-4b6a-891a-b9ac1d47f6c7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part" "C76977"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7cd85acd-1531-4dc2-9f34-dd3ddc6ab407")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "GRM1555C1H680JA01D"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "aa4cdfa0-6c95-4c9d-9cfb-088a7692afc1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e2291261-f7aa-4aed-b172-1867db9c71d0")
 			(effects
 				(font
 					(size 1 1)
@@ -3678,7 +3717,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Conector de la antena NFC: Molex Micro-Lock Plus de 2 contactos, SMD acostado (antena Molex 1462362102, clavija 505565-0201)"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -3686,6 +3725,45 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C5197296"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7f5826e6-66f8-4c1a-8476-fca9baf2d8d8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "5055670271"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "82d41f73-8949-4bd3-bd4f-25e5abb55090")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Molex"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cd4d0438-ff5b-49d1-9f03-b0f31f4ae4b5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -19720,7 +19798,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Ajuste fino de la sintonía NFC (NFC1), sin montar: valor C0G tras medir"
 			(at 0 0 -90)
 			(layer "F.Fab")
 			(hide yes)
@@ -19743,6 +19821,45 @@
 				)
 			)
 		)
+		(property "LCSC Part" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7cfdcb9b-b8df-43bc-b5e7-51e39aa26f4f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7d9fdd37-470c-4b00-9934-34bfae2eb051")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cb06dfdf-420d-4ce3-853f-2b14e31be302")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/54b41e8f-428d-482e-90c3-e71f882fd9f5/3d253b72-dc5a-4c33-a38c-2a02eb1e0fac")
 		(sheetname "/MCU/")
@@ -19753,7 +19870,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr smd)
+		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.107836 0.36)
@@ -25275,7 +25392,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Sintonía de la antena NFC, NFC1 a GND, 68 pF C0G 5 %"
 			(at 0 0 -90)
 			(layer "F.Fab")
 			(hide yes)
@@ -25291,6 +25408,45 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "f366f270-cf0b-41cd-b776-3b8891c5ffcd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part" "C76977"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "030b4701-2fce-4822-a45a-70dc45b88877")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "GRM1555C1H680JA01D"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f8afada1-d6a6-4da2-916c-87ae4cbf25b2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3ecb5022-98d1-41ad-b96e-297b57137aeb")
 			(effects
 				(font
 					(size 1 1)
@@ -25653,7 +25809,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Ajuste fino de la sintonía NFC (NFC2), sin montar: valor C0G tras medir"
 			(at 0 0 -90)
 			(layer "F.Fab")
 			(hide yes)
@@ -25676,6 +25832,45 @@
 				)
 			)
 		)
+		(property "LCSC Part" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fff2f074-1339-40d6-945a-0ba4d48edf5a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a21e3302-c144-46d7-954b-c3798d852ed1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1fa23c13-fb1c-418e-9727-c9e0b3a65143")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/54b41e8f-428d-482e-90c3-e71f882fd9f5/2f2dbcca-7240-4545-8e85-3a25a34c7054")
 		(sheetname "/MCU/")
@@ -25686,7 +25881,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr smd)
+		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.107836 0.36)
