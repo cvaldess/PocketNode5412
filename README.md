@@ -110,8 +110,15 @@ The case has been printed and test-fitted with a 3D-printed mock-up of the board
 
 ## Manufacturing
 
-Gerber, drill, BOM and placement files are not published yet. The board was designed for this
-process:
+Files for JLCPCB, in `fab/jlcpcb/`:
+
+- [PocketNode5412-gerbers-JLCPCB.zip](fab/jlcpcb/PocketNode5412-gerbers-JLCPCB.zip): Gerber and drill
+  files, ready to upload. The same files are in `fab/jlcpcb/gerber/`.
+- [PocketNode5412-BOM-JLCPCB.csv](fab/jlcpcb/PocketNode5412-BOM-JLCPCB.csv): bill of materials with
+  LCSC codes.
+
+The placement file (CPL) for assembly is not published yet. Remember that this revision has not been
+manufactured or tested. The board was designed for this process:
 
 - 4 layers, 1.0 mm, JLCPCB stackup JLC04101H-3313, ENIG finish.
 - Minimum track 0.12 mm; smallest via 0.45 mm with a 0.2 mm hole.
@@ -130,6 +137,7 @@ are not fitted.
 - `libs/`: project symbols, footprints and 3D models.
 - `PocketNode5412.step`: 3D model of the assembled board, to design your own case around it. The
   origin is the centre of the board.
+- `fab/jlcpcb/`: Gerber and drill files and BOM.
 - `case/`: STL files of the case and its [assembly tutorial](case/tutorial.md).
 - `placement/PocketNode5412.rules.json`: placement rules for
   [kicad-placement-mcp](https://github.com/cvaldess/kicad-placement-mcp).
