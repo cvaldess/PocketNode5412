@@ -9,6 +9,9 @@ Everything fits on a 34 × 70 mm, 4-layer board.
 |--------------------|------------------|
 | ![3D view, component side](PCB-F-3D.JPG) | ![3D view, display side](PCB-B-3D.JPG) |
 
+**What's inside, chip by chip** (5 min video): [English](https://youtu.be/Do5pKzQEhnw) ·
+[Español](https://youtu.be/B6R79LNdtas)
+
 > **Status:** first revision, **not yet manufactured or tested**. The schematic and the layout are
 > complete (ERC clean, no unrouted nets), but nothing has been measured on real hardware and there
 > is no firmware for this board yet. Read [Before you build one](#before-you-build-one) first.
