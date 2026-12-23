@@ -7,7 +7,7 @@ Everything fits on a 34 × 70 mm, 4-layer board.
 
 | Component side (F) | Display side (B) |
 |--------------------|------------------|
-| ![3D view, component side](PCB-F-3D.JPG) | ![3D view, display side](PCB-B-3D.JPG) |
+| ![3D view, component side](images/pcb-front-3d.jpg) | ![3D view, display side](images/pcb-back-3d.jpg) |
 
 **What's inside, chip by chip** (5 min video): [English](https://youtu.be/Do5pKzQEhnw) ·
 [Español](https://youtu.be/B6R79LNdtas)
@@ -102,10 +102,11 @@ A 3D-printed case with a belt clip, room for a 51 × 35 × 6 mm LiPo battery, an
 LoRa antenna and a seat for the NFC antenna. It is printed in PETG and closed with M2 screws and brass
 inserts.
 
-![The nine printed parts of the case on the print bed](case/Case-3D-Bed.JPG)
+![The nine printed parts of the case on the print bed](images/case-print-bed.jpg)
 
-- [case/tapas-separador.stl](case/tapas-separador.stl): front cover, back cover and battery spacer.
-- [case/botones-tapon.stl](case/botones-tapon.stl): clip, four buttons and plug for the Qwiic port.
+- [case/covers-spacer.stl](case/covers-spacer.stl): front cover, back cover and battery spacer.
+- [case/clip-buttons-plug.stl](case/clip-buttons-plug.stl): clip, four buttons and plug for the
+  Qwiic port.
 - **[Assembly tutorial](case/tutorial.md)**: parts list and 20 steps.
 - **Assembly video** (10 min): [English](https://youtu.be/BbEmEg66zdU) ·
   [Español](https://youtu.be/tNSQ1BRdLyc).
@@ -136,20 +137,22 @@ are not fitted.
 
 ## Design files
 
-- [KiCad 10](https://www.kicad.org/) project: `PocketNode5412.kicad_pro`. The root schematic has five
-  sheets: power, MCU, LoRa, GNSS and interface. The design notes on the sheets are in Spanish.
-- `libs/`: project symbols, footprints and 3D models.
-- `PocketNode5412.step`: 3D model of the assembled board, to design your own case around it. The
-  origin is the centre of the board.
+- [KiCad 10](https://www.kicad.org/) project: `hardware/PocketNode5412.kicad_pro`. The root
+  schematic has five sheets: power, MCU, LoRa, GNSS and interface. The design notes on the sheets
+  are in Spanish.
+- `hardware/libs/`: project symbols, footprints and 3D models.
+- `hardware/PocketNode5412.step`: 3D model of the assembled board, to design your own case
+  around it. The origin is the centre of the board.
 - `fab/jlcpcb/`: Gerber and drill files and BOM.
 - `case/`: STL files of the case and its [assembly tutorial](case/tutorial.md).
-- `placement/PocketNode5412.rules.json`: placement rules for
+- `hardware/placement/PocketNode5412.rules.json`: placement rules for
   [kicad-placement-mcp](https://github.com/cvaldess/kicad-placement-mcp).
-- 2D views of the layout: [component side](PCB-F-2D.JPG) and [display side](PCB-B-2D.JPG).
+- 2D views of the layout: [component side](images/pcb-front-2d.jpg) and
+  [display side](images/pcb-back-2d.jpg).
 
 Some symbols and footprints come from [easyeda2kicad](https://github.com/uPesy/easyeda2kicad.py).
 They are stored in the project files, so the project opens without that library, although KiCad may
-warn that it is missing. The 3D models are in `libs/` or in KiCad's own libraries.
+warn that it is missing. The 3D models are in `hardware/libs/` or in KiCad's own libraries.
 
 Datasheets are not included: get them from each manufacturer.
 

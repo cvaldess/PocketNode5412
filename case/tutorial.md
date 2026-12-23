@@ -6,7 +6,7 @@ ten minutes.
 
 | English | Español |
 |---------|---------|
-| [![Watch the assembly video in English](Mery_Christmas%20PocketNode.png)](https://youtu.be/BbEmEg66zdU) | [![Ver el vídeo de montaje en español](Feliz_Navidad_PocketNode.png)](https://youtu.be/tNSQ1BRdLyc) |
+| [![Watch the assembly video in English](../images/video-en.png)](https://youtu.be/BbEmEg66zdU) | [![Ver el vídeo de montaje en español](../images/video-es.png)](https://youtu.be/tNSQ1BRdLyc) |
 
 The times next to each step open the video at that point.
 
@@ -25,12 +25,12 @@ The times next to each step open the video at that point.
 ▶ [English 0:13](https://youtu.be/BbEmEg66zdU?t=13) · [Español 0:13](https://youtu.be/tNSQ1BRdLyc?t=13)
 
 **Printed parts**, all in PETG. Both files are laid out as in
-[this picture of the print bed](Case-3D-Bed.JPG):
+[this picture of the print bed](../images/case-print-bed.jpg):
 
 | File | Parts |
 |------|-------|
-| [tapas-separador.stl](tapas-separador.stl) | Front cover, back cover and battery spacer |
-| [botones-tapon.stl](botones-tapon.stl) | Clip, four buttons and Qwiic plug |
+| [covers-spacer.stl](covers-spacer.stl) | Front cover, back cover and battery spacer |
+| [clip-buttons-plug.stl](clip-buttons-plug.stl) | Clip, four buttons and Qwiic plug |
 
 **Hardware and materials**
 

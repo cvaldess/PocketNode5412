@@ -17,10 +17,13 @@ _autosave-*
 __pycache__/
 *.pyc
 
+# Local working files: videos, archives and test models
+/local/
+
 # Third-party datasheets and vendor archives (not redistributed)
 datasheets/
 
 # kicad-placement-mcp: solo se versionan las reglas (anclas y restricciones, editadas a mano);
 # medidas, propuestas e imágenes se regeneran
-placement/*
-!placement/*.rules.json
+hardware/placement/*
+!hardware/placement/*.rules.json
