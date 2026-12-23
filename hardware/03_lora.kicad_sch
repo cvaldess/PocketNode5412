@@ -7962,7 +7962,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${KIPRJMOD}/datasheets/63293790.LR20xxDatasheet_V2_2.pdf"
+		(property "Datasheet" "https://www.semtech.com/products/wireless-rf/lora-plus/lr2012"
 			(at 149.86 109.22 0)
 			(hide yes)
 			(show_name no)

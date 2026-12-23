@@ -10831,7 +10831,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${KIPRJMOD}/datasheets/nPM1300_PS_v1.3.pdf"
+		(property "Datasheet" "https://docs.nordicsemi.com/bundle/ps_npm1300/page/keyfeatures_html5.html"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -18821,7 +18821,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${KIPRJMOD}/datasheets/63293790.LR20xxDatasheet_V2_2.pdf"
+		(property "Datasheet" "https://www.semtech.com/products/wireless-rf/lora-plus/lr2012"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
