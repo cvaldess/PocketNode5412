@@ -103,8 +103,9 @@ inserts.
 
 - [case/tapas-separador.stl](case/tapas-separador.stl): front cover, back cover and battery spacer.
 - [case/botones-tapon.stl](case/botones-tapon.stl): clip, four buttons and plug for the Qwiic port.
-- **[Assembly tutorial](case/tutorial.md)**: parts list and 20 steps, with a video in English and
-  Spanish.
+- **[Assembly tutorial](case/tutorial.md)**: parts list and 20 steps.
+- **Assembly video** (10 min): [English](https://youtu.be/BbEmEg66zdU) ·
+  [Español](https://youtu.be/tNSQ1BRdLyc).
 
 The case has been printed and test-fitted with a 3D-printed mock-up of the board.
 
