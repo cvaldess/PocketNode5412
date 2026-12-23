@@ -2,7 +2,7 @@
   (version 20240108)
   (generator "konnect")
   (layer "F.Cu")
-  (descr "Molex Micro-Lock Plus 505567-0271, 2 contactos, paso 1,25 mm, SMD acostado, 3,9 mm de alto. Boca hacia -Y. Patrón de pads de EasyEDA (C5197296), sin contrastar con el plano 5055670271_sd de Molex")
+  (descr "Molex Micro-Lock Plus 505567-0271, 2 contactos, paso 1,25 mm, SMD acostado, 3,9 mm de alto. Boca hacia -Y. Pads comprobados con el plano 5055670000-SD rev. D3 de Molex, que desaconseja pistas bajo el cuerpo (|x| 0,475-3,475; y -2,9 a 2,55)")
   (attr smd)
   (pad "1" smd roundrect (at 0.625 1.75) (size 0.8 1.2) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.25))
   (pad "2" smd roundrect (at -0.625 1.75) (size 0.8 1.2) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.25))
