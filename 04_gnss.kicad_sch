@@ -5603,7 +5603,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "6db46f14-e0ba-4e58-b2d0-934c13c7c0d1")
 		(property "Reference" "C432"
 			(at 74.295 102.87 0)
@@ -8300,7 +8300,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "ec6704fb-24a4-4b1e-8b80-1732357be453")
 		(property "Reference" "C431"
 			(at 59.055 102.87 0)
