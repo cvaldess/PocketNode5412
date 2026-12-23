@@ -1661,15 +1661,15 @@
 			(uuid "f52de4e7-8865-4b92-936f-ecfd74dc020f")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/KEY-SMD_HX-TS35CA-250GF.step"
+		(model "${KIPRJMOD}/libs/pocketnode.3dshapes/SW_Hanxia_HX-TS35CA_SideButton.step"
 			(offset
-				(xyz 0 1.03 1.6)
+				(xyz 0 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 180)
+				(xyz 0 0 0)
 			)
 		)
 	)
@@ -5523,15 +5523,15 @@
 			(uuid "1a8229f1-64f4-4001-82c5-7f362a10f0e1")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/KEY-SMD_HX-TS35CA-250GF.step"
+		(model "${KIPRJMOD}/libs/pocketnode.3dshapes/SW_Hanxia_HX-TS35CA_SideButton.step"
 			(offset
-				(xyz 0 1.03 1.6)
+				(xyz 0 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 180)
+				(xyz 0 0 0)
 			)
 		)
 	)
@@ -12067,7 +12067,7 @@
 			(uuid "e12ab277-9dad-4ea5-8016-2dd82f44e366")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/DFN-10_L2.5-W1.0-H0.5-P0.50.wrl"
+		(model "${KIPRJMOD}/libs/pocketnode.3dshapes/DFN-10_Dowo_TPD4E05U06DQAR_2.5x1.0mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -12075,7 +12075,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 270)
+				(xyz 0 0 0)
 			)
 		)
 	)
@@ -16764,15 +16764,15 @@
 			(uuid "82b0c0f2-fcfe-4929-8b7e-170ec0e5834f")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/KEY-SMD_HX-TS35CA-250GF.step"
+		(model "${KIPRJMOD}/libs/pocketnode.3dshapes/SW_Hanxia_HX-TS35CA_SideButton.step"
 			(offset
-				(xyz 0 1.03 1.6)
+				(xyz 0 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 180)
+				(xyz 0 0 0)
 			)
 		)
 	)
@@ -25621,7 +25621,7 @@
 			(uuid "85072440-cd67-4cc2-a172-9f3517edc821")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/BUZ-SMD_3P-L5.0-W5.0-H2.0-P3.50.wrl"
+		(model "${KIPRJMOD}/libs/pocketnode.3dshapes/Buzzer_HYDZ_HYG-5020A_5.0x5.0x2.0mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -25629,7 +25629,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 90)
+				(xyz 0 0 0)
 			)
 		)
 	)
@@ -26455,7 +26455,7 @@
 			(uuid "7c76b981-4c69-4ac1-80e1-930963a40a45")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/DFN-4_L1.5-W1.5-SHT41-AD1B-R2.wrl"
+		(model "${KIPRJMOD}/libs/pocketnode.3dshapes/Sensor_Nyfea_FSHT41-P_DFN-4_1.5x1.5mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -30497,15 +30497,15 @@
 			(uuid "edd32941-9eb2-4809-91db-9b0340e66787")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/KEY-SMD_HX-TS35CA-250GF.step"
+		(model "${KIPRJMOD}/libs/pocketnode.3dshapes/SW_Hanxia_HX-TS35CA_SideButton.step"
 			(offset
-				(xyz 0 1.03 1.6)
+				(xyz 0 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 180)
+				(xyz 0 0 0)
 			)
 		)
 	)
@@ -34955,9 +34955,9 @@
 			(uuid "e01ee536-0fea-4a12-829c-a725449ce44a")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/USB-C-SMD_KH-TYPE-C-16P.step"
+		(model "${KIPRJMOD}/libs/pocketnode.3dshapes/USB_C_Kinghelm_KH-TYPE-C-16P.step"
 			(offset
-				(xyz 0 -1.38 0.09)
+				(xyz 0 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -37500,9 +37500,9 @@
 			(uuid "b82592a0-6e48-43a4-9729-203194b1e366")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/OLED-TH_L38.0-W12.0_HS91L02W2C01.step"
+		(model "${KIPRJMOD}/libs/pocketnode.3dshapes/OLED_HS_HS91L02W2C01_38.0x12.0x2.6mm.step"
 			(offset
-				(xyz 17.5 0 0)
+				(xyz 0 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
