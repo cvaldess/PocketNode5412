@@ -12,7 +12,7 @@ single-cell LiPo battery. Everything fits on a 34 × 70 mm, 4-layer board.
 **What's inside, chip by chip** (5 min video): [English](https://youtu.be/Do5pKzQEhnw) ·
 [Español](https://youtu.be/B6R79LNdtas). It was recorded with the first version of the board, which had an
 LR2012 and no 2.4 GHz band; the rest is the same. That version is still in the history of this
-repository, at commit [6d55472](https://github.com/cvaldess/PocketNode5412/tree/6d55472).
+repository, at commit [b4c1e08](https://github.com/cvaldess/PocketNode5412/tree/b4c1e08).
 
 > **Status:** first revision, **not yet manufactured or tested**. The schematic and the layout are
 > complete (ERC clean, no unrouted nets), but nothing has been measured on real hardware and there
