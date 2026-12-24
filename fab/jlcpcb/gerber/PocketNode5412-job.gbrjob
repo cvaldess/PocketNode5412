@@ -5,7 +5,7 @@
       "Application": "Pcbnew",
       "Version": "10.0.9"
     },
-    "CreationDate": "2026-12-23T22:34:39+01:00"
+    "CreationDate": "2026-12-24T16:45:08+01:00"
   },
   "GeneralSpecs": {
     "ProjectId": {
@@ -66,11 +66,6 @@
     {
       "Path": "PocketNode5412-F_Paste.gtp",
       "FileFunction": "SolderPaste,Top",
-      "FilePolarity": "Positive"
-    },
-    {
-      "Path": "PocketNode5412-B_Paste.gbp",
-      "FileFunction": "SolderPaste,Bot",
       "FilePolarity": "Positive"
     },
     {

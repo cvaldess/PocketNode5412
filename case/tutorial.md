@@ -2,7 +2,8 @@
 
 How to assemble the 3D-printed case around the [PocketNode5412](../README.md) board: three checks
 first, then 20 steps in order. The video shows every step, in English and in Spanish, and takes about
-ten minutes.
+ten minutes. Only [step 3b](#3b-the-24-ghz-antenna), the 2.4 GHz antenna, is missing from it: the
+video was recorded before the board had that band.
 
 | English | Español |
 |---------|---------|
@@ -14,6 +15,8 @@ The times next to each step open the video at that point.
 > The case has been printed and test-fitted with a 3D-printed mock-up of the board, not with a working
 > one. The battery charger stays off until firmware turns it on, and
 > [there is no firmware for this board yet](../README.md#firmware), so step 16 cannot be done for now.
+> The place for the 2.4 GHz antenna (step 3b) comes from the 3D model of the case and has not been
+> tried in a printed one.
 
 > [!WARNING]
 > This build uses a lithium battery. The board has **no reverse-polarity protection**, so a battery
@@ -52,6 +55,8 @@ The times next to each step open the video at that point.
 - Molex 1462362102 NFC antenna, 15 × 25 mm, with a 102 mm cable.
 - U.FL to SMA pigtail: 56 mm cable, 10 mm thread, with its toothed washer and 8 mm nut.
 - SMA LoRa antenna for your band (868 or 915 MHz), about 50 mm long and 8 mm in diameter.
+- Molex 2069940100 adhesive antenna, 15.4 × 6.4 mm, with a 100 mm U.FL cable. You only need it to use
+  LoRa at 2.4 GHz.
 - Thermometer with a thin probe (thermocouple), for the first charge.
 
 **Tools:** soldering iron with a tip for M2 inserts, M2 screwdriver, 8 mm wrench, multimeter and
@@ -107,12 +112,34 @@ ventilated room: hot PETG gives off fumes.
 Stick the foam ring on its round seat, with its hole over the microphone hole. Never push anything
 through that hole.
 
+### 3b. The 2.4 GHz antenna
+
+*Not in the video. Skip this step if you will only use 868 or 915 MHz.*
+
+![Inside of the front cover: the antenna lies on the floor of the SMA compartment, with its cable toward the SMA wall](../images/antenna-24ghz.png)
+
+The antenna goes on the floor of the SMA compartment, the part of the cover that the board doesn't
+reach.
+
+1. Clean the floor of the compartment with isopropyl alcohol and let it dry. The antenna needs a
+   smooth surface, so remove any burrs first.
+2. Place the antenna as in the picture, flat on the floor, with the end where the cable comes out
+   toward the wall of the SMA connector. Peel off the backing and press the antenna down.
+3. Let the cable come out straight for 5 mm before you bend it, and don't run it back over the
+   antenna.
+4. Leave the rest of the cable standing up, outside the area of the board.
+
 ### 4. Screw in the board
 
 ▶ [English 3:05](https://youtu.be/BbEmEg66zdU?t=185) · [Español 3:06](https://youtu.be/tNSQ1BRdLyc?t=186)
 
 Place the board with the screen facing the window and fasten it with the three **M2 × 6** screws. The
 M2 × 8 screws don't fit here. Tighten only until the board stops moving.
+
+If you fitted the 2.4 GHz antenna, bring its cable up through the SMA compartment before you put the
+board in, and check that the board doesn't pinch it. Then press its connector straight down onto
+`2.4G`, not onto `LORA`. About 70 mm of cable are left over: make one loose loop in the SMA
+compartment, at least 5 mm away from the antenna, and hold it with Kapton tape.
 
 Nylon screws are recommended in the two holes on the side opposite the buttons (H1 and H3), because
 they are close to the antennas' circuits. The video doesn't mention this.
@@ -193,9 +220,10 @@ is closed.
 
 ▶ [English 6:38](https://youtu.be/BbEmEg66zdU?t=398) · [Español 6:40](https://youtu.be/tNSQ1BRdLyc?t=400)
 
-Stand the covers at a right angle, joined at the USB side, and connect in this order:
+Stand the covers at a right angle, joined at the USB side, and connect in this order. If you fitted the
+2.4 GHz antenna, first check that its cable is still on `2.4G`.
 
-1. **LoRa antenna** (`LORA`): press the connector straight down until it clicks.
+1. **868/915 MHz LoRa antenna** (`LORA`): press the connector straight down until it clicks.
 2. **NFC antenna** (`NFC`).
 3. **Battery** (`Battery`): last, with the red wire on the USB-C side. Check the polarity again before
    you plug it in, and only do it if you know the charge current.
@@ -206,7 +234,8 @@ Stand the covers at a right angle, joined at the USB side, and connect in this o
 
 Hook the USB side first and lower the other end, guiding the spare battery wire into the gap at the
 end. The case must close without force. If it doesn't, open it and look for the cause: never pull it
-shut with the screws. Check all the sides for trapped wires.
+shut with the screws. Check all the sides for trapped wires, and that no foot of the spacer presses on
+the 2.4 GHz antenna cable.
 
 ### 16. The first charge, supervised
 
@@ -254,6 +283,7 @@ Check by hand, without a wrench, that the antenna is tight. The plug presses int
 
 ▶ [English 9:39](https://youtu.be/BbEmEg66zdU?t=579) · [Español 9:41](https://youtu.be/tNSQ1BRdLyc?t=581)
 
-- Never transmit without the LoRa antenna: it can damage the radio.
+- Never transmit without the antenna of the band in use (`LORA` for 868/915 MHz, `2.4G` for 2.4 GHz): it
+  can damage the radio.
 - Don't charge the node in the sun or below 0 °C, and don't leave it in a closed car.
 - Stop using it if the case bulges.
