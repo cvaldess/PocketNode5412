@@ -1,9 +1,16 @@
 # PocketNode5412
 
-Pocket [Meshtastic](https://meshtastic.org/) node designed at chip level, with no radio, GNSS or
-Bluetooth modules: Nordic **nRF54LM20B** MCU, Semtech **LR2021** LoRa transceiver for 868/915 MHz and
-**2.4 GHz**, **AT6558R** GNSS receiver with an on-board patch antenna, and Nordic **nPM1300** PMIC for a
-single-cell LiPo battery. Everything fits on a 34 × 70 mm, 4-layer board.
+Open-hardware pocket LoRa node, designed at chip level around Semtech's **LoRa Plus** family. The same
+board takes any of its three chips, **LR2012, LR2021 or LR2022**, for 868/915 MHz and, with the last
+two, also **2.4 GHz**.
+
+It uses no radio, GNSS or Bluetooth modules: Nordic **nRF54LM20B** MCU, **AT6558R** GNSS receiver with an
+on-board patch antenna, and Nordic **nPM1300** PMIC for a single-cell LiPo battery, all on a
+34 × 70 mm, 4-layer board.
+
+It is not tied to one firmware. LoRaWAN, [Meshtastic](https://meshtastic.org/),
+[MeshCore](https://github.com/meshcore-dev/MeshCore), [Reticulum](https://reticulum.network/) or your own
+code are some of the things it could run: [what each one needs](#firmware).
 
 | Component side (F) | Display side (B) |
 |--------------------|------------------|
@@ -11,8 +18,7 @@ single-cell LiPo battery. Everything fits on a 34 × 70 mm, 4-layer board.
 
 **What's inside, chip by chip** (5 min video): [English](https://youtu.be/Do5pKzQEhnw) ·
 [Español](https://youtu.be/B6R79LNdtas). It was recorded with the first version of the board, which had an
-LR2012 and no 2.4 GHz band; the rest is the same. That version is still in the history of this
-repository, at commit [b4c1e08](https://github.com/cvaldess/PocketNode5412/tree/b4c1e08).
+LR2012 and only the 868/915 MHz band.
 
 > **Status:** first revision, **not yet manufactured or tested**. The schematic and the layout are
 > complete (ERC clean, no unrouted nets), but nothing has been measured on real hardware and there
@@ -21,15 +27,35 @@ repository, at commit [b4c1e08](https://github.com/cvaldess/PocketNode5412/tree/
 It is the module-free successor of [LM20MeshNode](https://github.com/cvaldess/LM20MeshNodeV2), which
 uses the same power supply and user interface with ready-made radio modules.
 
+## One board, three radios
+
+The three chips have the same package and pinout, and Semtech uses the same reference circuit for them.
+The LR2012 just leaves out the 2.4 GHz part.
+
+| | LR2012 | LR2021 | LR2022 |
+|---|:---:|:---:|:---:|
+| 868/915 MHz, up to +22 dBm | ✔ | ✔ | ✔ |
+| 2.4 GHz, up to +12 dBm | – | ✔ | ✔ |
+| LoRa, FSK, LR-FHSS (transmit only) | ✔ | ✔ | ✔ |
+| Bluetooth LE radio layer | – | ✔ | ✔ |
+| FLRC, O-QPSK (IEEE 802.15.4), Z-Wave | – | ✔ | – |
+| **What to fit on this board** | All but the 2.4 GHz parts | Everything in the BOM | The BOM, with this chip as U301 |
+| [Semtech USP](https://github.com/Lora-net/usp) driver | ✔ | ✔ | ✔ |
+| [RadioLib](https://github.com/jgromes/RadioLib) | Main branch only | ✔ | Not yet |
+
+The files in this repository are made for the **LR2021**, which has the most features and the widest
+software support. To fit an LR2012, leave out the 13 parts of the 2.4 GHz network: C318 to C324, J302 and
+L308 to L312. They connect to pins 31 and 32, which must stay unconnected on that chip.
+
 ## Features
 
 - **MCU:** nRF54LM20B (QFN52) with Bluetooth LE and a chip antenna (Walsin RFANT3216120A5T), USB-C,
   10-pin 1.27 mm Cortex Debug (SWD) header (J201) and debug UART test pads. The B variant includes
   the Axon NPU, intended for keyword spotting and motion classification.
-- **LoRa:** LR2021 with two bands, each with its own U.FL antenna connector: 868/915 MHz, up to
-  +22 dBm (J301, marked `LORA`), and 2.4 GHz, up to +12 dBm (J302, marked `2.4G`). It uses one band at
-  a time. The RF section follows Semtech's e776v01a and e788v01a evaluation modules: no RF switch,
-  32 MHz crystal with NTC compensation instead of a TCXO.
+- **LoRa:** LR2021 (or LR2012, or LR2022) with two bands, each with its own U.FL antenna connector:
+  868/915 MHz (J301, marked `LORA`) and 2.4 GHz (J302, marked `2.4G`). It uses one band at a time. The
+  RF section follows Semtech's e776v01a and e788v01a evaluation modules: no RF switch, 32 MHz crystal
+  with NTC compensation instead of a TCXO.
 - **GNSS:** AT6558R (GPS + BeiDou) with a 25 × 25 mm patch antenna on the board, LNA (AT2659S), SAW
   filter and TCXO. Its supply is switched by firmware; the backup domain stays on 3.3 V to keep the
   RTC and ephemeris data.
@@ -50,7 +76,7 @@ uses the same power supply and user interface with ready-made radio modules.
 | Function | Pin | Notes |
 |----------|-----|-------|
 | LoRa SPI: SCK, MOSI, MISO, NSS | P1.18, P1.16, P1.15, P1.19 | |
-| LoRa BUSY, IRQ, NRESET | P1.24, P0.09, P2.03 | IRQ comes from **DIO8** of the LR2021 |
+| LoRa BUSY, IRQ, NRESET | P1.24, P0.09, P2.03 | IRQ comes from **DIO8** of the LoRa chip |
 | I²C: SDA, SCL | P0.03, P0.04 | 4.7 kΩ pull-ups |
 | GNSS UART: MCU TX, MCU RX | P1.29, P1.03 | 10 kΩ series resistors |
 | GNSS PPS, reset | P1.04, P2.04 | |
@@ -71,21 +97,52 @@ I²C devices: nPM1300 `0x6B`, SHT41 `0x44`, OLED `0x3C`, QMA6100P `0x12`.
 
 ## Firmware
 
-There is no Meshtastic variant for this board yet. The closest starting point is the variant for the
-first LM20MeshNode, under review in
-[meshtastic/firmware#12354](https://github.com/meshtastic/firmware/pull/12354). What a variant for
-this board has to take into account:
+There is no firmware for this board yet: every project below needs a port, starting with a board
+definition. This is what each one already has, as of 24 December 2026:
 
-- **LoRa:** Meshtastic already has a driver for the LR20xx family. Define `LR2021_IRQ_DIO_NUM 8` and
-  do not define `LR2021_DIO3_TCXO_VOLTAGE` (the board has a crystal, not a TCXO). The region setting
-  chooses the band: `LORA_24` is the 2.4 GHz one, and Meshtastic limits it to 10 dBm.
+| Project | What it does | LoRa Plus chips | nRF54L |
+|---|---|---|---|
+| [Semtech USP](https://github.com/Lora-net/usp) | LoRaWAN (LoRa Basics Modem) and direct access to the radio | LR2012, LR2021, LR2022 | [On Zephyr](https://github.com/Lora-net/usp_zephyr), validated by Semtech with an nRF54L15 |
+| [nRF Connect SDK](https://www.nordicsemi.com/Products/nRF54LM20B) and [Zephyr](https://docs.zephyrproject.org/latest/boards/nordic/nrf54lm20dk/doc/index.html) | Bluetooth LE, Thread, Zigbee and Matter, with the MCU's own radio | Through Semtech USP | nRF54LM20B supported |
+| [Meshtastic](https://github.com/meshtastic/firmware) | LoRa mesh messaging | LR2021 | nRF54L15; nRF54LM20A [under review](https://github.com/meshtastic/firmware/pull/12354) |
+| [MeshCore](https://github.com/meshcore-dev/MeshCore) | LoRa mesh messaging | LR2021 | nRF54LM20A [under review](https://github.com/meshcore-dev/MeshCore/pull/3530) |
+| [Reticulum](https://github.com/attermann/microReticulum) | Encrypted networking, with the microReticulum library | None yet; its LoRa interface uses RadioLib | Not yet |
+| [RadioLib](https://github.com/jgromes/RadioLib) | Library to write your own firmware | LR2021; LR2012 in the main branch | Depends on the Arduino core |
+
+Reticulum's [RNode firmware](https://github.com/markqvist/RNode_Firmware) does not support the LoRa Plus
+family.
+
+### Need a custom firmware?
+
+Who better to write it than the people who designed the board? We can port any of these projects to it, or
+develop a firmware for your application: write to **solutions@cvaldess.com**. We are also the authors of
+the LM20MeshNode variant for Meshtastic
+([meshtastic/firmware#12354](https://github.com/meshtastic/firmware/pull/12354)).
+
+### For any firmware
+
+- **LoRa chip:** the interrupt comes from DIO8. The clock is a crystal, not a TCXO, so don't turn on the
+  TCXO supply. There is no RF switch to control. The radio uses one band at a time.
+- **LoRa patch:** Semtech recommends loading its firmware patch (PRAM) after each reset. The LR2021 has
+  one, and the LR2012 and LR2022 share another.
 - **PMIC:** the nPM1300 starts with the **battery charger, the GNSS rail (BUCK1) and the microphone
   supply (LDSW1) off**. Firmware sets them up over I²C; BUCK1 must be set to 3.3 V.
-- **GNSS:** the AT6558R sends NMEA by default. Meshtastic's probe for this chip family expects the
-  names of the ATGM336H and ATGM332D modules, so the bare chip may have to be added.
-- While the GNSS is off, keep its RX and reset lines low or in high impedance.
+- **GNSS:** the AT6558R sends NMEA by default. While it is off, keep its RX and reset lines low or in
+  high impedance.
 - **nRF54LM20B erratum 104:** several P1 pins are shorted for about 10 µs at power-up. Do not hold
   the chip in reset while it powers up.
+
+### Meshtastic
+
+- **It only detects the LR2021 for now.** The version of RadioLib that it uses checks the version that the
+  chip reports: 1.24 on the LR2021, but 2.0 on the LR2012 and the LR2022. With either of those two, the
+  LoRa radio would not start.
+- The closest starting point is the variant for the first LM20MeshNode, under review in
+  [meshtastic/firmware#12354](https://github.com/meshtastic/firmware/pull/12354).
+- Define `LR2021_IRQ_DIO_NUM 8` and do not define `LR2021_DIO3_TCXO_VOLTAGE`.
+- The region setting chooses the band: `LORA_24` is the 2.4 GHz one, and Meshtastic limits it to 10 dBm.
+- Its GNSS probe expects the names of the ATGM336H and ATGM332D modules, so the bare AT6558R may have to
+  be added.
 
 ## Before you build one
 
@@ -142,9 +199,12 @@ manufactured or tested. The board was designed for this process:
 - KiCad's DRC reports four hole clearance errors, all inside the USB-C connector footprint (0.215 mm
   at the tightest point, 0.25 mm set in the board rules). They are known and accepted.
 
-There are 157 parts to fit. The schematic carries the manufacturer part number of each one, and its
-LCSC code except for two parts of the LoRa section: Y301 (NDK EXS00A-CS10665) and L307 (Murata
-LQP03HQ24NH02D). C213, C214, C217, C218, C301, C317, C431, C432, D301, D302 and L313 are not fitted.
+There are 157 parts to fit with an LR2021 or an LR2022, and 144 with an LR2012. The BOM has the LR2021
+(LCSC C49421489). On 24 December 2026, the LR2012IMLTRT (C55552703) was out of stock at JLCPCB, and the
+LR2022IMLTRT was not in its catalogue.
+
+The schematic carries the manufacturer part number of every part, and its LCSC code except for two in the
+LoRa section: Y301 (NDK EXS00A-CS10665) and L307 (Murata LQP03HQ24NH02D). C213, C214, C217, C218, C301, C317, C431, C432, D301, D302 and L313 are not fitted.
 
 ## Design files
 
@@ -176,8 +236,9 @@ Datasheets are not included: get them from each manufacturer.
 - **Reference designs:** Semtech e776v01a (LR2012) and e788v01a (LR2021), and Nordic's nRF54LM20B
   QFN52 reference layout
 
-Meshtastic® is a registered trademark of Meshtastic LLC. This is an independent project, not
-affiliated with or endorsed by Meshtastic.
+LoRa® and LoRa Plus™ are trademarks of Semtech Corporation, and Meshtastic® is a registered trademark of
+Meshtastic LLC. This is an independent project, not affiliated with or endorsed by Semtech, Nordic,
+Meshtastic or any other project or company named here.
 
 ## License
 

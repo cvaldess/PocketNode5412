@@ -56,7 +56,7 @@ The times next to each step open the video at that point.
 - U.FL to SMA pigtail: 56 mm cable, 10 mm thread, with its toothed washer and 8 mm nut.
 - SMA LoRa antenna for your band (868 or 915 MHz), about 50 mm long and 8 mm in diameter.
 - Molex 2069940100 adhesive antenna, 15.4 × 6.4 mm, with a 100 mm U.FL cable. You only need it to use
-  LoRa at 2.4 GHz.
+  LoRa at 2.4 GHz, with an LR2021 or an LR2022.
 - Thermometer with a thin probe (thermocouple), for the first charge.
 
 **Tools:** soldering iron with a tip for M2 inserts, M2 screwdriver, 8 mm wrench, multimeter and
@@ -114,7 +114,7 @@ through that hole.
 
 ### 3b. The 2.4 GHz antenna
 
-*Not in the video. Skip this step if you will only use 868 or 915 MHz.*
+*Not in the video. Skip this step if your board has an LR2012, or if you will only use 868 or 915 MHz.*
 
 ![Inside of the front cover: the antenna lies on the floor of the SMA compartment, with its cable toward the SMA wall](../images/antenna-24ghz.png)
 
