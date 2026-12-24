@@ -16,6 +16,11 @@ Everything fits on a 34 × 70 mm, 4-layer board.
 > complete (ERC clean, no unrouted nets), but nothing has been measured on real hardware and there
 > is no firmware for this board yet. Read [Before you build one](#before-you-build-one) first.
 
+> [!WARNING]
+> **Meshtastic does not detect the LR2012 yet.** The version of the RadioLib library that it uses today
+> (checked on 24 December 2026) only accepts the LR2021, so the LoRa radio of this board would not start.
+> [More about it](#firmware).
+
 It is the module-free successor of [LM20MeshNode](https://github.com/cvaldess/LM20MeshNodeV2), which
 uses the same power supply and user interface with ready-made radio modules.
 
@@ -73,8 +78,14 @@ first LM20MeshNode, under review in
 [meshtastic/firmware#12354](https://github.com/meshtastic/firmware/pull/12354). What a variant for
 this board has to take into account:
 
-- **LoRa:** Meshtastic already has a driver for the LR20xx family. Define `LR2021_IRQ_DIO_NUM 8` and
-  do not define `LR2021_DIO3_TCXO_VOLTAGE` (the board has a crystal, not a TCXO).
+- **LoRa:** Meshtastic has a driver for the LR2021, from the same family, but it does not detect the
+  LR2012 yet: RadioLib checks the version that the chip reports, which is 1.24 on the LR2021 and 2.0 on
+  the LR2012. RadioLib
+  [added the LR2012](https://github.com/jgromes/RadioLib/commit/de15fe369) in October 2026, but
+  Meshtastic still uses an earlier version. The variant needs a RadioLib with that change (release
+  8.0.0 does not have it) and its `LR2012` class.
+- **LoRa settings:** define `LR2021_IRQ_DIO_NUM 8` and do not define `LR2021_DIO3_TCXO_VOLTAGE` (the
+  board has a crystal, not a TCXO).
 - **PMIC:** the nPM1300 starts with the **battery charger, the GNSS rail (BUCK1) and the microphone
   supply (LDSW1) off**. Firmware sets them up over I²C; BUCK1 must be set to 3.3 V.
 - **GNSS:** the AT6558R sends NMEA by default. Meshtastic's probe for this chip family expects the
