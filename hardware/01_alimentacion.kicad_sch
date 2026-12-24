@@ -4345,7 +4345,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "Alimentación · nPM1300 (referencias 1xx), misma topología que LM20MeshNode V2\nBUCK2 = +3V3, raíl principal: VSET2 330k → 3,3 V al arrancar · 200 mA máx. para MCU + LR2012 + periféricos\nBUCK1 = V_GNSS, apagado al arrancar (VSET1 a GND): el firmware lo pone a 3,3 V (AT6558R) por I²C (0x6B) y lo enciende con GPIO0 = GNSS_EN\nCargador apagado al arrancar: lo configura el firmware por I²C (corriente de carga, NTC 10k B3380 = TH101 en placa)\nLED0 = error (D102 azul), LED1 = cargando (D103 verde): sumideros de corriente desde VSYS, sin resistencia\nLDSW1 = interruptor de carga +3V3 → V_MIC (micrófono PDM, 100 mA máx., 200 mΩ): apagado al arrancar, se enciende por I²C · LSIN2/LSOUT2 sin usar, a GND\nJ102: comprobar la polaridad del cable de la batería antes de conectarla"
+	(text "Alimentación · nPM1300 (referencias 1xx), misma topología que LM20MeshNode V2\nBUCK2 = +3V3, raíl principal: VSET2 330k → 3,3 V al arrancar · 200 mA máx. para MCU + LR2021 + periféricos\nBUCK1 = V_GNSS, apagado al arrancar (VSET1 a GND): el firmware lo pone a 3,3 V (AT6558R) por I²C (0x6B) y lo enciende con GPIO0 = GNSS_EN\nCargador apagado al arrancar: lo configura el firmware por I²C (corriente de carga, NTC 10k B3380 = TH101 en placa)\nLED0 = error (D102 azul), LED1 = cargando (D103 verde): sumideros de corriente desde VSYS, sin resistencia\nLDSW1 = interruptor de carga +3V3 → V_MIC (micrófono PDM, 100 mA máx., 200 mΩ): apagado al arrancar, se enciende por I²C · LSIN2/LSOUT2 sin usar, a GND\nJ102: comprobar la polaridad del cable de la batería antes de conectarla"
 		(exclude_from_sim no)
 		(at 20.32 22.86 0)
 		(effects
@@ -4354,7 +4354,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "970727a1-ec26-4fe1-b21a-2d130204489e")
+		(uuid "5eccaf59-0fbc-43a5-987a-e5530aa6e088")
 	)
 	(junction
 		(at 185.42 81.28)
@@ -7852,6 +7852,39 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C19702"
+			(at 215.9 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10A106KP8NNNC"
+			(at 215.9 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung"
+			(at 215.9 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "0f3db3ee-7fcb-4bdb-8836-a8510aeb383d")
 		)
@@ -7866,34 +7899,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC Part" "C19702"
-			(at 215.9 54.61 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL10A106KP8NNNC"
-			(at 215.9 54.61 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Samsung"
-			(at 215.9 54.61 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 236.22 58.42 0)
@@ -8421,6 +8427,39 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C19702"
+			(at 215.9 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10A106KP8NNNC"
+			(at 215.9 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung"
+			(at 215.9 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "3d1cc406-103c-4a24-9d19-f8777b10707f")
 		)
@@ -8435,34 +8474,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC Part" "C19702"
-			(at 215.9 77.47 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL10A106KP8NNNC"
-			(at 215.9 77.47 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Samsung"
-			(at 215.9 77.47 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 105.41 83.82 0)
@@ -9156,6 +9168,39 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C19702"
+			(at 215.9 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10A106KP8NNNC"
+			(at 215.9 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung"
+			(at 215.9 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e9a89ac6-ba58-492b-9b6d-b314948a0842")
 		)
@@ -9170,34 +9215,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC Part" "C19702"
-			(at 215.9 100.33 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL10A106KP8NNNC"
-			(at 215.9 100.33 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Samsung"
-			(at 215.9 100.33 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 95.25 121.92 0)
@@ -11780,6 +11798,39 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C19702"
+			(at 236.22 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10A106KP8NNNC"
+			(at 236.22 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung"
+			(at 236.22 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "c8cf087d-3134-40af-abf0-5a5b218b97e3")
 		)
@@ -11794,34 +11845,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC Part" "C19702"
-			(at 236.22 54.61 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL10A106KP8NNNC"
-			(at 236.22 54.61 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Samsung"
-			(at 236.22 54.61 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 68.58 157.48 0)
@@ -12652,6 +12676,39 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C19702"
+			(at 226.06 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10A106KP8NNNC"
+			(at 226.06 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung"
+			(at 226.06 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "713b0500-cdaa-4ece-915c-64dad7160c31")
 		)
@@ -12666,34 +12723,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC Part" "C19702"
-			(at 226.06 54.61 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL10A106KP8NNNC"
-			(at 226.06 54.61 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Samsung"
-			(at 226.06 54.61 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:+3V3")
 		(at 208.28 96.52 0)

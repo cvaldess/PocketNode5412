@@ -2222,6 +2222,677 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "pocketnode:LR2021"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 25.4 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "LR2021"
+				(at 0 -25.4 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.semtech.com/products/wireless-rf/lora-plus/lr2021"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "LR2021_0_1"
+				(rectangle
+					(start -15.24 -22.86)
+					(end 15.24 22.86)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin power_out line
+					(at -17.78 7.62 0)
+					(length 2.54)
+					(name "VR_PA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -17.78 10.16 0)
+					(length 2.54)
+					(name "VPAX2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -7.62 0)
+					(length 2.54)
+					(name "NTC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -2.54 0)
+					(length 2.54)
+					(name "XTA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -5.08 0)
+					(length 2.54)
+					(name "XTB"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at -17.78 -10.16 0)
+					(length 2.54)
+					(name "VTCXO/VNTC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 17.78 -10.16 180)
+					(length 2.54)
+					(name "DIO11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 17.78 -7.62 180)
+					(length 2.54)
+					(name "DIO10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 17.78 -5.08 180)
+					(length 2.54)
+					(name "DIO9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 17.78 -2.54 180)
+					(length 2.54)
+					(name "DIO8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 17.78 0 180)
+					(length 2.54)
+					(name "DIO7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at -17.78 17.78 0)
+					(length 2.54)
+					(name "VDCC1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at -17.78 12.7 0)
+					(length 2.54)
+					(name "VPAX1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 2.54 0)
+					(length 2.54)
+					(name "LXB"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -25.4 90)
+					(length 2.54)
+					(name "GND_DCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 5.08 0)
+					(length 2.54)
+					(name "LXA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -17.78 20.32 0)
+					(length 2.54)
+					(name "VBAT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 17.78 2.54 180)
+					(length 2.54)
+					(name "DIO6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "18"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 17.78 5.08 180)
+					(length 2.54)
+					(name "DIO5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "19"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 17.78 7.62 180)
+					(length 2.54)
+					(name "NRESET"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "20"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin tri_state line
+					(at 17.78 12.7 180)
+					(length 2.54)
+					(name "MISO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "21"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 17.78 15.24 180)
+					(length 2.54)
+					(name "MOSI"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "22"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 17.78 17.78 180)
+					(length 2.54)
+					(name "SCK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "23"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 17.78 20.32 180)
+					(length 2.54)
+					(name "NSS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "24"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 17.78 10.16 180)
+					(length 2.54)
+					(name "BUSY"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "25"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -17.78 15.24 0)
+					(length 2.54)
+					(name "VDCC2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "26"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 -20.32 180)
+					(length 2.54)
+					(name "RFO_LF2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "27"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 -17.78 180)
+					(length 2.54)
+					(name "RFO_LF1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "28"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 -15.24 180)
+					(length 2.54)
+					(name "RFI_LF"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "29"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -2.54 -25.4 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "30"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 25.4 270)
+					(length 2.54)
+					(name "RFI_HF"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "31"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 25.4 270)
+					(length 2.54)
+					(name "RFO_HF"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "32"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 2.54 -25.4 90)
+					(length 2.54)
+					(name "GND(EP)"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "33"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:+3V3"
 			(power global)
 			(pin_numbers
@@ -2592,7 +3263,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "LoRa LR2012 · diseño sin conmutador RF (direct-tie), copia del módulo de evaluación Semtech e776v01a (868/915 MHz)\nReloj: cristal 32 MHz + NTC (R301/TH301), sin TCXO → la variante NO define LR2021_DIO3_TCXO_VOLTAGE · IRQ por DIO8 → LR2021_IRQ_DIO_NUM 8\nC301 y D301 sin montar (DNP), como C27 y D3 en Semtech · RF en 0201 salvo L302 (bobinada 0402) · disposición: Semtech AN1200.66"
+	(text "LoRa LR2021 · diseño sin conmutador RF (direct-tie), copia del módulo de evaluación Semtech e788v01a: 868/915 MHz por J301 y 2,4 GHz por J302\nReloj: cristal 32 MHz + NTC (R301/TH301), sin TCXO → la variante NO define LR2021_DIO3_TCXO_VOLTAGE · IRQ por DIO8 → LR2021_IRQ_DIO_NUM 8\nC301, C317, L313, D301 y D302 sin montar (DNP), como C27, C11, L15, D3 y D4 en Semtech · RF en 0201 salvo L302 (bobinada 0402) · disposición: Semtech AN1200.66"
 		(exclude_from_sim no)
 		(at 101.6 35.56 0)
 		(effects
@@ -2601,13 +3272,31 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "708dde4c-840b-494a-aa5c-e71a9b7e3708")
+		(uuid "c9d13f46-98c1-4b28-86c5-7ca45f22dd43")
 	)
 	(junction
 		(at 172.72 129.54)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "156d0503-c1c5-426a-89b1-d436610bc126")
+	)
+	(junction
+		(at 170.18 58.42)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2325c0fd-58bf-48c4-9d5b-1705dae53d98")
+	)
+	(junction
+		(at 236.22 66.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2979aba1-a16f-4954-b653-262569a45e71")
+	)
+	(junction
+		(at 213.36 66.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "33cf3cdf-1ae9-409b-9006-247fa6eb42be")
 	)
 	(junction
 		(at 241.3 152.4)
@@ -2634,6 +3323,12 @@
 		(uuid "80c4ca94-8e20-47c6-af7e-5e3a66e83cc1")
 	)
 	(junction
+		(at 198.12 66.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "83a79937-6041-492d-ac48-46a8b49c34d8")
+	)
+	(junction
 		(at 149.86 134.62)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2644,6 +3339,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "85b8f209-566d-4a33-bccd-b7e9e3f98bc7")
+	)
+	(junction
+		(at 228.6 66.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "872c8dd7-0ccd-47a4-80de-ee2be223e72e")
 	)
 	(junction
 		(at 57.15 96.52)
@@ -2658,6 +3359,18 @@
 		(uuid "89bc4ed8-1ab6-4461-bacf-9e973cdbc93e")
 	)
 	(junction
+		(at 243.84 66.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8a62e2ef-97b1-4ee1-907c-884b90494f18")
+	)
+	(junction
+		(at 187.96 48.26)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8adfb51c-6883-4806-92bc-28e48e21e473")
+	)
+	(junction
 		(at 248.92 152.4)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2670,10 +3383,22 @@
 		(uuid "9b0d5919-91f1-460a-a527-51cfce4c2220")
 	)
 	(junction
+		(at 170.18 66.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9b55501c-2a6f-4703-87ef-3ae7f238a810")
+	)
+	(junction
 		(at 177.8 152.4)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a207169c-5d8a-4406-89bc-cf00a46c062d")
+	)
+	(junction
+		(at 209.55 66.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a7afad66-da0a-4a1e-83f7-14aa303baa9f")
 	)
 	(junction
 		(at 207.01 152.4)
@@ -2692,6 +3417,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c42366d0-078d-439f-905f-2746c6ec9826")
+	)
+	(junction
+		(at 194.31 66.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c5ea7dc3-3d78-43d5-91a4-2a00b4075285")
 	)
 	(junction
 		(at 41.91 76.2)
@@ -2722,6 +3453,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "efe8c77f-76cb-4737-a415-6cbbcf9f0af9")
+	)
+	(junction
+		(at 205.74 66.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f6a0653f-c497-4b8a-b2de-73ea98ffa84b")
 	)
 	(junction
 		(at 256.54 124.46)
@@ -2772,6 +3509,16 @@
 			(type default)
 		)
 		(uuid "081233fb-bb11-47b3-9b00-85e0f58dd6dc")
+	)
+	(wire
+		(pts
+			(xy 213.36 66.04) (xy 217.17 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b9da769-7f91-44c5-b7ef-4467734f2a4d")
 	)
 	(wire
 		(pts
@@ -2835,6 +3582,16 @@
 	)
 	(wire
 		(pts
+			(xy 177.8 48.26) (xy 187.96 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a62fc16-993f-4632-a2fc-15c821f29e8c")
+	)
+	(wire
+		(pts
 			(xy 201.93 124.46) (xy 256.54 124.46)
 		)
 		(stroke
@@ -2842,6 +3599,16 @@
 			(type default)
 		)
 		(uuid "1d8f84b1-d55f-419e-8810-e84ba9a66139")
+	)
+	(wire
+		(pts
+			(xy 187.96 48.26) (xy 194.31 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "20d07317-c8a7-439e-9938-e68f2b697720")
 	)
 	(wire
 		(pts
@@ -2885,6 +3652,16 @@
 	)
 	(wire
 		(pts
+			(xy 198.12 59.69) (xy 198.12 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "27357fc0-691f-4074-9549-98bc2ffb620d")
+	)
+	(wire
+		(pts
 			(xy 41.91 76.2) (xy 45.72 76.2)
 		)
 		(stroke
@@ -2912,6 +3689,16 @@
 			(type default)
 		)
 		(uuid "308bdc18-a4cc-4e8a-aa8e-e3bb56e808c8")
+	)
+	(wire
+		(pts
+			(xy 180.34 66.04) (xy 182.88 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "32501047-1801-4339-94cf-c533cd13584f")
 	)
 	(wire
 		(pts
@@ -2965,6 +3752,26 @@
 	)
 	(wire
 		(pts
+			(xy 201.93 48.26) (xy 213.36 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "45365768-ee2f-4013-8504-f126692f6fc5")
+	)
+	(wire
+		(pts
+			(xy 209.55 66.04) (xy 213.36 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "46c83d7c-e1f0-438e-9f1e-773018994c45")
+	)
+	(wire
+		(pts
 			(xy 167.64 101.6) (xy 170.18 101.6)
 		)
 		(stroke
@@ -2975,6 +3782,16 @@
 	)
 	(wire
 		(pts
+			(xy 228.6 66.04) (xy 236.22 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "499b24a7-22ed-4e4b-a2cf-d0b835d4e380")
+	)
+	(wire
+		(pts
 			(xy 53.34 96.52) (xy 57.15 96.52)
 		)
 		(stroke
@@ -2982,6 +3799,16 @@
 			(type default)
 		)
 		(uuid "4ab84a4d-61a0-4738-a037-be60d205c95f")
+	)
+	(wire
+		(pts
+			(xy 160.02 58.42) (xy 160.02 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4b462974-0948-4814-b313-65cf9168f73a")
 	)
 	(wire
 		(pts
@@ -3012,6 +3839,16 @@
 			(type default)
 		)
 		(uuid "51a60305-cfd5-4eac-a451-fc2a4fde0eda")
+	)
+	(wire
+		(pts
+			(xy 213.36 48.26) (xy 213.36 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "55d53ec6-8465-4b3d-a2c2-f2c26fa226d0")
 	)
 	(wire
 		(pts
@@ -3055,6 +3892,16 @@
 	)
 	(wire
 		(pts
+			(xy 224.79 66.04) (xy 228.6 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "63b97f14-6ee5-4c19-9a5f-63c29b271238")
+	)
+	(wire
+		(pts
 			(xy 229.87 152.4) (xy 233.68 152.4)
 		)
 		(stroke
@@ -3075,6 +3922,16 @@
 	)
 	(wire
 		(pts
+			(xy 243.84 66.04) (xy 256.54 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "67d6526a-d8a0-41b0-833f-1a5a9e54c290")
+	)
+	(wire
+		(pts
 			(xy 190.5 124.46) (xy 194.31 124.46)
 		)
 		(stroke
@@ -3092,6 +3949,16 @@
 			(type default)
 		)
 		(uuid "6ef833c6-e287-411c-86c5-be597493a894")
+	)
+	(wire
+		(pts
+			(xy 194.31 66.04) (xy 198.12 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "70bedf4d-b496-4d88-b03e-e5cd3e406aac")
 	)
 	(wire
 		(pts
@@ -3145,6 +4012,16 @@
 	)
 	(wire
 		(pts
+			(xy 152.4 83.82) (xy 152.4 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f72826b-6426-48c1-b858-76284a1a10b9")
+	)
+	(wire
+		(pts
 			(xy 34.29 96.52) (xy 41.91 96.52)
 		)
 		(stroke
@@ -3162,6 +4039,16 @@
 			(type default)
 		)
 		(uuid "82c5fd18-c1ba-4cc8-9ecf-9952af0657dd")
+	)
+	(wire
+		(pts
+			(xy 205.74 66.04) (xy 209.55 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8417c5e4-ba4b-4894-86ec-dbec766a0cf0")
 	)
 	(wire
 		(pts
@@ -3205,6 +4092,16 @@
 	)
 	(wire
 		(pts
+			(xy 147.32 48.26) (xy 170.18 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99565df5-c1bf-41a5-8fa7-57674e8684e1")
+	)
+	(wire
+		(pts
 			(xy 189.23 152.4) (xy 191.77 152.4)
 		)
 		(stroke
@@ -3242,6 +4139,16 @@
 			(type default)
 		)
 		(uuid "a44f3e9a-a725-476f-9a21-f1d6bbae4a3a")
+	)
+	(wire
+		(pts
+			(xy 205.74 59.69) (xy 205.74 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a9bc9f30-7d6f-42c7-bc9c-f5fcd2fb0f3c")
 	)
 	(wire
 		(pts
@@ -3335,6 +4242,16 @@
 	)
 	(wire
 		(pts
+			(xy 147.32 83.82) (xy 147.32 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bb456dc1-4ab4-47fa-a716-4756bba197f2")
+	)
+	(wire
+		(pts
 			(xy 199.39 83.82) (xy 196.85 83.82)
 		)
 		(stroke
@@ -3355,6 +4272,16 @@
 	)
 	(wire
 		(pts
+			(xy 152.4 66.04) (xy 170.18 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c112719d-e9d9-4142-a8af-cbad1b924112")
+	)
+	(wire
+		(pts
 			(xy 199.39 109.22) (xy 196.85 109.22)
 		)
 		(stroke
@@ -3372,6 +4299,16 @@
 			(type default)
 		)
 		(uuid "c7ba2a40-d8f7-4e9d-9a38-bdbee88d2d8f")
+	)
+	(wire
+		(pts
+			(xy 170.18 66.04) (xy 172.72 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c7cddd57-8a19-46a2-8060-8451fe7c12b7")
 	)
 	(wire
 		(pts
@@ -3445,6 +4382,16 @@
 	)
 	(wire
 		(pts
+			(xy 170.18 58.42) (xy 172.72 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d8710b69-0fc0-4868-af84-8fd81fd3d07b")
+	)
+	(wire
+		(pts
 			(xy 172.72 152.4) (xy 177.8 152.4)
 		)
 		(stroke
@@ -3485,6 +4432,16 @@
 	)
 	(wire
 		(pts
+			(xy 236.22 66.04) (xy 243.84 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e00f31fb-748e-4bc4-b7d3-77b2be296541")
+	)
+	(wire
+		(pts
 			(xy 176.53 160.02) (xy 177.8 160.02)
 		)
 		(stroke
@@ -3502,6 +4459,16 @@
 			(type default)
 		)
 		(uuid "e483a2de-d625-4110-8b64-b7997e2ea2e8")
+	)
+	(wire
+		(pts
+			(xy 190.5 66.04) (xy 194.31 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e7d4cb04-dc68-489a-abf5-eb46f344cbc8")
 	)
 	(wire
 		(pts
@@ -3572,6 +4539,16 @@
 			(type default)
 		)
 		(uuid "f5555c64-d8c3-4a3c-88e7-a3611199647c")
+	)
+	(wire
+		(pts
+			(xy 167.64 58.42) (xy 170.18 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f8c1efd2-7d1b-4418-a090-8813b4278c63")
 	)
 	(wire
 		(pts
@@ -3883,6 +4860,16 @@
 		)
 		(uuid "b419534f-cc8a-494d-903f-7c9ca80a57f5")
 	)
+	(label "LR_VR_PA"
+		(at 172.72 58.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b85f068a-1dc7-47b3-a0e1-b9d7176c6740")
+	)
 	(label "LR_SCK"
 		(at 170.18 91.44 0)
 		(effects
@@ -4156,6 +5143,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C106227"
+			(at 203.2 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "68acb7fc-8aad-4d51-aacc-c57bb6a4af93")
 		)
@@ -4170,16 +5168,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC Part" "C106227"
-			(at 203.2 99.06 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 149.86 137.16 0)
@@ -4343,6 +5332,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C85888"
+			(at 172.72 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "84181eb2-2013-4e62-9a94-0d3b06455a32")
 		)
@@ -4357,16 +5357,84 @@
 				)
 			)
 		)
-	
-		(property "LCSC Part" "C85888"
-			(at 172.72 160.02 0)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 261.62 71.12 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "18eafe16-72f3-45c7-8fad-4bb3bcc04c47")
+		(property "Reference" "#PWR0163"
+			(at 261.62 77.47 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(property "Value" "GND"
+			(at 261.62 74.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 261.62 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 261.62 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 261.62 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "636c4ce8-092c-413e-b56a-ff997111db70")
+		)
+		(instances
+			(project "PocketNode5412"
+				(path "/5252cf77-91ce-4eec-94c6-b518ea7d1612/f8013de5-98da-4bdf-ac64-db73fe462945"
+					(reference "#PWR0163")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:L")
 		(at 88.9 76.2 90)
@@ -4420,7 +5488,7 @@
 				)
 			)
 		)
-		(property "Description" "Bobina 2,2 µH ±20 % 0603, convertidor SIMO del LR2012 (LXA–LXB)"
+		(property "Description" "Bobina 2,2 µH ±20 % 0603, convertidor SIMO del LR2021 (LXA–LXB)"
 			(at 88.9 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -4453,6 +5521,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C337911"
+			(at 88.9 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a3c13f37-bdc1-4d95-8872-2c87d0a6c21c")
 		)
@@ -4467,16 +5546,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC Part" "C337911"
-			(at 88.9 76.2 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 40.64 129.54 0)
@@ -4642,6 +5712,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C2167130"
+			(at 41.91 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "13d3796b-6cc1-44df-b75a-1f40927ed601")
 		)
@@ -4656,16 +5737,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC Part" "C2167130"
-			(at 41.91 80.01 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 50.8 143.51 0)
@@ -4831,6 +5903,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C161374"
+			(at 198.12 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "96dfd6c4-281f-4d04-9240-b9b93d6feac2")
 		)
@@ -4845,16 +5928,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC Part" "C161374"
-			(at 198.12 124.46 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 168.91 162.56 0)
@@ -5004,6 +6078,83 @@
 			(project "PocketNode5412"
 				(path "/5252cf77-91ce-4eec-94c6-b518ea7d1612/f8013de5-98da-4bdf-ac64-db73fe462945"
 					(reference "#PWR019")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 160.02 60.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3df539cb-6be5-423c-9289-019c0dc42ba4")
+		(property "Reference" "#PWR0120"
+			(at 160.02 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 160.02 64.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 160.02 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 160.02 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 160.02 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6b43179d-eb76-4466-b5f6-30e34c37f777")
+		)
+		(instances
+			(project "PocketNode5412"
+				(path "/5252cf77-91ce-4eec-94c6-b518ea7d1612/f8013de5-98da-4bdf-ac64-db73fe462945"
+					(reference "#PWR0120")
 					(unit 1)
 				)
 			)
@@ -5196,6 +6347,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C91635"
+			(at 50.8 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7c49dda4-7a3f-4b0e-a2ed-bfe3bf2dd80c")
 		)
@@ -5210,16 +6372,233 @@
 				)
 			)
 		)
-	
-		(property "LCSC Part" "C91635"
-			(at 50.8 139.7 0)
-			(hide yes)
+	)
+	(symbol
+		(lib_id "Device:L")
+		(at 170.18 62.23 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "414a38cc-550a-4f67-87ce-535412eb835a")
+		(property "Reference" "L309"
+			(at 168.91 62.23 90)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(property "Value" "18n"
+			(at 172.085 62.23 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Inductor_SMD:L_0201_0603Metric"
+			(at 170.18 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 170.18 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Bobina 18 nH ±5 % 0201 (alimentación del PA de 2,4 GHz desde VR_PA)"
+			(at 170.18 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C162601"
+			(at 170.18 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "LQP03TN18NJ02D"
+			(at 170.18 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 170.18 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3b8d0346-7bcd-4954-b18a-db10527854c0")
+		)
+		(pin "2"
+			(uuid "f27374e9-c2c5-4b82-8857-be5f5fb3cc8d")
+		)
+		(instances
+			(project "PocketNode5412"
+				(path "/5252cf77-91ce-4eec-94c6-b518ea7d1612/f8013de5-98da-4bdf-ac64-db73fe462945"
+					(reference "L309")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 228.6 69.85 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "443739cd-44fd-4568-add2-1a1a740d8875")
+		(property "Reference" "C324"
+			(at 229.235 67.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2p0"
+			(at 229.235 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+			(at 228.6 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 228.6 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Condensador RF 2,0 pF C0G 50 V 0201"
+			(at 228.6 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C161419"
+			(at 228.6 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM0335C1H2R0BA01D"
+			(at 228.6 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 228.6 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9bf24b5e-fa51-4efe-9516-b9ad9ddebdef")
+		)
+		(pin "2"
+			(uuid "1ffc5275-05f1-44a6-9d93-1cbc3156c5f4")
+		)
+		(instances
+			(project "PocketNode5412"
+				(path "/5252cf77-91ce-4eec-94c6-b518ea7d1612/f8013de5-98da-4bdf-ac64-db73fe462945"
+					(reference "C324")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 41.91 83.82 0)
@@ -5375,6 +6754,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 187.96 55.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "52578e2b-18af-4bb2-9b79-fbb71711f8f0")
+		(property "Reference" "#PWR0115"
+			(at 187.96 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 187.96 59.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 187.96 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 187.96 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 187.96 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "45c96a0f-660c-49ac-a02d-48fa787a98a4")
+		)
+		(instances
+			(project "PocketNode5412"
+				(path "/5252cf77-91ce-4eec-94c6-b518ea7d1612/f8013de5-98da-4bdf-ac64-db73fe462945"
+					(reference "#PWR0115")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 57.15 80.01 0)
 		(unit 1)
@@ -5462,6 +6918,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C2167130"
+			(at 57.15 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "fcfd1af2-5be9-4134-a417-7730baf78a4d")
 		)
@@ -5476,16 +6943,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC Part" "C2167130"
-			(at 57.15 80.01 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 41.91 104.14 0)
@@ -5649,6 +7107,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C274342"
+			(at 203.2 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f85e6134-c426-41fe-8b1e-fe16081a8500")
 		)
@@ -5663,16 +7132,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC Part" "C274342"
-			(at 203.2 88.9 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 241.3 160.02 0)
@@ -5838,6 +7298,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C85923"
+			(at 54.61 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "7f0c0da0-a3ab-44b0-96ac-9deab5644188")
 		)
@@ -5852,16 +7323,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC Part" "C85923"
-			(at 54.61 54.61 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:FerriteBead")
 		(at 45.72 50.8 90)
@@ -5915,7 +7377,7 @@
 				)
 			)
 		)
-		(property "Description" "Ferrita 50 Ω @100 MHz, 400 mA, 0201 (filtro VBAT LR2012)"
+		(property "Description" "Ferrita 50 Ω @100 MHz, 400 mA, 0201 (filtro VBAT LR2021)"
 			(at 45.72 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -5948,6 +7410,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C88957"
+			(at 45.72 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "bf2327a6-69bc-41f9-964b-834c0187c941")
 		)
@@ -5962,16 +7435,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC Part" "C88957"
-			(at 45.72 50.8 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:L")
 		(at 180.34 124.46 90)
@@ -6280,7 +7744,7 @@
 				)
 			)
 		)
-		(property "Description" "Conector U.FL (IPEX1) antena LoRa"
+		(property "Description" "Conector U.FL (IPEX1) antena LoRa 868/915 MHz"
 			(at 261.62 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -6579,6 +8043,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C86128"
+			(at 177.8 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "3d865168-94e2-43e0-bf23-131897eb489d")
 		)
@@ -6593,16 +8068,121 @@
 				)
 			)
 		)
-	
-		(property "LCSC Part" "C86128"
-			(at 177.8 156.21 0)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 201.93 59.69 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6e538f17-f79d-47ac-8544-634f4aaa0d97")
+		(property "Reference" "C321"
+			(at 199.39 59.055 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1p1"
+			(at 204.47 59.055 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+			(at 201.93 59.69 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(property "Datasheet" ""
+			(at 201.93 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Condensador RF 1,1 pF C0G 50 V 0201"
+			(at 201.93 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C384969"
+			(at 201.93 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM0335C1H1R1BA01D"
+			(at 201.93 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 201.93 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "19a5908c-017b-4723-b849-9d2815dff976")
+		)
+		(pin "2"
+			(uuid "4abcc4aa-c506-44ca-a133-82d69110aa7a")
+		)
+		(instances
+			(project "PocketNode5412"
+				(path "/5252cf77-91ce-4eec-94c6-b518ea7d1612/f8013de5-98da-4bdf-ac64-db73fe462945"
+					(reference "C321")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 203.2 83.82 90)
@@ -6689,6 +8269,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C274342"
+			(at 203.2 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7051f8fc-3931-43b7-b00f-c52d5ce575f9")
 		)
@@ -6703,16 +8294,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC Part" "C274342"
-			(at 203.2 83.82 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 50.8 128.27 0)
@@ -6799,6 +8381,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C274344"
+			(at 50.8 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "58a1013b-da45-42b0-8f8c-e6d89e6a45ce")
 		)
@@ -6813,16 +8406,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC Part" "C274344"
-			(at 50.8 128.27 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 62.23 58.42 0)
@@ -6988,6 +8572,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C161295"
+			(at 190.5 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "5802a7f1-b3f9-4a9b-8e59-971db8f21c29")
 		)
@@ -7002,16 +8597,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC Part" "C161295"
-			(at 190.5 128.27 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
 		(at 57.15 96.52 0)
@@ -7254,6 +8840,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C464981"
+			(at 62.23 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "b529842a-b7e9-488c-bb21-caa85cb112e2")
 		)
@@ -7268,16 +8865,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC Part" "C464981"
-			(at 62.23 54.61 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 88.9 137.16 0)
@@ -7510,6 +9098,118 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:L")
+		(at 173.99 48.26 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "82e449ac-d108-4abc-8463-409e43bd1666")
+		(property "Reference" "L308"
+			(at 173.99 49.53 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "2n4"
+			(at 173.99 46.355 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Inductor_SMD:L_0201_0603Metric"
+			(at 173.99 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 173.99 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Bobina RF 2,4 nH ±0,1 nH 0201 (rama RX 2,4 GHz)"
+			(at 173.99 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C2043647"
+			(at 173.99 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "LQP03HQ2N4B02D"
+			(at 173.99 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 173.99 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "08395d67-a658-4114-bf9a-ee95ab47365e")
+		)
+		(pin "1"
+			(uuid "e68109ed-73a6-4906-a9a6-6715df4e657a")
+		)
+		(instances
+			(project "PocketNode5412"
+				(path "/5252cf77-91ce-4eec-94c6-b518ea7d1612/f8013de5-98da-4bdf-ac64-db73fe462945"
+					(reference "L308")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 248.92 160.02 0)
 		(unit 1)
@@ -7672,6 +9372,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C1329450"
+			(at 241.3 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "16e6a48c-2695-4322-812a-b5488ec45965")
 		)
@@ -7686,16 +9397,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC Part" "C1329450"
-			(at 241.3 156.21 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:L")
 		(at 185.42 152.4 90)
@@ -7782,6 +9484,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C237443"
+			(at 185.42 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "367aeef6-96cc-4ea5-b228-6637f607eff8")
 		)
@@ -7796,16 +9509,310 @@
 				)
 			)
 		)
-	
-		(property "LCSC Part" "C237443"
-			(at 185.42 152.4 0)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 236.22 73.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8bf9bcff-66bb-42e8-a89a-c01e300a602b")
+		(property "Reference" "#PWR0161"
+			(at 236.22 80.01 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(property "Value" "GND"
+			(at 236.22 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 236.22 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 236.22 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 236.22 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8652326d-8b60-4dd0-8600-8b886d13976f")
+		)
+		(instances
+			(project "PocketNode5412"
+				(path "/5252cf77-91ce-4eec-94c6-b518ea7d1612/f8013de5-98da-4bdf-ac64-db73fe462945"
+					(reference "#PWR0161")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 163.83 58.42 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8d6f5fb3-c51a-4d4a-8346-36310d9db6c0")
+		(property "Reference" "C322"
+			(at 161.29 57.785 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "47p"
+			(at 166.37 57.785 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+			(at 163.83 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 163.83 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Condensador 47 pF C0G 25 V 0201 (desacoplo de VR_PA junto a L309)"
+			(at 163.83 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C85888"
+			(at 163.83 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM0335C1E470JA01D"
+			(at 163.83 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 163.83 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9b2c4d18-ea0f-4ef4-9721-82fce82d998f")
+		)
+		(pin "2"
+			(uuid "d71c563b-225f-450b-b70a-49976c93dec5")
+		)
+		(instances
+			(project "PocketNode5412"
+				(path "/5252cf77-91ce-4eec-94c6-b518ea7d1612/f8013de5-98da-4bdf-ac64-db73fe462945"
+					(reference "C322")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:L")
+		(at 220.98 66.04 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "906cd47a-5e89-44bb-a590-f5179e471e8e")
+		(property "Reference" "L312"
+			(at 220.98 67.31 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1n1"
+			(at 220.98 64.135 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Inductor_SMD:L_0201_0603Metric"
+			(at 220.98 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 220.98 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Bobina RF 1,1 nH ±0,1 nH 0201 (filtro 2,4 GHz)"
+			(at 220.98 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C2043643"
+			(at 220.98 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "LQP03HQ1N1B02D"
+			(at 220.98 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 220.98 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fea5d336-ffc2-42fb-8d30-7dfe5e842a77")
+		)
+		(pin "2"
+			(uuid "cc8c6154-2e86-46f4-8dc3-9281f32122a6")
+		)
+		(instances
+			(project "PocketNode5412"
+				(path "/5252cf77-91ce-4eec-94c6-b518ea7d1612/f8013de5-98da-4bdf-ac64-db73fe462945"
+					(reference "L312")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 218.44 156.21 0)
@@ -7894,6 +9901,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C156225"
+			(at 218.44 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9e3cd902-0659-44fd-a558-c7b2ce9e1b7b")
 		)
@@ -7908,18 +9926,9 @@
 				)
 			)
 		)
-	
-		(property "LCSC Part" "C156225"
-			(at 218.44 156.21 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
-		(lib_id "pocketnode:LR2012")
+		(lib_id "pocketnode:LR2021")
 		(at 149.86 109.22 0)
 		(unit 1)
 		(body_style 1)
@@ -7940,7 +9949,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "LR2012"
+		(property "Value" "LR2021"
 			(at 156.21 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7962,7 +9971,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semtech.com/products/wireless-rf/lora-plus/lr2012"
+		(property "Datasheet" "https://www.semtech.com/products/wireless-rf/lora-plus/lr2021"
 			(at 149.86 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -7973,7 +9982,7 @@
 				)
 			)
 		)
-		(property "Description" "Transceptor LoRa LR2012 sub-GHz, +22 dBm, QFN32 5x5"
+		(property "Description" "Transceptor LoRa LR2021 sub-GHz (+22 dBm) y 2,4 GHz (+12 dBm), QFN32 5x5"
 			(at 149.86 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -7984,7 +9993,7 @@
 				)
 			)
 		)
-		(property "MPN" "LR2012IMLTRT"
+		(property "MPN" "LR2021IMLTRT"
 			(at 149.86 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -7996,6 +10005,17 @@
 			)
 		)
 		(property "Manufacturer" "Semtech"
+			(at 149.86 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C49421489"
 			(at 149.86 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -8109,6 +10129,109 @@
 			(project "PocketNode5412"
 				(path "/5252cf77-91ce-4eec-94c6-b518ea7d1612/f8013de5-98da-4bdf-ac64-db73fe462945"
 					(reference "U301")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 187.96 52.07 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "92e25aca-695c-4ab3-b935-49e3d253d7a3")
+		(property "Reference" "C317"
+			(at 188.595 49.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "NC"
+			(at 188.595 54.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+			(at 187.96 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 187.96 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Derivación opcional en RX 2,4 GHz, sin montar (como C11 del módulo Semtech)"
+			(at 187.96 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 187.96 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 187.96 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "a6fa0182-c288-4f72-847c-021f0c57757d")
+		)
+		(pin "1"
+			(uuid "cd3cfc6d-0dc4-4cae-ab29-53f31470945c")
+		)
+		(instances
+			(project "PocketNode5412"
+				(path "/5252cf77-91ce-4eec-94c6-b518ea7d1612/f8013de5-98da-4bdf-ac64-db73fe462945"
+					(reference "C317")
 					(unit 1)
 				)
 			)
@@ -8305,6 +10428,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C907753"
+			(at 41.91 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "f3dbf2ee-4206-4b48-bfbd-89b4eb737f89")
 		)
@@ -8319,16 +10453,198 @@
 				)
 			)
 		)
-	
-		(property "LCSC Part" "C907753"
-			(at 41.91 100.33 0)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 186.69 66.04 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a42cb2f7-9f05-405e-afbf-8a5981e850bc")
+		(property "Reference" "C319"
+			(at 184.15 65.405 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "6p8"
+			(at 189.23 65.405 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+			(at 186.69 66.04 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(property "Datasheet" ""
+			(at 186.69 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Condensador RF 6,8 pF C0G 50 V 0201"
+			(at 186.69 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C85916"
+			(at 186.69 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM0335C1H6R8CA01D"
+			(at 186.69 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 186.69 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "85e65e4f-b926-43f3-8f79-055d0dff52df")
+		)
+		(pin "2"
+			(uuid "3f1a4f45-c87d-4e77-8a0c-ce5e8b026283")
+		)
+		(instances
+			(project "PocketNode5412"
+				(path "/5252cf77-91ce-4eec-94c6-b518ea7d1612/f8013de5-98da-4bdf-ac64-db73fe462945"
+					(reference "C319")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 209.55 73.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "accfa313-90af-4c8e-a6f3-e12eb950a943")
+		(property "Reference" "#PWR0159"
+			(at 209.55 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 209.55 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 209.55 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 209.55 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 209.55 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "57be65d1-a9fb-401b-92b0-1abc5a8298d2")
+		)
+		(instances
+			(project "PocketNode5412"
+				(path "/5252cf77-91ce-4eec-94c6-b518ea7d1612/f8013de5-98da-4bdf-ac64-db73fe462945"
+					(reference "#PWR0159")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 203.2 104.14 90)
@@ -8415,6 +10731,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C295802"
+			(at 203.2 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "66d7ed7a-7b34-44a3-8c47-ecc65426985f")
 		)
@@ -8429,16 +10756,108 @@
 				)
 			)
 		)
-	
-		(property "LCSC Part" "C295802"
-			(at 203.2 104.14 0)
-			(hide yes)
+	)
+	(symbol
+		(lib_id "Device:L")
+		(at 236.22 69.85 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "affd47e9-144f-43c2-8b61-b63ffd2daf7a")
+		(property "Reference" "L313"
+			(at 238.125 69.85 90)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(property "Value" "NC"
+			(at 234.95 69.85 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Inductor_SMD:L_0201_0603Metric"
+			(at 236.22 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 236.22 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Derivación opcional en antena 2,4 GHz, sin montar (como L15 del módulo Semtech)"
+			(at 236.22 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 236.22 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 236.22 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0b718521-a688-4b40-8a24-34633a58cb29")
+		)
+		(pin "2"
+			(uuid "c1db1edc-9945-429b-b92d-fb217ab26eb8")
+		)
+		(instances
+			(project "PocketNode5412"
+				(path "/5252cf77-91ce-4eec-94c6-b518ea7d1612/f8013de5-98da-4bdf-ac64-db73fe462945"
+					(reference "L313")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:L")
 		(at 226.06 152.4 90)
@@ -8525,6 +10944,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C2044085"
+			(at 226.06 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e4fc9160-a3c6-4729-8f62-cec60a1c4fa2")
 		)
@@ -8539,16 +10969,119 @@
 				)
 			)
 		)
-	
-		(property "LCSC Part" "C2044085"
-			(at 226.06 152.4 0)
-			(hide yes)
+	)
+	(symbol
+		(lib_id "Connector:Conn_Coaxial")
+		(at 261.62 66.04 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b21ccadf-7e18-45ba-baca-65fe4e0b2852")
+		(property "Reference" "J302"
+			(at 261.874 62.992 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(property "Value" "U.FL"
+			(at 264.541 66.04 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_Coaxial:U.FL_Hirose_U.FL-R-SMT-1_Vertical"
+			(at 261.62 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 261.62 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Conector U.FL (IPEX1) antena LoRa 2,4 GHz"
+			(at 261.62 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C5137195"
+			(at 261.62 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "BWU.FL-IPEX1"
+			(at 261.62 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "BAT WIRELESS"
+			(at 261.62 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ceb84d72-c2cb-4464-9b1a-057047436ac2")
+		)
+		(pin "2"
+			(uuid "279c1327-352a-444e-b5e2-511fd15c2380")
+		)
+		(instances
+			(project "PocketNode5412"
+				(path "/5252cf77-91ce-4eec-94c6-b518ea7d1612/f8013de5-98da-4bdf-ac64-db73fe462945"
+					(reference "J302")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 195.58 152.4 90)
@@ -8637,6 +11170,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C76919"
+			(at 195.58 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6a2d23aa-2822-4e26-9078-df7aa5a8bcc1")
 		)
@@ -8651,16 +11195,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC Part" "C76919"
-			(at 195.58 152.4 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 190.5 132.08 0)
@@ -8733,6 +11268,118 @@
 			(project "PocketNode5412"
 				(path "/5252cf77-91ce-4eec-94c6-b518ea7d1612/f8013de5-98da-4bdf-ac64-db73fe462945"
 					(reference "#PWR018")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:L")
+		(at 201.93 66.04 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b79b732f-ddda-4b77-acde-8a82d783d65e")
+		(property "Reference" "L311"
+			(at 201.93 67.31 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1n6"
+			(at 201.93 64.135 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Inductor_SMD:L_0201_0603Metric"
+			(at 201.93 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 201.93 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Bobina RF 1,6 nH ±0,1 nH 0201 (trampa de armónicos 2,4 GHz)"
+			(at 201.93 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C237384"
+			(at 201.93 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "LQP03HQ1N6B02D"
+			(at 201.93 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 201.93 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ddb7d1c2-8d63-4bed-831a-5e29ca1a5eb7")
+		)
+		(pin "2"
+			(uuid "6066e7da-f9c3-457a-bae9-9dad47a16925")
+		)
+		(instances
+			(project "PocketNode5412"
+				(path "/5252cf77-91ce-4eec-94c6-b518ea7d1612/f8013de5-98da-4bdf-ac64-db73fe462945"
+					(reference "L311")
 					(unit 1)
 				)
 			)
@@ -8826,6 +11473,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C161415"
+			(at 210.82 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "af3ed9f2-6971-43b7-8c9a-769bae16a126")
 		)
@@ -8840,16 +11498,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC Part" "C161415"
-			(at 210.82 146.05 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 203.2 156.21 0)
@@ -8938,6 +11587,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C237270"
+			(at 203.2 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "5ec0504c-7994-416d-9c95-9fd2a1a02b56")
 		)
@@ -8952,16 +11612,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC Part" "C237270"
-			(at 203.2 156.21 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:L")
 		(at 210.82 152.4 90)
@@ -9048,6 +11699,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C337939"
+			(at 210.82 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "de9ae193-c464-408e-934e-92a3bccf6ccc")
 		)
@@ -9062,16 +11724,222 @@
 				)
 			)
 		)
-	
-		(property "LCSC Part" "C337939"
-			(at 210.82 152.4 0)
-			(hide yes)
+	)
+	(symbol
+		(lib_id "Device:D_TVS")
+		(at 243.84 69.85 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "cdf9df51-7d34-49ea-b613-aec04ab61a33")
+		(property "Reference" "D302"
+			(at 241.3 69.85 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(property "Value" "RClamp2271ZC"
+			(at 248.285 73.025 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_0201_0603Metric"
+			(at 243.84 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 243.84 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Protección ESD/EOS del puerto de antena 2,4 GHz, sin montar (como D4 del módulo Semtech)"
+			(at 243.84 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RClamp2271ZC"
+			(at 243.84 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Semtech"
+			(at 243.84 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5f045553-e844-4006-8582-292b9e7e6ea0")
+		)
+		(pin "2"
+			(uuid "8b673521-3056-493a-8062-f1c5293d36f1")
+		)
+		(instances
+			(project "PocketNode5412"
+				(path "/5252cf77-91ce-4eec-94c6-b518ea7d1612/f8013de5-98da-4bdf-ac64-db73fe462945"
+					(reference "D302")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 194.31 69.85 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ce5521c5-f3ae-4464-8b11-e16ec53dcd79")
+		(property "Reference" "C320"
+			(at 193.675 67.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "2p7"
+			(at 194.945 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+			(at 194.31 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 194.31 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Condensador RF 2,7 pF C0G 50 V 0201"
+			(at 194.31 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C85902"
+			(at 194.31 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM0335C1H2R7BA01D"
+			(at 194.31 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 194.31 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "575b801d-50b9-4fb5-9088-5f43051571ce")
+		)
+		(pin "1"
+			(uuid "341db1c1-c621-425b-9d19-f2b5ecb2f95d")
+		)
+		(instances
+			(project "PocketNode5412"
+				(path "/5252cf77-91ce-4eec-94c6-b518ea7d1612/f8013de5-98da-4bdf-ac64-db73fe462945"
+					(reference "C320")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 57.15 83.82 0)
@@ -9144,6 +12012,83 @@
 			(project "PocketNode5412"
 				(path "/5252cf77-91ce-4eec-94c6-b518ea7d1612/f8013de5-98da-4bdf-ac64-db73fe462945"
 					(reference "#PWR05")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 194.31 73.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d68e0fa7-b560-40e4-9ec8-e817f29249a8")
+		(property "Reference" "#PWR0158"
+			(at 194.31 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 194.31 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 194.31 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 194.31 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 194.31 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fea12f36-a21f-42cb-b1ac-aeccb0ae2332")
+		)
+		(instances
+			(project "PocketNode5412"
+				(path "/5252cf77-91ce-4eec-94c6-b518ea7d1612/f8013de5-98da-4bdf-ac64-db73fe462945"
+					(reference "#PWR0158")
 					(unit 1)
 				)
 			)
@@ -9235,6 +12180,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C88957"
+			(at 49.53 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d81cdfae-49cc-445a-bb9b-a77857bbb2ff")
 		)
@@ -9249,16 +12205,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC Part" "C88957"
-			(at 49.53 76.2 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 203.2 109.22 90)
@@ -9345,6 +12292,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C295802"
+			(at 203.2 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "21ee9563-b8ba-4fc9-b899-e03a62c6a09c")
 		)
@@ -9359,16 +12317,119 @@
 				)
 			)
 		)
-	
-		(property "LCSC Part" "C295802"
-			(at 203.2 109.22 0)
-			(hide yes)
+	)
+	(symbol
+		(lib_id "Device:L")
+		(at 176.53 66.04 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "dc2d506d-3da6-491f-871e-aa324aa2bd64")
+		(property "Reference" "L310"
+			(at 176.53 67.31 90)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(property "Value" "1n5"
+			(at 176.53 64.135 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Inductor_SMD:L_0201_0603Metric"
+			(at 176.53 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 176.53 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Bobina RF 1,5 nH ±0,1 nH 0201 (adaptación PA 2,4 GHz)"
+			(at 176.53 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C2041489"
+			(at 176.53 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "LQP03HQ1N5B02D"
+			(at 176.53 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 176.53 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "87427c20-265d-4412-850e-3537240c6a39")
+		)
+		(pin "2"
+			(uuid "ff73f870-0654-4d42-a54e-a7496b6d1258")
+		)
+		(instances
+			(project "PocketNode5412"
+				(path "/5252cf77-91ce-4eec-94c6-b518ea7d1612/f8013de5-98da-4bdf-ac64-db73fe462945"
+					(reference "L310")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 233.68 156.21 0)
@@ -9457,6 +12518,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C161415"
+			(at 233.68 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "73eb2a7e-3d87-403d-9193-27fe597445e0")
 		)
@@ -9471,16 +12543,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC Part" "C161415"
-			(at 233.68 156.21 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 88.9 100.33 0)
@@ -9569,6 +12632,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C76942"
+			(at 88.9 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1760b9b6-558e-4b27-bbdb-4377850167e2")
 		)
@@ -9583,16 +12657,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC Part" "C76942"
-			(at 88.9 100.33 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:FerriteBead")
 		(at 49.53 96.52 90)
@@ -9679,6 +12744,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C88957"
+			(at 49.53 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "da3b4f6c-0196-4011-bba6-a759d5415d55")
 		)
@@ -9693,16 +12769,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC Part" "C88957"
-			(at 49.53 96.52 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 203.2 93.98 90)
@@ -9789,6 +12856,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C274342"
+			(at 203.2 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "73814d47-f5a3-493e-8590-a05c3c74e123")
 		)
@@ -9803,16 +12881,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC Part" "C274342"
-			(at 203.2 93.98 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 57.15 100.33 0)
@@ -9901,6 +12970,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C907753"
+			(at 57.15 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "da463af7-89a6-4256-9904-3887de42bbcc")
 		)
@@ -9915,16 +12995,161 @@
 				)
 			)
 		)
-	
-		(property "LCSC Part" "C907753"
-			(at 57.15 100.33 0)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 228.6 73.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e985fc9e-2fe0-4ced-875d-36ea0eaf6223")
+		(property "Reference" "#PWR0160"
+			(at 228.6 80.01 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(property "Value" "GND"
+			(at 228.6 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 228.6 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 228.6 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 228.6 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "63381331-fbfd-49e7-9dc0-19849c28be57")
+		)
+		(instances
+			(project "PocketNode5412"
+				(path "/5252cf77-91ce-4eec-94c6-b518ea7d1612/f8013de5-98da-4bdf-ac64-db73fe462945"
+					(reference "#PWR0160")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 243.84 73.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ee4cc303-a80b-4fbc-9c4f-54a0844ec61e")
+		(property "Reference" "#PWR0162"
+			(at 243.84 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 243.84 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 243.84 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 243.84 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 243.84 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e6eb1d43-589e-47af-82d2-0db27cfc9898")
+		)
+		(instances
+			(project "PocketNode5412"
+				(path "/5252cf77-91ce-4eec-94c6-b518ea7d1612/f8013de5-98da-4bdf-ac64-db73fe462945"
+					(reference "#PWR0162")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:Crystal_GND24")
 		(at 88.9 132.08 0)
@@ -10142,6 +13367,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C295802"
+			(at 203.2 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d1cd3d15-80e7-44b9-b77e-0afaf067493f")
 		)
@@ -10156,16 +13392,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC Part" "C295802"
-			(at 203.2 114.3 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
 		(at 57.15 76.2 0)
@@ -10238,6 +13465,234 @@
 			(project "PocketNode5412"
 				(path "/5252cf77-91ce-4eec-94c6-b518ea7d1612/f8013de5-98da-4bdf-ac64-db73fe462945"
 					(reference "#FLG02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 209.55 69.85 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f72363b8-b74c-4833-84d4-6e5a2ede3d9e")
+		(property "Reference" "C323"
+			(at 210.185 67.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1p2"
+			(at 210.185 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+			(at 209.55 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 209.55 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Condensador RF 1,2 pF C0G 50 V 0201"
+			(at 209.55 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C85895"
+			(at 209.55 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM0335C1H1R2BA01D"
+			(at 209.55 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 209.55 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "74df6711-cac1-4e27-b98e-9158eee539b8")
+		)
+		(pin "2"
+			(uuid "19f41f9c-e1b1-4f4c-8dcd-e5ad25efac84")
+		)
+		(instances
+			(project "PocketNode5412"
+				(path "/5252cf77-91ce-4eec-94c6-b518ea7d1612/f8013de5-98da-4bdf-ac64-db73fe462945"
+					(reference "C323")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 198.12 48.26 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fee6369e-52cf-4229-8b18-c558545c45de")
+		(property "Reference" "C318"
+			(at 195.58 47.625 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "18p"
+			(at 200.66 47.625 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+			(at 198.12 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 198.12 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Condensador RF 18 pF C0G 25 V 0201"
+			(at 198.12 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C161374"
+			(at 198.12 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM0335C1E180GA01D"
+			(at 198.12 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 198.12 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "b67c593f-4908-403e-b70f-4a99143b2c78")
+		)
+		(pin "1"
+			(uuid "9a8a3adf-71e6-4488-85b7-195aef081da8")
+		)
+		(instances
+			(project "PocketNode5412"
+				(path "/5252cf77-91ce-4eec-94c6-b518ea7d1612/f8013de5-98da-4bdf-ac64-db73fe462945"
+					(reference "C318")
 					(unit 1)
 				)
 			)
