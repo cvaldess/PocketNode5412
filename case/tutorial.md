@@ -2,12 +2,11 @@
 
 How to assemble the 3D-printed case around the [PocketNode5412](../README.md) board: three checks
 first, then 20 steps in order. The video shows every step, in English and in Spanish, and takes about
-ten minutes. Only [step 3b](#3b-the-24-ghz-antenna), the 2.4 GHz antenna, is missing from it: the
-video was recorded before the board had that band.
+11 minutes.
 
 | English | Español |
 |---------|---------|
-| [![Watch the assembly video in English](../images/video-en.png)](https://youtu.be/BbEmEg66zdU) | [![Ver el vídeo de montaje en español](../images/video-es.png)](https://youtu.be/tNSQ1BRdLyc) |
+| [![Watch the assembly video in English](../images/video-en.png)](https://youtu.be/YDHL_RYjOlE) | [![Ver el vídeo de montaje en español](../images/video-es.png)](https://youtu.be/zCOXomvPs8Y) |
 
 The times next to each step open the video at that point.
 
@@ -24,7 +23,7 @@ The times next to each step open the video at that point.
 
 ## What you need
 
-▶ [English 0:13](https://youtu.be/BbEmEg66zdU?t=13) · [Español 0:13](https://youtu.be/tNSQ1BRdLyc?t=13)
+▶ [English 0:13](https://youtu.be/YDHL_RYjOlE?t=13) · [Español 0:13](https://youtu.be/zCOXomvPs8Y?t=13)
 
 **Printed parts**, all in PETG. Both files are laid out as in
 [this picture of the print bed](../images/case-print-bed.jpg):
@@ -65,7 +64,7 @@ plastic tweezers.
 
 ### Check 1: test an insert
 
-▶ [English 0:44](https://youtu.be/BbEmEg66zdU?t=44) · [Español 0:45](https://youtu.be/tNSQ1BRdLyc?t=45)
+▶ [English 0:50](https://youtu.be/YDHL_RYjOlE?t=50) · [Español 0:50](https://youtu.be/zCOXomvPs8Y?t=50)
 
 Before the covers, print one button, the plug and a small block with a 2.8 mm hole (the block is not
 in the STL files). Press an insert into the block: it must sit straight and firm, and an M2 screw must
@@ -74,7 +73,7 @@ diameter in both covers before you print them.
 
 ### Check 2: the charge current
 
-▶ [English 1:07](https://youtu.be/BbEmEg66zdU?t=67) · [Español 1:08](https://youtu.be/tNSQ1BRdLyc?t=68)
+▶ [English 1:12](https://youtu.be/YDHL_RYjOlE?t=72) · [Español 1:13](https://youtu.be/zCOXomvPs8Y?t=73)
 
 The nPM1300 charger is set by firmware. The charge current must not exceed half the battery capacity
 (500 mA for a 1000 mAh battery) or the limit given by the battery maker. If you don't know what
@@ -82,7 +81,7 @@ current your firmware sets, don't connect the battery.
 
 ### Check 3: the battery
 
-▶ [English 1:33](https://youtu.be/BbEmEg66zdU?t=93) · [Español 1:35](https://youtu.be/tNSQ1BRdLyc?t=95)
+▶ [English 1:39](https://youtu.be/YDHL_RYjOlE?t=99) · [Español 1:40](https://youtu.be/zCOXomvPs8Y?t=100)
 
 Measure the polarity at the battery connector with a multimeter and compare it with the board: the
 **+** contact is the one **closest to the USB-C connector**, and it is marked on the silkscreen. JST PH
@@ -93,13 +92,13 @@ node or charge until you swap the wires. Never use a swollen, dented or puncture
 
 ### 1. Front cover, face down
 
-▶ [English 2:04](https://youtu.be/BbEmEg66zdU?t=124) · [Español 2:05](https://youtu.be/tNSQ1BRdLyc?t=125)
+▶ [English 2:09](https://youtu.be/YDHL_RYjOlE?t=129) · [Español 2:10](https://youtu.be/zCOXomvPs8Y?t=130)
 
 Lay the front cover on a cloth, screen side down.
 
 ### 2. Six inserts in the front cover
 
-▶ [English 2:14](https://youtu.be/BbEmEg66zdU?t=134) · [Español 2:16](https://youtu.be/tNSQ1BRdLyc?t=136)
+▶ [English 2:20](https://youtu.be/YDHL_RYjOlE?t=140) · [Español 2:21](https://youtu.be/zCOXomvPs8Y?t=141)
 
 Set the soldering iron to 230–250 °C. Push each insert slowly and straight until it is flush with its
 post, and let it cool. The one in the screen corner goes 1.7 mm deeper than the others. Work in a
@@ -107,14 +106,16 @@ ventilated room: hot PETG gives off fumes.
 
 ### 3. The microphone foam
 
-▶ [English 2:50](https://youtu.be/BbEmEg66zdU?t=170) · [Español 2:51](https://youtu.be/tNSQ1BRdLyc?t=171)
+▶ [English 2:56](https://youtu.be/YDHL_RYjOlE?t=176) · [Español 2:57](https://youtu.be/zCOXomvPs8Y?t=177)
 
 Stick the foam ring on its round seat, with its hole over the microphone hole. Never push anything
 through that hole.
 
 ### 3b. The 2.4 GHz antenna
 
-*Not in the video. Skip this step if your board has an LR2012, or if you will only use 868 or 915 MHz.*
+▶ [English 3:10](https://youtu.be/YDHL_RYjOlE?t=190) · [Español 3:11](https://youtu.be/zCOXomvPs8Y?t=191)
+
+*Skip this step if your board has an LR2012, or if you will only use 868 or 915 MHz.*
 
 ![Inside of the front cover: the antenna lies on the floor of the SMA compartment, with its cable toward the SMA wall](../images/antenna-24ghz.png)
 
@@ -131,7 +132,7 @@ reach.
 
 ### 4. Screw in the board
 
-▶ [English 3:05](https://youtu.be/BbEmEg66zdU?t=185) · [Español 3:06](https://youtu.be/tNSQ1BRdLyc?t=186)
+▶ [English 3:51](https://youtu.be/YDHL_RYjOlE?t=231) · [Español 3:52](https://youtu.be/zCOXomvPs8Y?t=232)
 
 Place the board with the screen facing the window and fasten it with the three **M2 × 6** screws. The
 M2 × 8 screws don't fit here. Tighten only until the board stops moving.
@@ -142,39 +143,39 @@ board in, and check that the board doesn't pinch it. Then press its connector st
 compartment, at least 5 mm away from the antenna, and hold it with Kapton tape.
 
 Nylon screws are recommended in the two holes on the side opposite the buttons (H1 and H3), because
-they are close to the antennas' circuits. The video doesn't mention this.
+they are close to the antennas' circuits.
 
 ## Back cover
 
 ### 5. Two inserts in the back cover
 
-▶ [English 3:29](https://youtu.be/BbEmEg66zdU?t=209) · [Español 3:30](https://youtu.be/tNSQ1BRdLyc?t=210)
+▶ [English 4:40](https://youtu.be/YDHL_RYjOlE?t=280) · [Español 4:41](https://youtu.be/zCOXomvPs8Y?t=281)
 
 Fit them from the inside, in the two clip holes. Let the cover cool before the battery goes near it.
 
 ### 6. The NFC antenna
 
-▶ [English 3:47](https://youtu.be/BbEmEg66zdU?t=227) · [Español 3:49](https://youtu.be/tNSQ1BRdLyc?t=229)
+▶ [English 4:59](https://youtu.be/YDHL_RYjOlE?t=299) · [Español 5:00](https://youtu.be/zCOXomvPs8Y?t=300)
 
 Clean any burrs out of the recess. Stick the antenna with the adhesive against the cover and the
 ferrite facing up. The solder joint of the cable goes toward the USB side, never under the battery.
 
 ### 7. The two foam strips
 
-▶ [English 4:08](https://youtu.be/BbEmEg66zdU?t=248) · [Español 4:09](https://youtu.be/tNSQ1BRdLyc?t=249)
+▶ [English 5:20](https://youtu.be/YDHL_RYjOlE?t=320) · [Español 5:21](https://youtu.be/zCOXomvPs8Y?t=321)
 
 One on each side of the NFC antenna. They hold the battery and leave it room to swell.
 
 ### 8. The SMA connector
 
-▶ [English 4:23](https://youtu.be/BbEmEg66zdU?t=263) · [Español 4:24](https://youtu.be/tNSQ1BRdLyc?t=264)
+▶ [English 5:34](https://youtu.be/YDHL_RYjOlE?t=334) · [Español 5:35](https://youtu.be/zCOXomvPs8Y?t=335)
 
 Fit the hexagon in its slot. Only the toothed washer and the nut go on the outside. Tighten the nut
 without straining the plastic, and leave the cable loose in the side gap, over the partition.
 
 ### 9. The battery and the probe
 
-▶ [English 4:43](https://youtu.be/BbEmEg66zdU?t=283) · [Español 4:45](https://youtu.be/tNSQ1BRdLyc?t=285)
+▶ [English 5:55](https://youtu.be/YDHL_RYjOlE?t=355) · [Español 5:57](https://youtu.be/zCOXomvPs8Y?t=357)
 
 Lay the battery in with its wires toward the end away from the USB. It must go in without squeezing or
 bending. Tape the tip of the temperature probe next to it for the first charge. Keep metal tools away
@@ -182,7 +183,7 @@ from the battery, and **don't connect it yet**.
 
 ### 10. The spacer
 
-▶ [English 5:06](https://youtu.be/BbEmEg66zdU?t=306) · [Español 5:08](https://youtu.be/tNSQ1BRdLyc?t=308)
+▶ [English 6:18](https://youtu.be/YDHL_RYjOlE?t=378) · [Español 6:19](https://youtu.be/zCOXomvPs8Y?t=379)
 
 Fit it with the feet and the cable guides facing up. The battery wires come out through the slot at
 the end, and the NFC cable through the notch in the USB corner. The spacer must lie flat, with no cable
@@ -190,7 +191,7 @@ underneath.
 
 ### 11. Route the battery wires
 
-▶ [English 5:29](https://youtu.be/BbEmEg66zdU?t=329) · [Español 5:31](https://youtu.be/tNSQ1BRdLyc?t=331)
+▶ [English 6:41](https://youtu.be/YDHL_RYjOlE?t=401) · [Español 6:42](https://youtu.be/zCOXomvPs8Y?t=402)
 
 Press the wires one at a time into the four guides, flat and together. Leave about 25 mm after the last
 guide, fold the rest into the gap at the end and hold it with Kapton tape. No wire may cross a foot or
@@ -198,7 +199,7 @@ the edge of the case.
 
 ### 12. The thermal pad
 
-▶ [English 5:55](https://youtu.be/BbEmEg66zdU?t=355) · [Español 5:56](https://youtu.be/tNSQ1BRdLyc?t=356)
+▶ [English 7:06](https://youtu.be/YDHL_RYjOlE?t=426) · [Español 7:08](https://youtu.be/zCOXomvPs8Y?t=428)
 
 Stand the pad in its window until it touches the battery. It must stick out above the guide.
 
@@ -208,7 +209,7 @@ Stand the pad in its window until it touches the battery. It must stick out abov
 
 ### 13. The four buttons
 
-▶ [English 6:12](https://youtu.be/BbEmEg66zdU?t=372) · [Español 6:14](https://youtu.be/tNSQ1BRdLyc?t=374)
+▶ [English 7:24](https://youtu.be/YDHL_RYjOlE?t=444) · [Español 7:25](https://youtu.be/zCOXomvPs8Y?t=445)
 
 Starting from the USB end: power (groove), down (arrow toward the USB), OK (dot) and up (arrow the
 other way). The wide base stays inside. Hold them from the outside with a piece of tape until the case
@@ -218,7 +219,7 @@ is closed.
 
 ### 14. Connect the three cables
 
-▶ [English 6:38](https://youtu.be/BbEmEg66zdU?t=398) · [Español 6:40](https://youtu.be/tNSQ1BRdLyc?t=400)
+▶ [English 7:50](https://youtu.be/YDHL_RYjOlE?t=470) · [Español 7:51](https://youtu.be/zCOXomvPs8Y?t=471)
 
 Stand the covers at a right angle, joined at the USB side, and connect in this order. If you fitted the
 2.4 GHz antenna, first check that its cable is still on `2.4G`.
@@ -230,7 +231,7 @@ Stand the covers at a right angle, joined at the USB side, and connect in this o
 
 ### 15. Close the case by hand
 
-▶ [English 7:09](https://youtu.be/BbEmEg66zdU?t=429) · [Español 7:10](https://youtu.be/tNSQ1BRdLyc?t=430)
+▶ [English 8:25](https://youtu.be/YDHL_RYjOlE?t=505) · [Español 8:26](https://youtu.be/zCOXomvPs8Y?t=506)
 
 Hook the USB side first and lower the other end, guiding the spare battery wire into the gap at the
 end. The case must close without force. If it doesn't, open it and look for the cause: never pull it
@@ -239,7 +240,7 @@ the 2.4 GHz antenna cable.
 
 ### 16. The first charge, supervised
 
-▶ [English 7:34](https://youtu.be/BbEmEg66zdU?t=454) · [Español 7:36](https://youtu.be/tNSQ1BRdLyc?t=456)
+▶ [English 8:56](https://youtu.be/YDHL_RYjOlE?t=536) · [Español 8:57](https://youtu.be/zCOXomvPs8Y?t=537)
 
 Leave the screws out, with the probe cable coming out through the Qwiic opening. **Screw on the LoRa
 antenna first**, then plug in the USB-C cable. Compare the probe with the temperature the node reads.
@@ -251,7 +252,7 @@ When the charge ends, unplug the USB.
 
 ### 17. Remove the probe and reconnect
 
-▶ [English 8:07](https://youtu.be/BbEmEg66zdU?t=487) · [Español 8:09](https://youtu.be/tNSQ1BRdLyc?t=489)
+▶ [English 9:28](https://youtu.be/YDHL_RYjOlE?t=568) · [Español 9:30](https://youtu.be/zCOXomvPs8Y?t=570)
 
 With the USB unplugged, turn off the node and open the case slowly, to a right angle. Unplug the
 battery by pulling the connector, never the wires, and take out the probe without lifting or bending
@@ -260,7 +261,7 @@ close the case by hand.
 
 ### 18. The three closing screws
 
-▶ [English 8:33](https://youtu.be/BbEmEg66zdU?t=513) · [Español 8:35](https://youtu.be/tNSQ1BRdLyc?t=515)
+▶ [English 9:54](https://youtu.be/YDHL_RYjOlE?t=594) · [Español 9:56](https://youtu.be/zCOXomvPs8Y?t=596)
 
 Three **M2 × 8** screws, through the back cover. Tighten them a little at a time, alternating. If one
 stops before its head sits flat, don't force it. Remove the tape and check that the four buttons move
@@ -268,20 +269,20 @@ freely.
 
 ### 19. The clip
 
-▶ [English 8:55](https://youtu.be/BbEmEg66zdU?t=535) · [Español 8:58](https://youtu.be/tNSQ1BRdLyc?t=538)
+▶ [English 10:17](https://youtu.be/YDHL_RYjOlE?t=617) · [Español 10:18](https://youtu.be/zCOXomvPs8Y?t=618)
 
 Two **M2 × 8** screws, never longer. The screwdriver goes in through the holes in the arm. To carry
 the node in a pocket, take the clip off.
 
 ### 20. The antenna and the plug
 
-▶ [English 9:16](https://youtu.be/BbEmEg66zdU?t=556) · [Español 9:18](https://youtu.be/tNSQ1BRdLyc?t=558)
+▶ [English 10:37](https://youtu.be/YDHL_RYjOlE?t=637) · [Español 10:39](https://youtu.be/zCOXomvPs8Y?t=639)
 
 Check by hand, without a wrench, that the antenna is tight. The plug presses into the Qwiic port.
 
 ## Using it safely
 
-▶ [English 9:39](https://youtu.be/BbEmEg66zdU?t=579) · [Español 9:41](https://youtu.be/tNSQ1BRdLyc?t=581)
+▶ [English 11:00](https://youtu.be/YDHL_RYjOlE?t=660) · [Español 11:02](https://youtu.be/zCOXomvPs8Y?t=662)
 
 - Never transmit without the antenna of the band in use (`LORA` for 868/915 MHz, `2.4G` for 2.4 GHz): it
   can damage the radio.

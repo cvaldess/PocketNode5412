@@ -16,9 +16,8 @@ code are some of the things it could run: [what each one needs](#firmware).
 |--------------------|------------------|
 | ![3D view, component side](images/pcb-front-3d.jpg) | ![3D view, display side](images/pcb-back-3d.jpg) |
 
-**What's inside, chip by chip** (5 min video): [English](https://youtu.be/Do5pKzQEhnw) ·
-[Español](https://youtu.be/B6R79LNdtas). It was recorded with the first version of the board, which had an
-LR2012 and only the 868/915 MHz band.
+**What's inside, chip by chip** (6 min video): [English](https://youtu.be/COOoaXBpl5E) ·
+[Español](https://youtu.be/2fwoY-Wl1aQ).
 
 > **Status:** first revision, **not yet manufactured or tested**. The schematic and the layout are
 > complete (ERC clean, no unrouted nets), but nothing has been measured on real hardware and there
@@ -190,8 +189,8 @@ brass inserts.
   Qwiic port.
 - **[Assembly tutorial](case/tutorial.md)**: parts list and 20 steps, plus one for the 2.4 GHz
   antenna.
-- **Assembly video** (10 min): [English](https://youtu.be/BbEmEg66zdU) ·
-  [Español](https://youtu.be/tNSQ1BRdLyc). It doesn't show the 2.4 GHz antenna.
+- **Assembly video** (11 min): [English](https://youtu.be/YDHL_RYjOlE) ·
+  [Español](https://youtu.be/zCOXomvPs8Y).
 
 The case has been printed and test-fitted with a 3D-printed mock-up of the board. The space for the
 2.4 GHz antenna has been measured in the printed case, but the antenna itself has not been fitted yet.
