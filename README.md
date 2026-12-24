@@ -193,12 +193,8 @@ brass inserts.
 - **Assembly video** (10 min): [English](https://youtu.be/BbEmEg66zdU) ·
   [Español](https://youtu.be/tNSQ1BRdLyc). It doesn't show the 2.4 GHz antenna.
 
-The case and its spacer have been printed and test-fitted with a 3D-printed mock-up of the board. After
-that test, two feet of the spacer were moved by 1.0 and 2.6 mm to clear the solder joints of a real
-board, which the mock-up doesn't have. That last change has not been printed yet.
-
-The space for the 2.4 GHz antenna has been measured in the printed case, but the antenna itself has not
-been fitted yet.
+The case has been printed and test-fitted with a 3D-printed mock-up of the board. The space for the
+2.4 GHz antenna has been measured in the printed case, but the antenna itself has not been fitted yet.
 
 ## Manufacturing
 

@@ -13,9 +13,7 @@ The times next to each step open the video at that point.
 
 > [!IMPORTANT]
 > The case has been printed and test-fitted with a 3D-printed mock-up of the board, not with a working
-> one. After that test, two feet of the spacer were moved by 1.0 and 2.6 mm to clear the solder joints of
-> a real board, and that last change has not been printed yet.
-> The battery charger stays off until firmware turns it on, and
+> one. The battery charger stays off until firmware turns it on, and
 > [there is no firmware for this board yet](../README.md#firmware), so step 16 cannot be done for now.
 > The space for the 2.4 GHz antenna (step 3b) has been measured in the printed case and is more than
 > big enough, but the antenna itself has not been fitted yet.
