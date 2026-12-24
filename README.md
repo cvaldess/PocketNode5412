@@ -44,8 +44,21 @@ The LR2012 just leaves out the 2.4 GHz part.
 | [RadioLib](https://github.com/jgromes/RadioLib) | Main branch only | ✔ | Not yet |
 
 The files in this repository are made for the **LR2021**, which has the most features and the widest
-software support. To fit an LR2012, leave out the 13 parts of the 2.4 GHz network: C318 to C324, J302 and
-L308 to L312. They connect to pins 31 and 32, which must stay unconnected on that chip.
+software support.
+
+**With an LR2012, the best option is to build the board without the 13 parts of the 2.4 GHz network.** They
+do nothing on that chip, and Semtech leaves its pins 31 and 32 unconnected:
+
+- **Capacitors (7):** C318, C319, C320, C321, C322, C323 and C324.
+- **Inductors (5):** L308, L309, L310, L311 and L312.
+- **Connector (1):** J302, the `2.4G` one.
+
+In the BOM, C318, C322 and J302 share their line with a part that you do need (C315, C309 and J301): delete
+only the reference and lower the quantity, not the whole line.
+
+If those parts are already fitted, 868/915 MHz should work the same, but this has not been tested. Remove at
+least L309: it puts the power amplifier supply on pin 32, which Semtech's LR2012 schematic marks as "do not
+connect".
 
 ## Features
 
@@ -199,7 +212,8 @@ manufactured or tested. The board was designed for this process:
 - KiCad's DRC reports four hole clearance errors, all inside the USB-C connector footprint (0.215 mm
   at the tightest point, 0.25 mm set in the board rules). They are known and accepted.
 
-There are 157 parts to fit with an LR2021 or an LR2022, and 144 with an LR2012. The BOM has the LR2021
+There are 157 parts to fit with an LR2021 or an LR2022, and 144 with an LR2012
+([the 13 to leave out](#one-board-three-radios)). The BOM has the LR2021
 (LCSC C49421489). On 24 December 2026, the LR2012IMLTRT (C55552703) was out of stock at JLCPCB, and the
 LR2022IMLTRT was not in its catalogue.
 
