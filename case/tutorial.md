@@ -19,9 +19,8 @@ The times next to each step open the video at that point.
 > tried in a printed one.
 
 > [!WARNING]
-> This build uses a lithium battery. The board has **no reverse-polarity protection**, so a battery
-> with its wires swapped can destroy it. Ask someone qualified to review the design and your build
-> before you use it.
+> This build uses a lithium battery. Ask someone qualified to review the design and your build before
+> you use it.
 
 ## What you need
 
@@ -87,7 +86,8 @@ current your firmware sets, don't connect the battery.
 
 Measure the polarity at the battery connector with a multimeter and compare it with the board: the
 **+** contact is the one **closest to the USB-C connector**, and it is marked on the silkscreen. JST PH
-batteries are sold with both wire orders. Never use a swollen, dented or punctured cell.
+batteries are sold with both wire orders. The board isolates a reversed battery: it will not power the
+node or charge until you swap the wires. Never use a swollen, dented or punctured cell.
 
 ## Front cover
 
@@ -255,8 +255,8 @@ When the charge ends, unplug the USB.
 
 With the USB unplugged, turn off the node and open the case slowly, to a right angle. Unplug the
 battery by pulling the connector, never the wires, and take out the probe without lifting or bending
-the battery. Check that the thermal pad and the wires are still in place, check the polarity again,
-reconnect the battery and close the case by hand.
+the battery. Check that the thermal pad and the wires are still in place, reconnect the battery and
+close the case by hand.
 
 ### 18. The three closing screws
 

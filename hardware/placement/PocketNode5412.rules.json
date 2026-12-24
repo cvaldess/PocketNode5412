@@ -581,6 +581,29 @@
    "b": "U401:19",
    "max": 3.0,
    "_": "serie de TXD0 junto al chip (criterio)"
+  },
+  {
+   "type": "outside",
+   "rect": [
+    105.6,
+    154.65,
+    111.5,
+    160.4
+   ],
+   "margin": 0.0,
+   "refs": [
+    "C*",
+    "D*",
+    "FB*",
+    "L*",
+    "Q*",
+    "R*",
+    "U*"
+   ],
+   "except": [
+    "DS501"
+   ],
+   "_": "paso de la clavija PHR-2 delante de J102: mide 5,8 mm de ancho, sobresale 2,0 mm y pasa a 0,3 mm de la placa (hoja JST PH)"
   }
  ]
 }

@@ -73,9 +73,9 @@ connect".
   filter and TCXO. Its supply is switched by firmware; the backup domain stays on 3.3 V to keep the
   RTC and ephemeris data.
 - **NFC:** tag antenna connector (J202) for a Molex 1462362102 flexible antenna.
-- **Power:** nPM1300 with USB-C input and ESD protection, 1S LiPo charger (JST PH 2.0, J102),
-  on-board 10 kΩ NTC, 3.3 V main rail (BUCK2), power button, charge and error LEDs, and a battery
-  voltage divider to an ADC input.
+- **Power:** nPM1300 with USB-C input and ESD protection, 1S LiPo charger (JST PH 2.0, J102) with
+  reverse-battery protection, on-board 10 kΩ NTC, 3.3 V main rail (BUCK2), power button, charge and
+  error LEDs, and a battery voltage divider to an ADC input.
 - **User interface:** 0.91" 128×32 OLED (SSD1306), three side buttons (UP, OK, DOWN), power button,
   magnetic buzzer and a side-view status LED.
 - **Sensors:** SHT41 temperature/humidity sensor, QMA6100P accelerometer and SPH0641LU4H-1 PDM
@@ -159,8 +159,9 @@ the LM20MeshNode variant for Meshtastic
 
 ## Before you build one
 
-- **Check the battery polarity.** Pin 1 of J102 is positive and the board has **no reverse-polarity
-  protection**. LiPo cables with the same connector are sold with both polarities.
+- **Check the battery polarity.** Pin 1 of J102 is positive, and LiPo cables with the same connector are
+  sold with both polarities. A reversed battery stays disconnected, even with USB plugged in: two
+  MOSFETs (Q101 and Q102) isolate it. This has been simulated, not yet tested on a real board.
 - **The antennas are not tuned.** The matching parts for the Bluetooth antenna (L205, C213, C214) and
   the GNSS patch (R431, C431, C432) need to be adjusted with a VNA, on the board and in its case.
 - **The 2.4 GHz LoRa network has not been measured either.** Its values are Semtech's, on a different
@@ -169,7 +170,7 @@ the LM20MeshNode variant for Meshtastic
   not been measured.
 - **3.3 V budget:** BUCK2 supplies 200 mA. With LoRa transmitting at +22 dBm, an estimated 60 mA are
   left for the Qwiic connector.
-- **Assembly is demanding:** 58 parts in 0201, 47 in 0402 and two QFN packages with 0.4 mm pitch.
+- **Assembly is demanding:** 58 parts in 0201, 49 in 0402 and two QFN packages with 0.4 mm pitch.
   There are no fiducials.
 - **Use nylon screws** in H1 and H3, which are close to the RF sections.
 - **Never transmit LoRa without the antenna of the band in use:** J301 for 868/915 MHz, J302 for
@@ -212,7 +213,7 @@ manufactured or tested. The board was designed for this process:
 - KiCad's DRC reports four hole clearance errors, all inside the USB-C connector footprint (0.215 mm
   at the tightest point, 0.25 mm set in the board rules). They are known and accepted.
 
-There are 157 parts to fit with an LR2021 or an LR2022, and 144 with an LR2012
+There are 162 parts to fit with an LR2021 or an LR2022, and 149 with an LR2012
 ([the 13 to leave out](#one-board-three-radios)). The BOM has the LR2021
 (LCSC C49421489). On 24 December 2026, the LR2012IMLTRT (C55552703) was out of stock at JLCPCB, and the
 LR2022IMLTRT was not in its catalogue.
