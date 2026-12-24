@@ -467,8 +467,8 @@
    "type": "near",
    "a": "R307:1",
    "b": "U301:20",
-   "max": 1.5,
-   "_": "NRESET, AN1200.66"
+   "max": 2.0,
+   "_": "NRESET, AN1200.66: pide la serie cerca del chip, sin dar distancia. 2,0 y no 1,5 porque la señal sólo cambia al arrancar o reiniciar (criterio, 24-12)"
   },
   {
    "type": "near",

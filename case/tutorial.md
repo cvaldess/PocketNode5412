@@ -15,8 +15,8 @@ The times next to each step open the video at that point.
 > The case has been printed and test-fitted with a 3D-printed mock-up of the board, not with a working
 > one. The battery charger stays off until firmware turns it on, and
 > [there is no firmware for this board yet](../README.md#firmware), so step 16 cannot be done for now.
-> The place for the 2.4 GHz antenna (step 3b) comes from the 3D model of the case and has not been
-> tried in a printed one.
+> The space for the 2.4 GHz antenna (step 3b) has been measured in the printed case and is more than
+> big enough, but the antenna itself has not been fitted yet.
 
 > [!WARNING]
 > This build uses a lithium battery. Ask someone qualified to review the design and your build before

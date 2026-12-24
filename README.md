@@ -193,8 +193,8 @@ brass inserts.
 - **Assembly video** (10 min): [English](https://youtu.be/BbEmEg66zdU) ·
   [Español](https://youtu.be/tNSQ1BRdLyc). It doesn't show the 2.4 GHz antenna.
 
-The case has been printed and test-fitted with a 3D-printed mock-up of the board. The 2.4 GHz antenna
-has only been placed in the 3D model.
+The case has been printed and test-fitted with a 3D-printed mock-up of the board. The space for the
+2.4 GHz antenna has been measured in the printed case, but the antenna itself has not been fitted yet.
 
 ## Manufacturing
 
