@@ -65,7 +65,7 @@ connect".
   10-pin 1.27 mm Cortex Debug (SWD) header (J201) and debug UART test pads. The B variant includes
   the Axon NPU, intended for keyword spotting and motion classification.
 - **LoRa:** LR2021 (or LR2012, or LR2022) with two bands, each with its own U.FL antenna connector:
-  868/915 MHz (J301, marked `Sub-Ghz`) and 2.4 GHz (J302, marked `2.4G`). It uses one band at a time. The
+  868/915 MHz (J301, marked `Sub-GHz`) and 2.4 GHz (J302, marked `2.4G`). It uses one band at a time. The
   RF section follows Semtech's e776v01a and e788v01a evaluation modules: no RF switch, 32 MHz crystal
   with NTC compensation instead of a TCXO.
 - **GNSS:** AT6558R (GPS + BeiDou) with a 25 × 25 mm patch antenna on the board, LNA (AT2659S), SAW

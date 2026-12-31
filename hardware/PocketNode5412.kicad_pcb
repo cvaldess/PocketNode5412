@@ -43397,18 +43397,6 @@
 			(justify left bottom)
 		)
 	)
-	(gr_text "Sub-Ghz"
-		(at 126.6 159.325 0)
-		(layer "F.SilkS")
-		(uuid "3c11390e-aabe-4c95-b0dd-bf44dbda114b")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify left bottom)
-		)
-	)
 	(gr_text "NFC"
 		(at 128.15 119.925 0)
 		(layer "F.SilkS")
@@ -69519,4 +69507,10 @@
 		)
 	)
 	(embedded_fonts no)
-)
+
+  (gr_text "Sub-GHz"
+    (at 130.08 158.74 0)
+    (layer "F.SilkS")
+    (effects (font (size 1 1) (thickness 0.15)))
+    (uuid "62a34646-a41d-4c1a-a202-f23e04e02ce7")
+  ))
