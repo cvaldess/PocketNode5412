@@ -38698,8 +38698,9 @@
 		(descr "Capacitor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C309"
-			(at -4.25 -0.325 90)
+			(at -4.075 -0.625 90)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "7bdda42e-4f5c-4cc4-8d58-3b9abf481a0f")
 			(effects
 				(font
@@ -43205,6 +43206,17 @@
 		)
 		(embedded_fonts no)
 	)
+	(gr_circle
+		(center 120.49467 138.259824)
+		(end 120.95 138.709824)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "B.SilkS")
+		(uuid "7939bfe1-1614-400a-a221-7b52c8d18a93")
+	)
 	(gr_arc
 		(start 100 102)
 		(mid 100.585786 100.585786)
@@ -43289,6 +43301,42 @@
 		(layer "Edge.Cuts")
 		(uuid "3084bdc5-9070-4d3f-b4ad-b9da2b8b4bf4")
 	)
+	(gr_text "5"
+		(at 100.075 108.85 0)
+		(layer "F.SilkS")
+		(uuid "c7995932-141a-4890-a614-e2d7f0e9533c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "1"
+		(at 100.1 106.125 0)
+		(layer "F.SilkS")
+		(uuid "5e1d1c94-d757-4435-8878-f33832a632d2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "9"
+		(at 100.125 111.375 0)
+		(layer "F.SilkS")
+		(uuid "c1f3c902-3c7a-4e97-acb5-24463006e057")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
 	(gr_text "Battery"
 		(at 105.4 158.975 0)
 		(layer "F.SilkS")
@@ -43313,6 +43361,30 @@
 			(justify left bottom)
 		)
 	)
+	(gr_text "2"
+		(at 108.025 106.225 0)
+		(layer "F.SilkS")
+		(uuid "063d1480-d3b4-4290-bef5-f0affe584e35")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "6"
+		(at 108.075 108.775 0)
+		(layer "F.SilkS")
+		(uuid "a98672bc-e06b-42fc-8e49-274d4b86b806")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
 	(gr_text "+"
 		(at 108.85 160.025 0)
 		(layer "F.SilkS")
@@ -43325,10 +43397,10 @@
 			(justify left bottom)
 		)
 	)
-	(gr_text "2.4G"
-		(at 127.85 138.75 0)
+	(gr_text "Sub-Ghz"
+		(at 126.6 159.325 0)
 		(layer "F.SilkS")
-		(uuid "e5bdfbbb-56f3-4877-8c25-b474f4da7f7d")
+		(uuid "3c11390e-aabe-4c95-b0dd-bf44dbda114b")
 		(effects
 			(font
 				(size 1 1)
@@ -43349,10 +43421,10 @@
 			(justify left bottom)
 		)
 	)
-	(gr_text "LORA"
-		(at 128.925 158.925 0)
+	(gr_text "2.4G"
+		(at 128.575 138.675 0)
 		(layer "F.SilkS")
-		(uuid "3c11390e-aabe-4c95-b0dd-bf44dbda114b")
+		(uuid "e5bdfbbb-56f3-4877-8c25-b474f4da7f7d")
 		(effects
 			(font
 				(size 1 1)
@@ -43371,6 +43443,18 @@
 				(thickness 0.15)
 			)
 			(justify left bottom)
+		)
+	)
+	(gr_text "+"
+		(at 129.875 166.275 0)
+		(layer "B.SilkS")
+		(uuid "e94ab5e3-32ec-4e6c-8348-15400cbca6ed")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom mirror)
 		)
 	)
 	(gr_text "4"
@@ -43413,6 +43497,18 @@
 		(at 113.475 128.225 0)
 		(layer "B.SilkS")
 		(uuid "e5938379-2abe-404f-aaaa-351b432a496f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom mirror)
+		)
+	)
+	(gr_text "Mic"
+		(at 121.975 140.35 0)
+		(layer "B.SilkS")
+		(uuid "b0051a21-90ff-4854-9a31-8e5df43b9ad5")
 		(effects
 			(font
 				(size 1 1)
@@ -43469,10 +43565,106 @@
 			(justify left bottom mirror)
 		)
 	)
+	(gr_text "SDA"
+		(at 106.025 131.05 90)
+		(layer "B.SilkS")
+		(uuid "8c315c82-689d-454a-a335-59527ce518e7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom mirror)
+		)
+	)
+	(gr_text "SCL"
+		(at 108.725 131.05 90)
+		(layer "B.SilkS")
+		(uuid "73c4b011-52a2-42fb-b0bd-78656add75f5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom mirror)
+		)
+	)
+	(gr_text "+3V3"
+		(at 111.15 131.05 90)
+		(layer "B.SilkS")
+		(uuid "ea5bea8b-280f-4ed8-8da9-604f2261413d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom mirror)
+		)
+	)
+	(gr_text "GND"
+		(at 113.85 131.05 90)
+		(layer "B.SilkS")
+		(uuid "ad5a4877-575b-42d1-b497-8a07c596a4f3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom mirror)
+		)
+	)
+	(gr_text "GNSS Antenna"
+		(at 114.925 108.45 90)
+		(layer "B.SilkS")
+		(uuid "b8a18809-a30c-4fcc-989a-b2e41a1c8c6d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom mirror)
+		)
+	)
+	(gr_text "-"
+		(at 128.6 164.975 90)
+		(layer "B.SilkS")
+		(uuid "0b8f189c-97a0-4ada-af25-90b71a052b14")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom mirror)
+		)
+	)
+	(gr_text "SDA"
+		(at 131.225 164.975 90)
+		(layer "B.SilkS")
+		(uuid "6920ab70-6a19-49d7-a29a-2d2b2500274b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom mirror)
+		)
+	)
 	(gr_text "solutions@cvaldess.com"
 		(at 132.45 125.625 90)
 		(layer "B.SilkS")
 		(uuid "20f1c134-a3bf-40ff-a714-a9628642e722")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom mirror)
+		)
+	)
+	(gr_text "SCL"
+		(at 132.825 164.975 90)
+		(layer "B.SilkS")
+		(uuid "38dbf7a0-2c94-476b-91d5-28dfca971d15")
 		(effects
 			(font
 				(size 1 1)

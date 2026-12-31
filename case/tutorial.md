@@ -139,7 +139,7 @@ M2 × 8 screws don't fit here. Tighten only until the board stops moving.
 
 If you fitted the 2.4 GHz antenna, bring its cable up through the SMA compartment before you put the
 board in, and check that the board doesn't pinch it. Then press its connector straight down onto
-`2.4G`, not onto `LORA`. About 70 mm of cable are left over: make one loose loop in the SMA
+`2.4G`, not onto `Sub-Ghz`. About 70 mm of cable are left over: make one loose loop in the SMA
 compartment, at least 5 mm away from the antenna, and hold it with Kapton tape.
 
 Nylon screws are recommended in the two holes on the side opposite the buttons (H1 and H3), because
@@ -224,7 +224,7 @@ is closed.
 Stand the covers at a right angle, joined at the USB side, and connect in this order. If you fitted the
 2.4 GHz antenna, first check that its cable is still on `2.4G`.
 
-1. **868/915 MHz LoRa antenna** (`LORA`): press the connector straight down until it clicks.
+1. **868/915 MHz LoRa antenna** (`Sub-Ghz`): press the connector straight down until it clicks.
 2. **NFC antenna** (`NFC`).
 3. **Battery** (`Battery`): last, with the red wire on the USB-C side. Check the polarity again before
    you plug it in, and only do it if you know the charge current.
@@ -284,7 +284,7 @@ Check by hand, without a wrench, that the antenna is tight. The plug presses int
 
 ▶ [English 11:00](https://youtu.be/YDHL_RYjOlE?t=660) · [Español 11:02](https://youtu.be/zCOXomvPs8Y?t=662)
 
-- Never transmit without the antenna of the band in use (`LORA` for 868/915 MHz, `2.4G` for 2.4 GHz): it
+- Never transmit without the antenna of the band in use (`Sub-Ghz` for 868/915 MHz, `2.4G` for 2.4 GHz): it
   can damage the radio.
 - Don't charge the node in the sun or below 0 °C, and don't leave it in a closed car.
 - Stop using it if the case bulges.

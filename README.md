@@ -65,7 +65,7 @@ connect".
   10-pin 1.27 mm Cortex Debug (SWD) header (J201) and debug UART test pads. The B variant includes
   the Axon NPU, intended for keyword spotting and motion classification.
 - **LoRa:** LR2021 (or LR2012, or LR2022) with two bands, each with its own U.FL antenna connector:
-  868/915 MHz (J301, marked `LORA`) and 2.4 GHz (J302, marked `2.4G`). It uses one band at a time. The
+  868/915 MHz (J301, marked `Sub-Ghz`) and 2.4 GHz (J302, marked `2.4G`). It uses one band at a time. The
   RF section follows Semtech's e776v01a and e788v01a evaluation modules: no RF switch, 32 MHz crystal
   with NTC compensation instead of a TCXO.
 - **GNSS:** AT6558R (GPS + BeiDou) with a 25 × 25 mm patch antenna on the board, LNA (AT2659S), SAW
@@ -203,9 +203,13 @@ Files for JLCPCB, in `fab/jlcpcb/`:
   files, ready to upload. The same files are in `fab/jlcpcb/gerber/`.
 - [PocketNode5412-BOM-JLCPCB.csv](fab/jlcpcb/PocketNode5412-BOM-JLCPCB.csv): bill of materials with
   LCSC codes.
+- [PocketNode5412-CPL-JLCPCB.csv](fab/jlcpcb/PocketNode5412-CPL-JLCPCB.csv): placement file (centroid) with
+  the same 162 parts as the BOM, in mm and with the same origin as the Gerber files.
 
-The placement file (CPL) for assembly is not published yet. Remember that this revision has not been
-manufactured or tested. The board was designed for this process:
+The rotations in the placement file are KiCad's, and JLCPCB's libraries use a different zero angle for some
+parts. **Check every polarised part and IC in their placement preview** before you order.
+
+Remember that this revision has not been manufactured or tested. The board was designed for this process:
 
 - 4 layers, 1.0 mm, JLCPCB stackup JLC04101H-3313, ENIG finish.
 - Minimum track 0.12 mm; smallest via 0.45 mm with a 0.2 mm hole.
@@ -228,7 +232,7 @@ LoRa section: Y301 (NDK EXS00A-CS10665) and L307 (Murata LQP03HQ24NH02D). C213, 
 - `hardware/libs/`: project symbols, footprints and 3D models.
 - `hardware/PocketNode5412.step`: 3D model of the assembled board, to design your own case
   around it. The origin is the centre of the board.
-- `fab/jlcpcb/`: Gerber and drill files and BOM.
+- `fab/jlcpcb/`: Gerber and drill files, BOM and placement file.
 - `case/`: STL files of the case and its [assembly tutorial](case/tutorial.md).
 - `hardware/placement/PocketNode5412.rules.json`: placement rules for
   [kicad-placement-mcp](https://github.com/cvaldess/kicad-placement-mcp).
